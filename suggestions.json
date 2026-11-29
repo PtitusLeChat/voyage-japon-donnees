@@ -1,7 +1,15 @@
 {
- "version": 22,
+ "version": 23,
  "verifie": "2026-11-29",
  "changements": [
+  {
+   "version": 23,
+   "date": "2026-11-29",
+   "textes": [
+    "Villes ajoutées à la main regroupées avec la ville officielle du même nom (ex. « Naoshima-damu » → Naoshima).",
+    "Photos : nouvelle source (Openverse) pour les lieux sans photo sur Wikipédia ni Commons."
+   ]
+  },
   {
    "version": 22,
    "date": "2026-11-29",

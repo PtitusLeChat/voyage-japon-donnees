@@ -1,7 +1,14 @@
 {
- "version": 25,
+ "version": 26,
  "verifie": "2026-11-29",
  "changements": [
+  {
+   "version": 26,
+   "date": "2026-11-29",
+   "textes": [
+    "Souvenirs & achats réunis avec Manger & sortir, avec les adresses des grands magasins (Tokyo, Osaka, Kyoto, Nagoya) à ouvrir dans Google Maps."
+   ]
+  },
   {
    "version": 25,
    "date": "2026-11-29",
@@ -8253,41 +8260,84 @@
   "magasins": [
    {
     "nom": "Parco",
+    "lieux": [
+     "Shibuya Parco, Tokyo",
+     "Ikebukuro Parco, Tokyo",
+     "Shinsaibashi Parco, Osaka",
+     "Nagoya Parco"
+    ],
     "texte": "Mode, anime et pop culture, boutiques de personnages et collaborations.",
     "quartiers": "Shibuya, Ikebukuro"
    },
    {
     "nom": "Loft",
+    "lieux": [
+     "Shibuya Loft, Tokyo",
+     "Ginza Loft, Tokyo",
+     "Umeda Loft, Osaka",
+     "Kyoto Loft"
+    ],
     "texte": "Papeterie, cadeaux, objets de maison et cosmétiques.",
     "quartiers": "Shibuya, Ginza, et dans la plupart des villes"
    },
    {
     "nom": "Hands (ex-Tokyu Hands)",
+    "lieux": [
+     "Hands Shinjuku, Tokyo",
+     "Hands Shibuya, Tokyo",
+     "Hands Shinsaibashi, Osaka",
+     "Hands Kyoto"
+    ],
     "texte": "Accessoires de voyage, bricolage, gadgets pratiques.",
     "quartiers": "Shinjuku, Shibuya, Osaka (Shinsaibashi)"
    },
    {
     "nom": "Matsumoto Kiyoshi",
+    "lieux": [
+     "Matsumoto Kiyoshi Shibuya, Tokyo",
+     "Matsumoto Kiyoshi Shinjuku, Tokyo",
+     "Matsumoto Kiyoshi Dotonbori, Osaka"
+    ],
     "texte": "Pharmacie et cosmétiques, souvent en détaxe.",
     "quartiers": "Partout (Shibuya, Shinjuku, Dotonbori…)"
    },
    {
     "nom": "Don Quijote (« Donki »)",
+    "lieux": [
+     "Mega Don Quijote Shibuya, Tokyo",
+     "Don Quijote Shinjuku Kabukicho, Tokyo",
+     "Don Quijote Dotonbori, Osaka",
+     "Don Quijote Shijo Kawaramachi, Kyoto"
+    ],
     "texte": "Tout pour pas cher : snacks, cosmétiques, souvenirs ; ouvert tard le soir.",
     "quartiers": "Shinjuku, Shibuya, Dotonbori…"
    },
    {
     "nom": "Bic Camera / Yodobashi",
+    "lieux": [
+     "Bic Camera Yurakucho, Tokyo",
+     "Yodobashi Akiba, Tokyo",
+     "Yodobashi Umeda, Osaka",
+     "Yodobashi Kyoto"
+    ],
     "texte": "Électronique, appareils photo, jeux, montres ; détaxe.",
     "quartiers": "Yurakucho, Shinjuku, Akihabara, Umeda (Osaka)"
    },
    {
     "nom": "Shibuya 109",
+    "lieux": [
+     "Shibuya 109, Tokyo"
+    ],
     "texte": "Mode jeune et tendances.",
     "quartiers": "Shibuya"
    },
    {
     "nom": "Book Off",
+    "lieux": [
+     "Book Off Koenji, Tokyo",
+     "Book Off Akihabara, Tokyo",
+     "Book Off Namba, Osaka"
+    ],
     "texte": "Livres, mangas, CD et jeux d'occasion à petits prix.",
     "quartiers": "Koenji, Akihabara, et partout"
    }

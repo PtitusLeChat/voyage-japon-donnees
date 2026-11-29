@@ -317,7 +317,6 @@ GUIDES = {
   "reperes":{"duree":"Une journée","distance":"≈ 6 km à pied","denivele":"Faible","entree":"Parc et Kasuga (extérieurs) libres ; Todai-ji et Kofuku-ji payants","acces":"Gare Kintetsu-Nara (≈ 5 min du parc) ou JR Nara (≈ 20 min)"},
   "conseils":["Ranger cartes, papiers et sacs plastique : les daims les mangent.","Les daims peuvent pousser ou mordiller : ne pas taquiner avec les biscuits.","Todai-ji est plus calme tôt le matin ou après 15 h."],
   "enfant":"Les biscuits pour daims et le passage dans le pilier du Todai-ji sont deux grands moments pour une enfant ; prévoir des lingettes.",
-  "dureeH":6,
  },
  "tokyo-sensoji":{
   "titre":"Asakusa au-delà du Senso-ji",

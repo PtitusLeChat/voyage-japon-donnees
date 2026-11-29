@@ -1,7 +1,14 @@
 {
- "version": 24,
+ "version": 25,
  "verifie": "2026-11-29",
  "changements": [
+  {
+   "version": 25,
+   "date": "2026-11-29",
+   "textes": [
+    "Parc de Nara : durée ramenée à 2 h (le Todai-ji et Kasuga Taisha sont des visites à part)."
+   ]
+  },
   {
    "version": 24,
    "date": "2026-11-29",
@@ -1174,7 +1181,7 @@
    "titre": "Parc de Nara et ses daims",
    "description": "Plus de 1 000 daims sacrés en liberté qui saluent… en inclinant la tête pour réclamer des biscuits shika senbei. Rires garantis (attention aux plus gourmands !).",
    "categorie": "NATURE",
-   "dureeH": 6,
+   "dureeH": 2,
    "enfant": true,
    "interieur": false,
    "lat": 34.6851,

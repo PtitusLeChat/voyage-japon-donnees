@@ -1,7 +1,14 @@
 {
- "version": 21,
+ "version": 22,
  "verifie": "2026-11-29",
  "changements": [
+  {
+   "version": 22,
+   "date": "2026-11-29",
+   "textes": [
+    "Photos : une photo du lieu précis pour chaque envie et chaque adresse (Wikipédia ou photos libres de Wikimedia Commons), en meilleure définition, avec l'auteur indiqué."
+   ]
+  },
   {
    "version": 21,
    "date": "2026-11-29",
@@ -108,7 +115,8 @@
    "trajetH": 0,
    "description": "Ville gourmande et animée, porte d'entrée par l'aéroport du Kansai.",
    "photo": "Osaka",
-   "acces": ""
+   "acces": "",
+   "commons": "Osaka Japan"
   },
   {
    "id": "kyoto",
@@ -123,7 +131,8 @@
    "trajetH": 0,
    "description": "Ancienne capitale : temples, jardins et quartiers traditionnels.",
    "photo": "Kyoto",
-   "acces": ""
+   "acces": "",
+   "commons": "Kyoto Japan"
   },
   {
    "id": "nara",
@@ -138,7 +147,8 @@
    "trajetH": 0.75,
    "description": "Daims en liberté et grands temples, idéal en excursion.",
    "photo": "Nara (ville)",
-   "acces": "Depuis Kyoto : JR Nara Line (~45 min). Depuis Osaka : Kintetsu (~40 min)."
+   "acces": "Depuis Kyoto : JR Nara Line (~45 min). Depuis Osaka : Kintetsu (~40 min).",
+   "commons": "Nara Japan"
   },
   {
    "id": "uji",
@@ -153,7 +163,8 @@
    "trajetH": 0.5,
    "description": "Ville du thé matcha et du Nintendo Museum.",
    "photo": "Uji (Kyoto)",
-   "acces": "Depuis Kyoto : JR Nara Line jusqu'à Uji (~20 min). Nintendo Museum : Kintetsu jusqu'à Ogura (~20 min)."
+   "acces": "Depuis Kyoto : JR Nara Line jusqu'à Uji (~20 min). Nintendo Museum : Kintetsu jusqu'à Ogura (~20 min).",
+   "commons": "Uji Japan"
   },
   {
    "id": "himeji",
@@ -168,7 +179,8 @@
    "trajetH": 1.0,
    "description": "Le plus beau château du Japon.",
    "photo": "Château de Himeji",
-   "acces": "Shinkansen depuis Shin-Osaka (~30 min) ou JR Special Rapid depuis Osaka (~1 h)."
+   "acces": "Shinkansen depuis Shin-Osaka (~30 min) ou JR Special Rapid depuis Osaka (~1 h).",
+   "commons": "Himeji Japan"
   },
   {
    "id": "hiroshima",
@@ -183,7 +195,8 @@
    "trajetH": 0,
    "description": "Ville de la paix et de l'okonomiyaki.",
    "photo": "Hiroshima",
-   "acces": ""
+   "acces": "",
+   "commons": "Hiroshima Japan"
   },
   {
    "id": "miyajima",
@@ -198,7 +211,8 @@
    "trajetH": 0.75,
    "description": "Île sacrée au torii flottant.",
    "photo": "Itsukushima-jinja",
-   "acces": "JR depuis Hiroshima jusqu'à Miyajimaguchi (~30 min), puis ferry (~10 min)."
+   "acces": "JR depuis Hiroshima jusqu'à Miyajimaguchi (~30 min), puis ferry (~10 min).",
+   "commons": "Miyajima Japan"
   },
   {
    "id": "naoshima",
@@ -213,7 +227,8 @@
    "trajetH": 0,
    "description": "Île de l'art contemporain sur la mer intérieure : musées de Tadao Ando, citrouilles de Yayoi Kusama.",
    "photo": "Naoshima",
-   "acces": "Shinkansen jusqu'à Okayama, JR Uno Line jusqu'à Uno (~55 min, parfois changement à Chayamachi), puis ferry pour Miyanoura (~20 min, environ toutes les heures)."
+   "acces": "Shinkansen jusqu'à Okayama, JR Uno Line jusqu'à Uno (~55 min, parfois changement à Chayamachi), puis ferry pour Miyanoura (~20 min, environ toutes les heures).",
+   "commons": "Naoshima Japan"
   },
   {
    "id": "kanazawa",
@@ -228,7 +243,8 @@
    "trajetH": 0,
    "description": "Jardins, maisons de thé et feuille d'or.",
    "photo": "Kanazawa",
-   "acces": ""
+   "acces": "",
+   "commons": "Kanazawa Japan"
   },
   {
    "id": "shirakawago",
@@ -243,7 +259,8 @@
    "trajetH": 1.25,
    "description": "Village de fermes aux toits de chaume.",
    "photo": "Shirakawa-gō",
-   "acces": "Bus Nohi depuis Takayama (~50 min) ou Kanazawa (~1 h 15), à réserver."
+   "acces": "Bus Nohi depuis Takayama (~50 min) ou Kanazawa (~1 h 15), à réserver.",
+   "commons": "Shirakawa-go Japan"
   },
   {
    "id": "takayama",
@@ -258,7 +275,8 @@
    "trajetH": 0,
    "description": "Vieille ville de montagne en bois.",
    "photo": "Takayama (Gifu)",
-   "acces": ""
+   "acces": "",
+   "commons": "Takayama Japan"
   },
   {
    "id": "kawaguchiko",
@@ -273,7 +291,8 @@
    "trajetH": 0,
    "description": "Lac au pied du mont Fuji.",
    "photo": "Lac Kawaguchi",
-   "acces": ""
+   "acces": "",
+   "commons": "Kawaguchiko Japan"
   },
   {
    "id": "hakone",
@@ -288,7 +307,8 @@
    "trajetH": 0,
    "description": "Montagnes, onsen et vues sur le Fuji.",
    "photo": "Hakone",
-   "acces": ""
+   "acces": "",
+   "commons": "Hakone Japan"
   },
   {
    "id": "kamakura",
@@ -303,7 +323,8 @@
    "trajetH": 1.0,
    "description": "Grand Bouddha et temples en bord de mer.",
    "photo": "Kamakura",
-   "acces": "JR Yokosuka Line depuis Tokyo (~1 h)."
+   "acces": "JR Yokosuka Line depuis Tokyo (~1 h).",
+   "commons": "Kamakura Japan"
   },
   {
    "id": "nikko",
@@ -318,7 +339,8 @@
    "trajetH": 2.0,
    "description": "Sanctuaires dans la forêt et cascades.",
    "photo": "Nikkō",
-   "acces": "Tobu Limited Express depuis Asakusa (~2 h), ou Shinkansen jusqu'à Utsunomiya puis JR Nikko Line."
+   "acces": "Tobu Limited Express depuis Asakusa (~2 h), ou Shinkansen jusqu'à Utsunomiya puis JR Nikko Line.",
+   "commons": "Nikko Japan"
   },
   {
    "id": "tokyo",
@@ -333,7 +355,8 @@
    "trajetH": 0,
    "description": "Mégapole : quartiers contrastés, musées immersifs, pop culture.",
    "photo": "Tokyo",
-   "acces": ""
+   "acces": "",
+   "commons": "Tokyo Japan"
   },
   {
    "id": "nagoya",
@@ -348,7 +371,8 @@
    "trajetH": 0,
    "description": "Grande ville du centre, porte d'entrée du parc Ghibli.",
    "photo": "Nagoya",
-   "acces": ""
+   "acces": "",
+   "commons": "Nagoya Japan"
   },
   {
    "id": "nagano",
@@ -363,7 +387,8 @@
    "trajetH": 0,
    "description": "Montagnes des Alpes japonaises, temple Zenko-ji et singes des neiges.",
    "photo": "Nagano (ville)",
-   "acces": ""
+   "acces": "",
+   "commons": "Nagano Japan"
   },
   {
    "id": "matsumoto",
@@ -378,7 +403,8 @@
    "trajetH": 1.0,
    "description": "Château noir original et vieille ville.",
    "photo": "Château de Matsumoto",
-   "acces": "Express Shinano depuis Nagano (~50 min) ; bus depuis Takayama (~2 h 30)."
+   "acces": "Express Shinano depuis Nagano (~50 min) ; bus depuis Takayama (~2 h 30).",
+   "commons": "Matsumoto Japan"
   },
   {
    "id": "kobe",
@@ -393,7 +419,8 @@
    "trajetH": 0.5,
    "description": "Port cosmopolite, bœuf de Kobe.",
    "photo": "Kōbe",
-   "acces": "JR depuis Osaka (~25 min) ou Kyoto (~50 min)."
+   "acces": "JR depuis Osaka (~25 min) ou Kyoto (~50 min).",
+   "commons": "Kobe Japan"
   },
   {
    "id": "koyasan",
@@ -408,7 +435,8 @@
    "trajetH": 2.0,
    "description": "Montagne sacrée aux 100 temples.",
    "photo": "Kōya-san",
-   "acces": "Nankai depuis Namba jusqu'à Gokurakubashi, puis funiculaire et bus (~2 h)."
+   "acces": "Nankai depuis Namba jusqu'à Gokurakubashi, puis funiculaire et bus (~2 h).",
+   "commons": "Koya-san Japan"
   },
   {
    "id": "yokohama",
@@ -423,7 +451,8 @@
    "trajetH": 0.75,
    "description": "Port moderne, quartier chinois et musée Cup Noodles.",
    "photo": "Yokohama",
-   "acces": "JR ou Tokyu depuis Tokyo / Shibuya (~30-40 min)."
+   "acces": "JR ou Tokyu depuis Tokyo / Shibuya (~30-40 min).",
+   "commons": "Yokohama Japan"
   },
   {
    "id": "kawagoe",
@@ -438,7 +467,8 @@
    "trajetH": 0.75,
    "description": "« Petit Edo » : maisons-entrepôts et ruelle des bonbons.",
    "photo": "Kawagoe (Saitama)",
-   "acces": "Tobu Tojo Line depuis Ikebukuro (~30 min)."
+   "acces": "Tobu Tojo Line depuis Ikebukuro (~30 min).",
+   "commons": "Kawagoe Japan"
   },
   {
    "id": "hitachi",
@@ -453,7 +483,8 @@
    "trajetH": 1.75,
    "description": "Parc floral en bord de mer.",
    "photo": "Parc maritime national de Hitachi",
-   "acces": "Train jusqu'à Katsuta (~1 h 15 depuis Shinagawa), puis bus jusqu'au parc (~15-20 min)."
+   "acces": "Train jusqu'à Katsuta (~1 h 15 depuis Shinagawa), puis bus jusqu'au parc (~15-20 min).",
+   "commons": "Hitachi Seaside Park"
   },
   {
    "id": "kinosaki",
@@ -468,7 +499,8 @@
    "trajetH": 0,
    "description": "Village thermal au bord d'un canal : on passe de bain en bain en yukata.",
    "photo": "Kinosaki Onsen",
-   "acces": "Limited Express Kinosaki depuis Kyoto (~2 h 25) ou Konotori depuis Osaka (~2 h 45), couverts par le JR Pass."
+   "acces": "Limited Express Kinosaki depuis Kyoto (~2 h 25) ou Konotori depuis Osaka (~2 h 45), couverts par le JR Pass.",
+   "commons": "Kinosaki Onsen canal"
   },
   {
    "id": "arima",
@@ -483,7 +515,8 @@
    "trajetH": 1.0,
    "description": "Un des plus anciens onsen du Japon, dans les montagnes derrière Kobe.",
    "photo": "Arima Onsen",
-   "acces": "Bus direct depuis Osaka (Umeda, ~1 h) ou train Kobe Dentetsu depuis Kobe (~40 min)."
+   "acces": "Bus direct depuis Osaka (Umeda, ~1 h) ou train Kobe Dentetsu depuis Kobe (~40 min).",
+   "commons": "Arima Onsen"
   },
   {
    "id": "okunoshima",
@@ -498,7 +531,8 @@
    "trajetH": 1.5,
    "description": "Petite île peuplée de centaines de lapins en liberté.",
    "photo": "Ōkunoshima",
-   "acces": "JR jusqu'à Tadanoumi (~1 h 30 depuis Hiroshima, changement à Mihara), puis ferry (~15 min)."
+   "acces": "JR jusqu'à Tadanoumi (~1 h 30 depuis Hiroshima, changement à Mihara), puis ferry (~15 min).",
+   "commons": "Okunoshima island"
   },
   {
    "id": "nakasendo",
@@ -513,7 +547,8 @@
    "trajetH": 1.75,
    "description": "Anciens relais de poste de la route Nakasendo, reliés par un sentier en forêt.",
    "photo": "Tsumago-juku",
-   "acces": "JR Chuo Line depuis Nagoya jusqu'à Nakatsugawa (~1 h 15), puis bus pour Magome (~25 min) ; retour depuis Tsumago par bus jusqu'à Nagiso."
+   "acces": "JR Chuo Line depuis Nagoya jusqu'à Nakatsugawa (~1 h 15), puis bus pour Magome (~25 min) ; retour depuis Tsumago par bus jusqu'à Nagiso.",
+   "commons": "Tsumago-juku"
   },
   {
    "id": "omiya",
@@ -528,7 +563,8 @@
    "trajetH": 0.5,
    "description": "Musée du chemin de fer, village du bonsaï et grand sanctuaire Hikawa.",
    "photo": "Hikawa-jinja (Saitama)",
-   "acces": "JR Utsunomiya / Takasaki ou Shonan-Shinjuku depuis Tokyo, Ueno ou Shinjuku (~30 min). Kawagoe est à 20 min."
+   "acces": "JR Utsunomiya / Takasaki ou Shonan-Shinjuku depuis Tokyo, Ueno ou Shinjuku (~30 min). Kawagoe est à 20 min.",
+   "commons": "Hikawa Shrine Omiya"
   }
  ],
  "activites": [
@@ -548,7 +584,9 @@
    "conseil": "Plus spectaculaire à la tombée de la nuit.",
    "resume": "Néons, canal et street food (takoyaki, kushikatsu).",
    "photo": "Dōtonbori",
-   "groupe": "minami"
+   "groupe": "minami",
+   "photoEn": "Dōtonbori",
+   "commons": "Dōtonbori Osaka"
   },
   {
    "id": "osaka-chateau",
@@ -566,7 +604,9 @@
    "conseil": "",
    "resume": "Donjon-musée et grand parc autour des douves.",
    "photo": "Château d'Osaka",
-   "groupe": "osaka-chateau"
+   "groupe": "osaka-chateau",
+   "photoEn": "Osaka Castle",
+   "commons": "Osaka Castle"
   },
   {
    "id": "osaka-kaiyukan",
@@ -584,7 +624,9 @@
    "conseil": "Billets en ligne conseillés pour éviter la file.",
    "resume": "Un des plus grands aquariums du monde, avec un requin-baleine.",
    "photo": "Kaiyukan",
-   "groupe": "osaka-baie"
+   "groupe": "osaka-baie",
+   "photoEn": "Osaka Aquarium Kaiyukan",
+   "commons": "Osaka Aquarium Kaiyukan"
   },
   {
    "id": "osaka-usj",
@@ -607,7 +649,9 @@
     "note": "Billet daté + Express Pass ou accès à horaire pour Super Nintendo World et Harry Potter (site officiel USJ ou Klook)."
    },
    "resume": "Parc d'attractions avec Super Nintendo World.",
-   "photo": "Universal Studios Japan"
+   "photo": "Universal Studios Japan",
+   "photoEn": "Universal Studios Japan",
+   "commons": "Universal Studios Japan Osaka"
   },
   {
    "id": "osaka-shinsekai",
@@ -625,7 +669,9 @@
    "conseil": "",
    "resume": "Quartier rétro des années 1920, ambiance populaire.",
    "photo": "Shinsekai",
-   "groupe": "tennoji"
+   "groupe": "tennoji",
+   "photoEn": "Shinsekai",
+   "commons": "Shinsekai Osaka"
   },
   {
    "id": "osaka-kuromon",
@@ -643,7 +689,9 @@
    "conseil": "Venir le matin, beaucoup d'étals ferment tôt.",
    "resume": "Marché couvert : fruits de mer et en-cas à goûter sur place.",
    "photo": "Kuromon Ichiba",
-   "groupe": "minami"
+   "groupe": "minami",
+   "photoEn": "Kuromon Market",
+   "commons": "Kuromon Market Osaka"
   },
   {
    "id": "osaka-umeda-sky",
@@ -661,7 +709,9 @@
    "conseil": "Magnifique au coucher du soleil.",
    "resume": "Observatoire en plein air entre deux tours.",
    "photo": "Umeda Sky Building",
-   "groupe": "kita"
+   "groupe": "kita",
+   "photoEn": "Umeda Sky Building",
+   "commons": "Umeda Sky Building Osaka"
   },
   {
    "id": "osaka-cupnoodles",
@@ -678,7 +728,9 @@
    "tampon": false,
    "conseil": "À 30 min du centre ; certains ateliers se réservent.",
    "resume": "Créer et décorer son propre pot de nouilles.",
-   "photo": "Musée des nouilles instantanées Momofuku Andō"
+   "photo": "Musée des nouilles instantanées Momofuku Andō",
+   "photoEn": "Momofuku Ando Instant Ramen Museum",
+   "commons": "Momofuku Ando Instant Ramen Museum Osaka"
   },
   {
    "id": "osaka-sumiyoshi",
@@ -695,7 +747,9 @@
    "tampon": true,
    "conseil": "",
    "resume": "Un des plus anciens sanctuaires, pont rouge en arc.",
-   "photo": "Sumiyoshi-taisha"
+   "photo": "Sumiyoshi-taisha",
+   "photoEn": "Sumiyoshi-taisha",
+   "commons": "Sumiyoshi-taisha Osaka"
   },
   {
    "id": "kyoto-fushimi",
@@ -802,7 +856,9 @@
      "Descente : revenir par le même chemin ou par les sentiers moins fréquentés depuis Yotsutsuji."
     ],
     "enfant": "Avec une enfant de 11 ans : viser le carrefour Yotsutsuji (vue + pause), puis décider ensemble de continuer vers le sommet (environ 45 min de plus aller-retour)."
-   }
+   },
+   "photoEn": "Fushimi Inari-taisha",
+   "commons": "Fushimi Inari-taisha Kyoto"
   },
   {
    "id": "kyoto-kinkakuji",
@@ -820,7 +876,9 @@
    "conseil": "",
    "resume": "Pavillon recouvert de feuille d'or au bord d'un étang.",
    "photo": "Kinkaku-ji",
-   "groupe": "kyoto-nord-ouest"
+   "groupe": "kyoto-nord-ouest",
+   "photoEn": "Kinkaku-ji",
+   "commons": "Kinkaku-ji Kyoto"
   },
   {
    "id": "kyoto-arashiyama",
@@ -838,7 +896,9 @@
    "conseil": "La bambouseraie est plus calme avant 8 h.",
    "resume": "Forêt de bambous, pont Togetsukyo et temple Tenryu-ji.",
    "photo": "Arashiyama",
-   "groupe": "arashiyama"
+   "groupe": "arashiyama",
+   "photoEn": "Arashiyama",
+   "commons": "Arashiyama Kyoto"
   },
   {
    "id": "kyoto-monkey",
@@ -856,7 +916,9 @@
    "conseil": "À combiner avec Arashiyama.",
    "resume": "Montée de 20 min pour approcher des macaques et voir Kyoto d'en haut.",
    "photo": "Iwatayama",
-   "groupe": "arashiyama"
+   "groupe": "arashiyama",
+   "photoEn": "Arashiyama Monkey Park Iwatayama",
+   "commons": "Iwatayama Monkey Park"
   },
   {
    "id": "kyoto-kiyomizu",
@@ -874,7 +936,9 @@
    "conseil": "",
    "resume": "Temple sur pilotis et ruelles pavées commerçantes.",
    "photo": "Kiyomizu-dera",
-   "groupe": "kyoto-est"
+   "groupe": "kyoto-est",
+   "photoEn": "Kiyomizu-dera",
+   "commons": "Kiyomizu-dera Kyoto"
   },
   {
    "id": "kyoto-gion",
@@ -892,7 +956,9 @@
    "conseil": "En fin de journée ; ne pas photographier les geiko de près.",
    "resume": "Maisons de thé en bois et ruelle Hanamikoji.",
    "photo": "Gion",
-   "groupe": "kyoto-est"
+   "groupe": "kyoto-est",
+   "photoEn": "Gion",
+   "commons": "Gion Kyoto"
   },
   {
    "id": "kyoto-nishiki",
@@ -910,7 +976,9 @@
    "conseil": "",
    "resume": "« La cuisine de Kyoto » : 400 m d'étals couverts.",
    "photo": "Marché Nishiki",
-   "groupe": "kyoto-centre"
+   "groupe": "kyoto-centre",
+   "photoEn": "Nishiki Market",
+   "commons": "Nishiki Market Kyoto"
   },
   {
    "id": "kyoto-ginkakuji",
@@ -929,7 +997,9 @@
    "resume": "Pavillon d'argent, jardin de sable et balade le long d'un canal.",
    "photo": "Ginkaku-ji",
    "groupe": "kyoto-nord-est",
-   "saison": "Juin : lucioles possibles le long du chemin de la Philosophie à la nuit tombée (début à mi-juin)."
+   "saison": "Juin : lucioles possibles le long du chemin de la Philosophie à la nuit tombée (début à mi-juin).",
+   "photoEn": "Ginkaku-ji",
+   "commons": "Ginkaku-ji Kyoto"
   },
   {
    "id": "kyoto-kimono",
@@ -947,7 +1017,9 @@
    "conseil": "Réserver la location ; tailles enfant disponibles.",
    "resume": "Location de kimono pour la journée dans le vieux Kyoto.",
    "photo": "Kimono",
-   "groupe": "kyoto-est"
+   "groupe": "kyoto-est",
+   "commons": "Kimono rental Higashiyama Kyoto",
+   "commonsDabord": true
   },
   {
    "id": "kyoto-the",
@@ -965,7 +1037,9 @@
    "conseil": "",
    "resume": "Initiation au rituel du thé matcha.",
    "photo": "Cérémonie du thé japonaise",
-   "groupe": "kyoto-est"
+   "groupe": "kyoto-est",
+   "commons": "Japanese tea ceremony Kyoto",
+   "commonsDabord": true
   },
   {
    "id": "kyoto-railway",
@@ -983,7 +1057,9 @@
    "conseil": "Idéal par temps de pluie.",
    "resume": "Shinkansen, locomotives à vapeur et simulateurs.",
    "photo": "Musée ferroviaire de Kyoto",
-   "groupe": "kyoto-sud"
+   "groupe": "kyoto-sud",
+   "photoEn": "Kyoto Railway Museum",
+   "commons": "Kyoto Railway Museum"
   },
   {
    "id": "kyoto-manga",
@@ -1001,7 +1077,9 @@
    "conseil": "",
    "resume": "Des milliers de mangas à lire sur place.",
    "photo": "Kyoto International Manga Museum",
-   "groupe": "kyoto-centre"
+   "groupe": "kyoto-centre",
+   "photoEn": "Kyoto International Manga Museum",
+   "commons": "Kyoto International Manga Museum"
   },
   {
    "id": "kyoto-toei",
@@ -1019,7 +1097,9 @@
    "conseil": "",
    "resume": "Décors de films d'époque, spectacles de ninjas et samouraïs.",
    "photo": "Toei Kyoto Studio Park",
-   "groupe": "arashiyama"
+   "groupe": "arashiyama",
+   "photoEn": "Toei Kyoto Studio Park",
+   "commons": "Toei Kyoto Studio Park"
   },
   {
    "id": "kyoto-nijo",
@@ -1037,7 +1117,9 @@
    "conseil": "",
    "resume": "Résidence du shogun aux parquets « rossignol » qui chantent.",
    "photo": "Château de Nijō",
-   "groupe": "kyoto-centre"
+   "groupe": "kyoto-centre",
+   "photoEn": "Nijō Castle",
+   "commons": "Nijō Castle Kyoto"
   },
   {
    "id": "nara-parc",
@@ -1145,7 +1227,10 @@
      "Todai-ji est plus calme tôt le matin ou après 15 h."
     ],
     "enfant": "Les biscuits pour daims et le passage dans le pilier du Todai-ji sont deux grands moments pour une enfant ; prévoir des lingettes."
-   }
+   },
+   "photoEn": "Nara Park",
+   "commons": "Nara Park deer",
+   "commonsDabord": true
   },
   {
    "id": "nara-todaiji",
@@ -1163,7 +1248,9 @@
    "conseil": "Passer dans le trou du pilier porterait chance.",
    "resume": "Immense statue en bronze dans un gigantesque bâtiment en bois.",
    "photo": "Tōdai-ji",
-   "groupe": "nara"
+   "groupe": "nara",
+   "photoEn": "Tōdai-ji",
+   "commons": "Tōdai-ji Nara"
   },
   {
    "id": "nara-kasuga",
@@ -1181,7 +1268,9 @@
    "conseil": "",
    "resume": "Sanctuaire aux milliers de lanternes.",
    "photo": "Kasuga-taisha",
-   "groupe": "nara"
+   "groupe": "nara",
+   "photoEn": "Kasuga-taisha",
+   "commons": "Kasuga-taisha Nara"
   },
   {
    "id": "uji-byodoin",
@@ -1198,7 +1287,9 @@
    "tampon": true,
    "conseil": "",
    "resume": "Le pavillon du Phénix, gravé sur la pièce de 10 yens.",
-   "photo": "Byōdō-in"
+   "photo": "Byōdō-in",
+   "photoEn": "Byōdō-in",
+   "commons": "Byōdō-in Uji"
   },
   {
    "id": "uji-nintendo",
@@ -1220,7 +1311,9 @@
     "note": "Inscription au tirage au sort pendant le mois indiqué (compte Nintendo)."
    },
    "resume": "Histoire de Nintendo et jeux interactifs géants.",
-   "photo": "Nintendo Museum"
+   "photo": "Nintendo Museum",
+   "photoEn": "Nintendo Museum",
+   "commons": "Nintendo Museum Uji"
   },
   {
    "id": "uji-matcha",
@@ -1237,7 +1330,9 @@
    "tampon": false,
    "conseil": "",
    "resume": "Maisons de thé historiques le long de la rivière Uji.",
-   "photo": "Uji (Kyoto)"
+   "photo": "Uji (Kyoto)",
+   "commons": "Byodoin Omotesando Uji tea shop",
+   "commonsDabord": true
   },
   {
    "id": "himeji-chateau",
@@ -1254,7 +1349,9 @@
    "tampon": true,
    "conseil": "Beaucoup d'escaliers raides à l'intérieur.",
    "resume": "Le « Héron blanc », château original classé à l'UNESCO.",
-   "photo": "Château de Himeji"
+   "photo": "Château de Himeji",
+   "photoEn": "Himeji Castle",
+   "commons": "Himeji Castle"
   },
   {
    "id": "hiroshima-memorial",
@@ -1272,7 +1369,9 @@
    "conseil": "Certaines salles sont éprouvantes : à préparer avec un enfant.",
    "resume": "Parc, dôme de Genbaku et musée sur la bombe atomique.",
    "photo": "Mémorial pour la paix d'Hiroshima",
-   "groupe": "hiroshima-centre"
+   "groupe": "hiroshima-centre",
+   "photoEn": "Hiroshima Peace Memorial",
+   "commons": "Hiroshima Peace Memorial"
   },
   {
    "id": "hiroshima-okonomiyaki",
@@ -1290,7 +1389,9 @@
    "conseil": "",
    "resume": "Immeuble entier de comptoirs d'okonomiyaki.",
    "photo": "Okonomiyaki",
-   "groupe": "hiroshima-centre"
+   "groupe": "hiroshima-centre",
+   "commons": "Okonomimura Hiroshima",
+   "commonsDabord": true
   },
   {
    "id": "hiroshima-chateau",
@@ -1308,7 +1409,9 @@
    "conseil": "",
    "resume": "Château reconstruit, musée sur les samouraïs.",
    "photo": "Château de Hiroshima",
-   "groupe": "hiroshima-centre"
+   "groupe": "hiroshima-centre",
+   "photoEn": "Hiroshima Castle",
+   "commons": "Hiroshima Castle"
   },
   {
    "id": "miyajima-itsukushima",
@@ -1326,7 +1429,9 @@
    "conseil": "Vérifier les horaires des marées : à marée basse on marche jusqu'au torii.",
    "resume": "Le célèbre torii qui semble flotter à marée haute.",
    "photo": "Itsukushima-jinja",
-   "groupe": "miyajima"
+   "groupe": "miyajima",
+   "photoEn": "Itsukushima Shrine",
+   "commons": "Itsukushima Shrine Miyajima"
   },
   {
    "id": "miyajima-misen",
@@ -1344,7 +1449,9 @@
    "conseil": "",
    "resume": "Téléphérique et randonnée jusqu'au sommet, vue sur la mer intérieure.",
    "photo": "Mont Misen",
-   "groupe": "miyajima"
+   "groupe": "miyajima",
+   "photoEn": "Mount Misen",
+   "commons": "Mount Misen Miyajima"
   },
   {
    "id": "naoshima-chichu",
@@ -1359,7 +1466,9 @@
    "lon": 133.9908,
    "reservation": true,
    "tampon": false,
-   "conseil": "Billet à heure fixe à réserver en ligne ; fermé le lundi (vérifier le calendrier)."
+   "conseil": "Billet à heure fixe à réserver en ligne ; fermé le lundi (vérifier le calendrier).",
+   "photoEn": "Chichu Art Museum",
+   "commons": "Chichu Art Museum Naoshima"
   },
   {
    "id": "naoshima-benesse",
@@ -1374,7 +1483,9 @@
    "lon": 133.995,
    "reservation": false,
    "tampon": false,
-   "conseil": "Navette gratuite depuis Tsutsuji-so ; fermé certains lundis."
+   "conseil": "Navette gratuite depuis Tsutsuji-so ; fermé certains lundis.",
+   "photoEn": "Benesse House",
+   "commons": "Benesse House Naoshima"
   },
   {
    "id": "naoshima-honmura",
@@ -1389,7 +1500,9 @@
    "lon": 134.0095,
    "reservation": false,
    "tampon": false,
-   "conseil": "Billet combiné en vente à Honmura ; certaines maisons demandent un créneau."
+   "conseil": "Billet combiné en vente à Honmura ; certaines maisons demandent un créneau.",
+   "photoEn": "Art House Project",
+   "commons": "Art House Project Naoshima"
   },
   {
    "id": "kanazawa-kenrokuen",
@@ -1406,7 +1519,9 @@
    "tampon": false,
    "conseil": "",
    "resume": "Un des trois plus beaux jardins du Japon.",
-   "photo": "Kenroku-en"
+   "photo": "Kenroku-en",
+   "photoEn": "Kenroku-en",
+   "commons": "Kenroku-en Kanazawa"
   },
   {
    "id": "kanazawa-higashi",
@@ -1423,7 +1538,9 @@
    "tampon": false,
    "conseil": "",
    "resume": "Quartier de maisons de thé ; glaces à la feuille d'or.",
-   "photo": "Higashi Chaya"
+   "photo": "Higashi Chaya",
+   "photoEn": "Higashi Chaya District",
+   "commons": "Higashi Chaya District Kanazawa"
   },
   {
    "id": "kanazawa-21",
@@ -1440,7 +1557,9 @@
    "tampon": false,
    "conseil": "",
    "resume": "Art contemporain ludique, dont la célèbre « piscine ».",
-   "photo": "Musée d'art contemporain du XXIe siècle de Kanazawa"
+   "photo": "Musée d'art contemporain du XXIe siècle de Kanazawa",
+   "photoEn": "21st Century Museum of Contemporary Art, Kanazawa",
+   "commons": "21st Century Museum of Contemporary Art Kanazawa"
   },
   {
    "id": "kanazawa-omicho",
@@ -1457,7 +1576,9 @@
    "tampon": false,
    "conseil": "",
    "resume": "Marché aux poissons et bols de fruits de mer.",
-   "photo": "Marché Ōmichō"
+   "photo": "Marché Ōmichō",
+   "photoEn": "Ōmi-chō Market",
+   "commons": "Ōmi-chō Market Kanazawa"
   },
   {
    "id": "kanazawa-ninja",
@@ -1474,7 +1595,9 @@
    "tampon": true,
    "conseil": "Visite guidée uniquement, sur réservation.",
    "resume": "Pièges, passages secrets et escaliers cachés.",
-   "photo": "Myōryū-ji"
+   "photo": "Myōryū-ji",
+   "photoEn": "Myōryū-ji",
+   "commons": "Myoryuji Kanazawa"
   },
   {
    "id": "shirakawago-village",
@@ -1491,7 +1614,9 @@
    "tampon": false,
    "conseil": "Bus depuis Takayama ou Kanazawa : réserver le trajet.",
    "resume": "Fermes gassho aux grands toits de chaume, classées UNESCO.",
-   "photo": "Shirakawa-gō"
+   "photo": "Shirakawa-gō",
+   "photoEn": "Shirakawa-gō",
+   "commons": "Shirakawa-gō Shirakawa-go"
   },
   {
    "id": "takayama-sanmachi",
@@ -1508,7 +1633,9 @@
    "tampon": false,
    "conseil": "",
    "resume": "Rues de maisons marchandes en bois et brasseries de saké.",
-   "photo": "Takayama"
+   "photo": "Takayama",
+   "commons": "Sanmachi Suji Takayama",
+   "commonsDabord": true
   },
   {
    "id": "takayama-marche",
@@ -1525,7 +1652,9 @@
    "tampon": false,
    "conseil": "Le matin uniquement.",
    "resume": "Marché le long de la rivière : fruits, pickles, artisanat.",
-   "photo": "Takayama"
+   "photo": "Takayama",
+   "commons": "Miyagawa morning market Takayama",
+   "commonsDabord": true
   },
   {
    "id": "takayama-hidanosato",
@@ -1542,7 +1671,9 @@
    "tampon": false,
    "conseil": "",
    "resume": "Village-musée de maisons traditionnelles de montagne.",
-   "photo": "Hida no Sato"
+   "photo": "Hida no Sato",
+   "photoEn": "Hida Folk Village",
+   "commons": "Hida Folk Village Takayama"
   },
   {
    "id": "hakone-boucle",
@@ -1559,7 +1690,9 @@
    "tampon": true,
    "conseil": "Le Hakone Free Pass couvre la boucle.",
    "resume": "Train de montagne, téléphérique, Owakudani et bateau pirate sur le lac Ashi.",
-   "photo": "Hakone"
+   "photo": "Hakone",
+   "commons": "Lake Ashi sightseeing cruise Hakone",
+   "commonsDabord": true
   },
   {
    "id": "hakone-openair",
@@ -1576,7 +1709,9 @@
    "tampon": false,
    "conseil": "",
    "resume": "Sculptures géantes dans un parc, structures à escalader pour les enfants.",
-   "photo": "Musée en plein air de Hakone"
+   "photo": "Musée en plein air de Hakone",
+   "photoEn": "Hakone Open-Air Museum",
+   "commons": "Hakone Open-Air Museum"
   },
   {
    "id": "hakone-onsen",
@@ -1593,7 +1728,9 @@
    "tampon": false,
    "conseil": "Les tatouages peuvent être refusés ; privilégier un bain privatif.",
    "resume": "Sources chaudes en ryokan ou bains publics.",
-   "photo": "Onsen"
+   "photo": "Onsen",
+   "commons": "Hakone Yumoto onsen",
+   "commonsDabord": true
   },
   {
    "id": "kawaguchiko-chureito",
@@ -1612,7 +1749,9 @@
    "resume": "La vue de carte postale : pagode rouge et mont Fuji.",
    "photo": "Pagode Chūreitō",
    "groupe": "fuji-est",
-   "saison": "Juin = saison des pluies (tsuyu) : le Fuji est souvent caché par les nuages. Regarder la météo et les webcams la veille, et garder une solution de repli."
+   "saison": "Juin = saison des pluies (tsuyu) : le Fuji est souvent caché par les nuages. Regarder la météo et les webcams la veille, et garder une solution de repli.",
+   "photoEn": "Chūreitō",
+   "commons": "Chūreitō Kawaguchiko"
   },
   {
    "id": "kawaguchiko-lac",
@@ -1631,7 +1770,9 @@
    "resume": "Vélo, téléphérique Kachi Kachi et bords du lac.",
    "photo": "Lac Kawaguchi",
    "groupe": "fuji-lac",
-   "saison": "Juin : Fuji souvent dans les nuages ; les matins sont en général plus dégagés."
+   "saison": "Juin : Fuji souvent dans les nuages ; les matins sont en général plus dégagés.",
+   "photoEn": "Lake Kawaguchi",
+   "commons": "Lake Kawaguchi Kawaguchiko"
   },
   {
    "id": "kawaguchiko-fujiq",
@@ -1648,7 +1789,9 @@
    "tampon": false,
    "conseil": "Vérifier les tailles minimales des attractions.",
    "resume": "Parc aux montagnes russes records.",
-   "photo": "Fuji-Q Highland"
+   "photo": "Fuji-Q Highland",
+   "photoEn": "Fuji-Q Highland",
+   "commons": "Fuji-Q Highland Kawaguchiko"
   },
   {
    "id": "tokyo-sensoji",
@@ -1755,7 +1898,9 @@
      "Kappabashi (couteaux, faux plats) et le sanctuaire Imado (chats porte-bonheur) sont un peu plus loin : à ajouter si le temps le permet."
     ],
     "enfant": "Hanayashiki, le melon pan géant et le tirage de l'omikuji plaisent beaucoup aux enfants."
-   }
+   },
+   "photoEn": "Sensō-ji",
+   "commons": "Sensō-ji Tokyo"
   },
   {
    "id": "tokyo-shibuya",
@@ -1773,7 +1918,9 @@
    "conseil": "",
    "resume": "Le passage piéton le plus célèbre du monde.",
    "photo": "Carrefour de Shibuya",
-   "groupe": "shibuya"
+   "groupe": "shibuya",
+   "photoEn": "Shibuya Crossing",
+   "commons": "Shibuya Crossing Tokyo"
   },
   {
    "id": "tokyo-shibuyasky",
@@ -1797,7 +1944,10 @@
    },
    "resume": "Toit-terrasse vitré à 230 m au-dessus de Shibuya.",
    "photo": "Shibuya Scramble Square",
-   "groupe": "shibuya"
+   "groupe": "shibuya",
+   "photoEn": "Shibuya Scramble Square",
+   "commons": "Shibuya Sky observation deck",
+   "commonsDabord": true
   },
   {
    "id": "tokyo-harajuku",
@@ -1894,7 +2044,9 @@
      "Un café à chats ou à animaux existe dans le quartier : choisir un lieu qui respecte les animaux."
     ],
     "enfant": "Le quartier idéal pour une enfant de 11 ans : crêpes, purikura et Kiddy Land."
-   }
+   },
+   "photoEn": "Takeshita Street",
+   "commons": "Takeshita Street Harajuku"
   },
   {
    "id": "tokyo-teamlab-planets",
@@ -1918,7 +2070,9 @@
    },
    "resume": "Musée immersif où l'on marche pieds nus dans l'eau et la lumière.",
    "photo": "teamLab Planets",
-   "groupe": "baie"
+   "groupe": "baie",
+   "photoEn": "teamLab Planets",
+   "commons": "teamLab Planets Tokyo"
   },
   {
    "id": "tokyo-teamlab-borderless",
@@ -1942,7 +2096,9 @@
    },
    "resume": "Œuvres numériques sans frontières qui se déplacent de salle en salle.",
    "photo": "teamLab Borderless",
-   "groupe": "roppongi"
+   "groupe": "roppongi",
+   "photoEn": "teamLab Borderless",
+   "commons": "teamLab Borderless Tokyo"
   },
   {
    "id": "tokyo-ghibli",
@@ -1966,7 +2122,9 @@
     "note": "Lawson Ticket, vente pour tout le mois suivant."
    },
    "resume": "L'univers de Miyazaki, court-métrage exclusif.",
-   "photo": "Musée Ghibli"
+   "photo": "Musée Ghibli",
+   "photoEn": "Ghibli Museum",
+   "commons": "Ghibli Museum Tokyo"
   },
   {
    "id": "tokyo-harrypotter",
@@ -1983,7 +2141,9 @@
    "tampon": false,
    "conseil": "Billets datés à réserver.",
    "resume": "Décors et costumes des films (Warner Bros. Studio Tour Tokyo).",
-   "photo": "Warner Bros. Studio Tour Tokyo"
+   "photo": "Warner Bros. Studio Tour Tokyo",
+   "photoEn": "Warner Bros. Studio Tour Tokyo – The Making of Harry Potter",
+   "commons": "Warner Bros. Studio Tour Tokyo – The Making of Harry Potter"
   },
   {
    "id": "tokyo-disneysea",
@@ -2006,7 +2166,9 @@
     "note": "Site ou appli officielle Tokyo Disney Resort, ou Klook."
    },
    "resume": "Parc Disney unique au monde, très apprécié des familles.",
-   "photo": "Tokyo DisneySea"
+   "photo": "Tokyo DisneySea",
+   "photoEn": "Tokyo DisneySea",
+   "commons": "Tokyo DisneySea"
   },
   {
    "id": "tokyo-disneyland",
@@ -2029,7 +2191,9 @@
     "note": "Site ou appli officielle Tokyo Disney Resort, ou Klook."
    },
    "resume": "Le parc Disney classique.",
-   "photo": "Tokyo Disneyland"
+   "photo": "Tokyo Disneyland",
+   "photoEn": "Tokyo Disneyland",
+   "commons": "Tokyo Disneyland"
   },
   {
    "id": "tokyo-akihabara",
@@ -2047,7 +2211,9 @@
    "conseil": "",
    "resume": "Jeux vidéo, manga, salles d'arcade.",
    "photo": "Akihabara",
-   "groupe": "ueno"
+   "groupe": "ueno",
+   "photoEn": "Akihabara",
+   "commons": "Akihabara Tokyo"
   },
   {
    "id": "tokyo-pokemon",
@@ -2064,7 +2230,9 @@
    "tampon": false,
    "conseil": "",
    "resume": "La grande boutique Pokémon (Ikebukuro).",
-   "photo": "Pokémon Center"
+   "photo": "Pokémon Center",
+   "commons": "Pokemon Center Mega Tokyo",
+   "commonsDabord": true
   },
   {
    "id": "tokyo-tsukiji",
@@ -2082,7 +2250,9 @@
    "conseil": "Le matin.",
    "resume": "Sushis, omelette tamagoyaki et brochettes de la mer.",
    "photo": "Marché de Tsukiji",
-   "groupe": "ginza"
+   "groupe": "ginza",
+   "photoEn": "Tsukiji Outer Market",
+   "commons": "Tsukiji Outer Market Tokyo"
   },
   {
    "id": "tokyo-ueno",
@@ -2100,7 +2270,9 @@
    "conseil": "",
    "resume": "Grand parc, musées et zoo.",
    "photo": "Parc d'Ueno",
-   "groupe": "ueno"
+   "groupe": "ueno",
+   "photoEn": "Ueno Park",
+   "commons": "Ueno Park Tokyo"
   },
   {
    "id": "tokyo-skytree",
@@ -2118,7 +2290,9 @@
    "conseil": "",
    "resume": "La plus haute tour du Japon (634 m).",
    "photo": "Tokyo Skytree",
-   "groupe": "asakusa"
+   "groupe": "asakusa",
+   "photoEn": "Tokyo Skytree",
+   "commons": "Tokyo Skytree"
   },
   {
    "id": "tokyo-odaiba",
@@ -2136,7 +2310,9 @@
    "conseil": "",
    "resume": "Île artificielle : Gundam géant, front de mer, centres de loisirs.",
    "photo": "Odaiba",
-   "groupe": "baie"
+   "groupe": "baie",
+   "photoEn": "Odaiba",
+   "commons": "Odaiba Tokyo"
   },
   {
    "id": "tokyo-miraikan",
@@ -2154,7 +2330,9 @@
    "conseil": "Parfait un jour de pluie.",
    "resume": "Musée des sciences et des robots.",
    "photo": "Miraikan",
-   "groupe": "baie"
+   "groupe": "baie",
+   "photoEn": "Miraikan",
+   "commons": "Miraikan Tokyo"
   },
   {
    "id": "tokyo-shinjuku-gyoen",
@@ -2172,7 +2350,9 @@
    "conseil": "",
    "resume": "Grand jardin aux styles japonais, anglais et français.",
    "photo": "Shinjuku Gyoen",
-   "groupe": "shinjuku"
+   "groupe": "shinjuku",
+   "photoEn": "Shinjuku Gyoen",
+   "commons": "Shinjuku Gyoen Tokyo"
   },
   {
    "id": "tokyo-shinjuku-soir",
@@ -2190,7 +2370,9 @@
    "conseil": "En début de soirée avec un enfant.",
    "resume": "Ruelles d'Omoide Yokocho, néons et tête de Godzilla.",
    "photo": "Shinjuku",
-   "groupe": "shinjuku"
+   "groupe": "shinjuku",
+   "photoEn": "Omoide Yokochō",
+   "commons": "Omoide Yokocho Shinjuku night"
   },
   {
    "id": "tokyo-sumo",
@@ -2208,7 +2390,9 @@
    "conseil": "Pas de tournoi à Tokyo en juin : passer par une visite réservée.",
    "heure": "07:30",
    "resume": "Assister à l'entraînement matinal d'une écurie de sumo.",
-   "photo": "Sumo"
+   "photo": "Sumo",
+   "commons": "Sumo stable morning practice",
+   "commonsDabord": true
   },
   {
    "id": "tokyo-cuisine",
@@ -2225,7 +2409,9 @@
    "tampon": false,
    "conseil": "",
    "resume": "Préparer sushis ou bento en famille.",
-   "photo": "Cuisine japonaise"
+   "photo": "Cuisine japonaise",
+   "commons": "Japanese cooking class",
+   "commonsDabord": true
   },
   {
    "id": "kamakura-daibutsu",
@@ -2327,7 +2513,9 @@
      "Goûter les shirasu, les petits poissons blancs de la baie."
     ],
     "enfant": "Entrer dans le Grand Bouddha et le petit train Enoden sont les moments forts pour une enfant."
-   }
+   },
+   "photoEn": "Kōtoku-in",
+   "commons": "Kōtoku-in Kamakura"
   },
   {
    "id": "kamakura-hasedera",
@@ -2346,7 +2534,9 @@
    "resume": "Temple à flanc de colline, célèbre pour ses hortensias en juin.",
    "photo": "Hase-dera (Kamakura)",
    "groupe": "kamakura-ouest",
-   "saison": "Juin : sentier des hortensias (souvent un ticket horaire à prendre sur place, files d'attente)."
+   "saison": "Juin : sentier des hortensias (souvent un ticket horaire à prendre sur place, files d'attente).",
+   "photoEn": "Hase-dera (Kamakura)",
+   "commons": "Hase-dera Kamakura"
   },
   {
    "id": "kamakura-enoshima",
@@ -2364,7 +2554,9 @@
    "conseil": "",
    "resume": "Île avec grottes, sanctuaires et phare.",
    "photo": "Enoshima",
-   "groupe": "kamakura-ouest"
+   "groupe": "kamakura-ouest",
+   "photoEn": "Enoshima",
+   "commons": "Enoshima Kamakura"
   },
   {
    "id": "nikko-toshogu",
@@ -2381,7 +2573,9 @@
    "tampon": true,
    "conseil": "",
    "resume": "Sanctuaire richement décoré, singes de la sagesse.",
-   "photo": "Nikkō Tōshō-gū"
+   "photo": "Nikkō Tōshō-gū",
+   "photoEn": "Nikkō Tōshō-gū",
+   "commons": "Nikkō Tōshō-gū Nikko"
   },
   {
    "id": "nikko-kegon",
@@ -2398,7 +2592,9 @@
    "tampon": false,
    "conseil": "",
    "resume": "Cascade de 97 m et lac de montagne.",
-   "photo": "Chutes de Kegon"
+   "photo": "Chutes de Kegon",
+   "photoEn": "Kegon Falls",
+   "commons": "Kegon Falls Nikko"
   },
   {
    "id": "nikko-edo",
@@ -2415,7 +2611,9 @@
    "tampon": false,
    "conseil": "",
    "resume": "Village d'époque Edo avec ninjas, samouraïs et spectacles.",
-   "photo": "Edo Wonderland Nikko Edomura"
+   "photo": "Edo Wonderland Nikko Edomura",
+   "photoEn": "Edo Wonderland Nikko Edomura",
+   "commons": "Edo Wonderland Nikko Edomura"
   },
   {
    "id": "nagoya-ghibli",
@@ -2513,7 +2711,9 @@
      "Vérifier sur le site officiel les jours de fermeture et les règles du moment (elles changent régulièrement)."
     ],
     "enfant": "Le parc n'a presque pas de manèges : c'est une visite de décors. À 11 ans, l'enfant ne peut plus jouer dans la ville des enfants (moins de 13 ans : à vérifier) mais adorera la maison de Satsuki et Mei."
-   }
+   },
+   "photoEn": "Ghibli Park",
+   "commons": "Ghibli Park Nagakute"
   },
   {
    "id": "nagoya-scmaglev",
@@ -2530,7 +2730,9 @@
    "tampon": false,
    "conseil": "Idéal par temps de pluie.",
    "resume": "Musée des trains : Shinkansen, train à sustentation magnétique, simulateurs.",
-   "photo": "SCMaglev and Railway Park"
+   "photo": "SCMaglev and Railway Park",
+   "photoEn": "SCMaglev and Railway Park",
+   "commons": "SCMaglev and Railway Park Nagoya"
   },
   {
    "id": "nagoya-legoland",
@@ -2547,7 +2749,9 @@
    "tampon": false,
    "conseil": "Plutôt pour les moins de 12 ans.",
    "resume": "Parc Lego : attractions et Miniland du Japon en briques.",
-   "photo": "Legoland Japan"
+   "photo": "Legoland Japan",
+   "photoEn": "Legoland Japan Resort",
+   "commons": "Legoland Japan Resort Nagoya"
   },
   {
    "id": "nagoya-chateau",
@@ -2565,7 +2769,9 @@
    "conseil": "",
    "resume": "Château aux dauphins dorés et palais Honmaru.",
    "photo": "Château de Nagoya",
-   "groupe": "nagoya-centre"
+   "groupe": "nagoya-centre",
+   "photoEn": "Nagoya Castle",
+   "commons": "Nagoya Castle"
   },
   {
    "id": "nagoya-osu",
@@ -2583,7 +2789,9 @@
    "conseil": "",
    "resume": "Galeries commerçantes, street food et temple Osu Kannon.",
    "photo": "Ōsu (Nagoya)",
-   "groupe": "nagoya-centre"
+   "groupe": "nagoya-centre",
+   "photoEn": "Ōsu Kannon",
+   "commons": "Ōsu Kannon Nagoya"
   },
   {
    "id": "nagoya-atsuta",
@@ -2601,7 +2809,9 @@
    "conseil": "",
    "resume": "Grand sanctuaire dans une forêt de camphriers.",
    "photo": "Atsuta-jingū",
-   "groupe": "nagoya-sud"
+   "groupe": "nagoya-sud",
+   "photoEn": "Atsuta Shrine",
+   "commons": "Atsuta Shrine Nagoya"
   },
   {
    "id": "nagano-zenkoji",
@@ -2618,7 +2828,9 @@
    "tampon": true,
    "conseil": "",
    "resume": "Grand temple : passage dans le noir sous l'autel pour trouver la « clé du paradis ».",
-   "photo": "Zenkō-ji"
+   "photo": "Zenkō-ji",
+   "photoEn": "Zenkō-ji",
+   "commons": "Zenkō-ji Nagano"
   },
   {
    "id": "nagano-singes",
@@ -2635,7 +2847,9 @@
    "tampon": false,
    "conseil": "Bus depuis Nagano puis 30 min de marche en forêt ; en juin les singes vont moins dans l'eau.",
    "resume": "Macaques qui se baignent dans les sources chaudes (présents toute l'année).",
-   "photo": "Jigokudani Yaen-kōen"
+   "photo": "Jigokudani Yaen-kōen",
+   "photoEn": "Jigokudani Monkey Park",
+   "commons": "Jigokudani Monkey Park Nagano"
   },
   {
    "id": "nagano-togakushi",
@@ -2652,7 +2866,9 @@
    "tampon": true,
    "conseil": "Bus depuis la gare de Nagano (~1 h).",
    "resume": "Allée de cèdres géants, sanctuaire et musée ninja.",
-   "photo": "Togakushi"
+   "photo": "Togakushi",
+   "photoEn": "Togakushi Shrine",
+   "commons": "Togakushi shrine cedar avenue"
   },
   {
    "id": "matsumoto-chateau",
@@ -2669,7 +2885,9 @@
    "tampon": true,
    "conseil": "",
    "resume": "Un des rares châteaux d'origine, surnommé le « château du corbeau ».",
-   "photo": "Château de Matsumoto"
+   "photo": "Château de Matsumoto",
+   "photoEn": "Matsumoto Castle",
+   "commons": "Matsumoto Castle"
   },
   {
    "id": "matsumoto-nakamachi",
@@ -2686,7 +2904,9 @@
    "tampon": false,
    "conseil": "",
    "resume": "Rues d'entrepôts blancs et allée des grenouilles.",
-   "photo": "Matsumoto"
+   "photo": "Matsumoto",
+   "commons": "Nakamachi street Matsumoto",
+   "commonsDabord": true
   },
   {
    "id": "kobe-boeuf",
@@ -2703,7 +2923,10 @@
    "tampon": false,
    "conseil": "Réserver, surtout le soir.",
    "resume": "Teppanyaki de bœuf de Kobe.",
-   "photo": "Bœuf de Kobe"
+   "photo": "Bœuf de Kobe",
+   "photoEn": "Kobe beef",
+   "commons": "Kobe beef teppanyaki",
+   "commonsDabord": true
   },
   {
    "id": "kobe-harborland",
@@ -2720,7 +2943,9 @@
    "tampon": false,
    "conseil": "",
    "resume": "Promenade, grande roue et Kobe Port Tower.",
-   "photo": "Harborland"
+   "photo": "Harborland",
+   "photoEn": "Kobe Harborland",
+   "commons": "Kobe Harborland Mosaic"
   },
   {
    "id": "kobe-kitano",
@@ -2737,7 +2962,9 @@
    "tampon": false,
    "conseil": "",
    "resume": "Anciennes maisons des marchands étrangers sur la colline.",
-   "photo": "Kitano-chō"
+   "photo": "Kitano-chō",
+   "photoEn": "Kitano-chō",
+   "commons": "Kitano-chō Kobe"
   },
   {
    "id": "kobe-animal",
@@ -2754,7 +2981,9 @@
    "tampon": false,
    "conseil": "Parfait un jour de pluie.",
    "resume": "Parc animalier couvert : capybaras, oiseaux, kangourous.",
-   "photo": "Kobe Animal Kingdom"
+   "photo": "Kobe Animal Kingdom",
+   "photoEn": "Kobe Animal Kingdom",
+   "commons": "Kobe Animal Kingdom"
   },
   {
    "id": "koyasan-okunoin",
@@ -2771,7 +3000,9 @@
    "tampon": true,
    "conseil": "",
    "resume": "Forêt de cèdres et 200 000 tombes jusqu'au mausolée de Kobo Daishi.",
-   "photo": "Okunoin"
+   "photo": "Okunoin",
+   "photoEn": "Okunoin",
+   "commons": "Okunoin Koya-san"
   },
   {
    "id": "koyasan-kongobuji",
@@ -2788,7 +3019,9 @@
    "tampon": true,
    "conseil": "",
    "resume": "Siège du bouddhisme Shingon et grand jardin de pierres.",
-   "photo": "Kongōbu-ji"
+   "photo": "Kongōbu-ji",
+   "photoEn": "Kongōbu-ji",
+   "commons": "Kongōbu-ji Koya-san"
   },
   {
    "id": "yokohama-cupnoodles",
@@ -2805,7 +3038,9 @@
    "tampon": false,
    "conseil": "",
    "resume": "Créer son pot de nouilles et parcourir l'histoire des ramen instantanés.",
-   "photo": "Cupnoodles Museum"
+   "photo": "Cupnoodles Museum",
+   "photoEn": "Cupnoodles Museum",
+   "commons": "Cupnoodles Museum Yokohama"
   },
   {
    "id": "yokohama-chinatown",
@@ -2822,7 +3057,9 @@
    "tampon": false,
    "conseil": "",
    "resume": "Le plus grand quartier chinois du Japon, brioches à la vapeur.",
-   "photo": "Chinatown de Yokohama"
+   "photo": "Chinatown de Yokohama",
+   "photoEn": "Yokohama Chinatown",
+   "commons": "Yokohama Chinatown"
   },
   {
    "id": "yokohama-minatomirai",
@@ -2839,7 +3076,9 @@
    "tampon": false,
    "conseil": "",
    "resume": "Front de mer, grande roue Cosmo World et entrepôts en briques rouges.",
-   "photo": "Minato Mirai 21"
+   "photo": "Minato Mirai 21",
+   "photoEn": "Minato Mirai 21",
+   "commons": "Minato Mirai 21 Yokohama"
   },
   {
    "id": "kawagoe-vieille-ville",
@@ -2856,7 +3095,10 @@
    "tampon": true,
    "conseil": "",
    "resume": "Maisons-entrepôts kurazukuri, tour de la cloche et ruelle des bonbons.",
-   "photo": "Kawagoe"
+   "photo": "Kawagoe",
+   "photoEn": "Kawagoe, Saitama",
+   "commons": "Kawagoe Kurazukuri street",
+   "commonsDabord": true
   },
   {
    "id": "tokyo-pokemon-cafe",
@@ -2880,7 +3122,9 @@
    },
    "resume": "Plats et desserts Pokémon, visite de Pikachu, à côté du Pokémon Center DX (Nihonbashi).",
    "photo": "Pokémon Café",
-   "groupe": "ginza"
+   "groupe": "ginza",
+   "commons": "Pokemon Cafe Nihonbashi",
+   "commonsDabord": true
   },
   {
    "id": "osaka-pokemon-cafe",
@@ -2904,7 +3148,9 @@
    },
    "resume": "Café Pokémon au 9e étage du Daimaru Shinsaibashi, avec le Pokémon Center.",
    "photo": "Pokémon Café",
-   "groupe": "minami"
+   "groupe": "minami",
+   "commons": "Pokemon Center Osaka Shinsaibashi",
+   "commonsDabord": true
   },
   {
    "id": "tokyo-kirby-cafe",
@@ -2929,7 +3175,9 @@
    },
    "resume": "Café Kirby au pied de la Skytree (Solamachi, 4e étage).",
    "photo": "Kirby Café",
-   "groupe": "asakusa"
+   "groupe": "asakusa",
+   "commons": "Tokyo Solamachi",
+   "commonsDabord": true
   },
   {
    "id": "hitachi-seaside",
@@ -2947,7 +3195,9 @@
    "conseil": "En juin : roses, fleurs d'été et kochias encore vertes ; les némophiles bleues fleurissent au printemps.",
    "resume": "Immense parc floral en bord de mer, grande roue et parc d'attractions.",
    "photo": "Parc national de Hitachi Seaside",
-   "saison": "Les célèbres némophiles bleues fleurissent fin avril–début mai, les kochias rouges en octobre : en juin, autres fleurs de saison (vérifier le calendrier du parc)."
+   "saison": "Les célèbres némophiles bleues fleurissent fin avril–début mai, les kochias rouges en octobre : en juin, autres fleurs de saison (vérifier le calendrier du parc).",
+   "photoEn": "Hitachi Seaside Park",
+   "commons": "Hitachi Seaside Park Hitachinaka"
   },
   {
    "id": "kyoto-ryoanji",
@@ -2965,7 +3215,9 @@
    "conseil": "À combiner avec Kinkaku-ji (20 min à pied).",
    "resume": "Jardin zen de 15 pierres qu'on ne voit jamais toutes à la fois.",
    "photo": "Ryōan-ji",
-   "groupe": "kyoto-nord-ouest"
+   "groupe": "kyoto-nord-ouest",
+   "photoEn": "Ryōan-ji",
+   "commons": "Ryōan-ji Kyoto"
   },
   {
    "id": "kyoto-yasaka",
@@ -2983,7 +3235,9 @@
    "conseil": "",
    "resume": "Grand sanctuaire vermillon au bout de Gion, lanternes allumées le soir.",
    "photo": "Yasaka-jinja",
-   "groupe": "kyoto-est"
+   "groupe": "kyoto-est",
+   "photoEn": "Yasaka Shrine",
+   "commons": "Yasaka Shrine Kyoto"
   },
   {
    "id": "kyoto-sanjusangendo",
@@ -3001,7 +3255,9 @@
    "conseil": "Chaussures à enlever ; photos interdites à l'intérieur.",
    "resume": "1 001 statues dorées de la déesse Kannon alignées dans un hall de 120 m.",
    "photo": "Sanjūsangen-dō",
-   "groupe": "kyoto-sud"
+   "groupe": "kyoto-sud",
+   "photoEn": "Sanjūsangen-dō",
+   "commons": "Sanjūsangen-dō Kyoto"
   },
   {
    "id": "kyoto-pontocho",
@@ -3020,7 +3276,9 @@
    "resume": "Étroite ruelle de restaurants le long de la Kamogawa.",
    "photo": "Pontochō",
    "groupe": "kyoto-est",
-   "saison": "Juin : terrasses kawayuka ouvertes au-dessus de la rivière (du 1er mai au 30 septembre)."
+   "saison": "Juin : terrasses kawayuka ouvertes au-dessus de la rivière (du 1er mai au 30 septembre).",
+   "photoEn": "Pontochō",
+   "commons": "Pontochō Kyoto"
   },
   {
    "id": "kyoto-palais",
@@ -3038,7 +3296,9 @@
    "conseil": "Entrée libre ; fermé le lundi (vérifier).",
    "resume": "Ancienne résidence des empereurs, au milieu d'un immense parc.",
    "photo": "Palais impérial de Kyoto",
-   "groupe": "kyoto-centre"
+   "groupe": "kyoto-centre",
+   "photoEn": "Kyoto Imperial Palace",
+   "commons": "Kyoto Imperial Palace"
   },
   {
    "id": "kyoto-toji",
@@ -3056,7 +3316,9 @@
    "conseil": "",
    "resume": "La plus haute pagode en bois du Japon (55 m), près de la gare.",
    "photo": "Tō-ji",
-   "groupe": "kyoto-sud"
+   "groupe": "kyoto-sud",
+   "photoEn": "Tō-ji",
+   "commons": "Tō-ji Kyoto"
   },
   {
    "id": "kyoto-tower",
@@ -3074,7 +3336,9 @@
    "conseil": "Pratique un jour d'arrivée ou de départ.",
    "resume": "Tour face à la gare, vue sur toute la ville et ses montagnes.",
    "photo": "Kyoto Tower",
-   "groupe": "kyoto-sud"
+   "groupe": "kyoto-sud",
+   "photoEn": "Kyoto Tower",
+   "commons": "Kyoto Tower"
   },
   {
    "id": "kyoto-heian",
@@ -3092,7 +3356,9 @@
    "conseil": "",
    "resume": "Grand torii orange et jardins avec pont couvert et étang.",
    "photo": "Heian-jingū",
-   "groupe": "kyoto-nord-est"
+   "groupe": "kyoto-nord-est",
+   "photoEn": "Heian Shrine",
+   "commons": "Heian Shrine Kyoto"
   },
   {
    "id": "kyoto-poterie",
@@ -3110,7 +3376,9 @@
    "conseil": "Réserver ; l'objet cuit est expédié quelques semaines plus tard.",
    "resume": "Façonner son bol en céramique de Kyoto (envoi après cuisson).",
    "photo": "Kiyomizu-yaki",
-   "groupe": "kyoto-est"
+   "groupe": "kyoto-est",
+   "commons": "Kiyomizu-yaki pottery Kyoto",
+   "commonsDabord": true
   },
   {
    "id": "kyoto-velo",
@@ -3128,7 +3396,9 @@
    "conseil": "Location à la journée près de la gare ou des hôtels.",
    "resume": "Balade à vélo sur les berges de la rivière, du centre vers le nord.",
    "photo": "Kamo River",
-   "groupe": "kyoto-centre"
+   "groupe": "kyoto-centre",
+   "commons": "Kamo River Demachiyanagi stepping stones",
+   "commonsDabord": true
   },
   {
    "id": "kyoto-otagi",
@@ -3146,7 +3416,9 @@
    "conseil": "Bus depuis Arashiyama ; à combiner avec Adashino.",
    "resume": "1 200 petites statues rieuses couvertes de mousse, au fond d'Arashiyama.",
    "photo": "Otagi Nenbutsu-ji",
-   "groupe": "arashiyama"
+   "groupe": "arashiyama",
+   "photoEn": "Otagi Nenbutsu-ji",
+   "commons": "Otagi Nenbutsu-ji Kyoto"
   },
   {
    "id": "kyoto-adashino",
@@ -3164,7 +3436,9 @@
    "conseil": "Calme, avec sa propre petite bambouseraie.",
    "resume": "Champ de 8 000 statues de pierre et petit sentier de bambous.",
    "photo": "Adashino Nenbutsu-ji",
-   "groupe": "arashiyama"
+   "groupe": "arashiyama",
+   "photoEn": "Adashino Nenbutsu-ji",
+   "commons": "Adashino Nenbutsu-ji Kyoto"
   },
   {
    "id": "kyoto-kamigamo",
@@ -3181,7 +3455,9 @@
    "tampon": true,
    "conseil": "",
    "resume": "Un des plus anciens sanctuaires de Kyoto, cônes de sable sacrés et ruisseau.",
-   "photo": "Kamigamo-jinja"
+   "photo": "Kamigamo-jinja",
+   "photoEn": "Kamigamo Shrine",
+   "commons": "Kamigamo Shrine Kyoto"
   },
   {
    "id": "kyoto-shorenin",
@@ -3199,7 +3475,9 @@
    "conseil": "On s'assoit sur le plancher face au jardin, thé possible.",
    "resume": "Temple paisible aux jardins de mousse, près de Gion mais presque sans foule.",
    "photo": "Shōren-in",
-   "groupe": "kyoto-est"
+   "groupe": "kyoto-est",
+   "photoEn": "Shōren-in",
+   "commons": "Shōren-in Kyoto"
   },
   {
    "id": "kyoto-ohara",
@@ -3217,7 +3495,9 @@
    "conseil": "Bus Kyoto Bus depuis la gare de Kyoto (~1 h) ; plus frais qu'en ville.",
    "resume": "Village de montagne : jardin de mousse et petites statues souriantes.",
    "photo": "Sanzen-in",
-   "saison": "Juin : hortensias au Sanzen-in et fraîcheur de la montagne."
+   "saison": "Juin : hortensias au Sanzen-in et fraîcheur de la montagne.",
+   "photoEn": "Sanzen-in",
+   "commons": "Sanzen-in Ohara moss garden"
   },
   {
    "id": "kyoto-murinan",
@@ -3235,7 +3515,9 @@
    "conseil": "",
    "resume": "Petit jardin avec ruisseau et vue empruntée sur les collines, près du sanctuaire Heian.",
    "photo": "Murin-an",
-   "groupe": "kyoto-nord-est"
+   "groupe": "kyoto-nord-est",
+   "photoEn": "Murin-an",
+   "commons": "Murin-an Kyoto"
   },
   {
    "id": "kyoto-ninnaji",
@@ -3253,7 +3535,9 @@
    "conseil": "À 10 min à pied de Ryoan-ji.",
    "resume": "Ancien temple impérial : grande porte, pagode et palais aux jardins.",
    "photo": "Ninna-ji",
-   "groupe": "kyoto-nord-ouest"
+   "groupe": "kyoto-nord-ouest",
+   "photoEn": "Ninna-ji",
+   "commons": "Ninna-ji Kyoto"
   },
   {
    "id": "kyoto-kurama-kibune",
@@ -3271,7 +3555,10 @@
    "conseil": "Train Eizan depuis Demachiyanagi (~30 min). En juin : kawadoko, repas sur des plateformes au-dessus de la rivière (à réserver).",
    "resume": "Randonnée en forêt entre deux villages de montagne, et repas au-dessus de la rivière.",
    "photo": "Kibune-jinja",
-   "saison": "Juin : saison des kawadoko, repas sur des plateformes au-dessus de la rivière à Kibune (en général de mai à septembre) ; réserver, et prévoir un budget repas élevé."
+   "saison": "Juin : saison des kawadoko, repas sur des plateformes au-dessus de la rivière à Kibune (en général de mai à septembre) ; réserver, et prévoir un budget repas élevé.",
+   "photoEn": "Kifune Shrine",
+   "commons": "Kifune shrine lanterns stairs",
+   "commonsDabord": true
   },
   {
    "id": "kyoto-kenninji",
@@ -3289,7 +3576,9 @@
    "conseil": "Au cœur de Gion, souvent calme.",
    "resume": "Le plus ancien temple zen de Kyoto, deux dragons géants peints au plafond.",
    "photo": "Kennin-ji",
-   "groupe": "kyoto-est"
+   "groupe": "kyoto-est",
+   "photoEn": "Kennin-ji",
+   "commons": "Kennin-ji Kyoto"
   },
   {
    "id": "kyoto-daigoji",
@@ -3306,7 +3595,9 @@
    "tampon": true,
    "conseil": "Métro Tozai jusqu'à Daigo.",
    "resume": "Immense temple dans la montagne : pagode du Xe siècle et jardins.",
-   "photo": "Daigo-ji"
+   "photo": "Daigo-ji",
+   "photoEn": "Daigo-ji",
+   "commons": "Daigo-ji Kyoto"
   },
   {
    "id": "kyoto-yoshimine",
@@ -3323,7 +3614,9 @@
    "tampon": true,
    "conseil": "Bus puis montée : prévoir de bonnes chaussures.",
    "resume": "Temple accroché à la montagne avec une vue large sur Kyoto.",
-   "photo": "Yoshimine-dera"
+   "photo": "Yoshimine-dera",
+   "photoEn": "Yoshimine-dera",
+   "commons": "Yoshimine-dera Kyoto"
   },
   {
    "id": "nara-kofukuji",
@@ -3341,7 +3634,9 @@
    "conseil": "",
    "resume": "Pagode à cinq étages et trésors bouddhiques au cœur du parc.",
    "photo": "Kōfuku-ji",
-   "groupe": "nara"
+   "groupe": "nara",
+   "photoEn": "Kōfuku-ji",
+   "commons": "Kōfuku-ji Nara"
   },
   {
    "id": "nara-naramachi",
@@ -3359,7 +3654,9 @@
    "conseil": "",
    "resume": "Vieux quartier marchand : maisons en bois, cafés et boutiques.",
    "photo": "Naramachi",
-   "groupe": "nara"
+   "groupe": "nara",
+   "photoEn": "Naramachi",
+   "commons": "Naramachi"
   },
   {
    "id": "nara-isuien",
@@ -3377,7 +3674,9 @@
    "conseil": "",
    "resume": "Jardin paysager qui « emprunte » la vue sur les toits du Todai-ji.",
    "photo": "Isui-en",
-   "groupe": "nara"
+   "groupe": "nara",
+   "photoEn": "Isui-en",
+   "commons": "Isui-en Nara"
   },
   {
    "id": "osaka-tempozan",
@@ -3395,7 +3694,9 @@
    "conseil": "Nacelles au sol transparent ; parfait après le Kaiyukan.",
    "resume": "Une des plus grandes roues du Japon, à côté de l'aquarium.",
    "photo": "Tempozan Ferris Wheel",
-   "groupe": "osaka-baie"
+   "groupe": "osaka-baie",
+   "photoEn": "Tempozan Ferris Wheel",
+   "commons": "Tempozan Ferris Wheel Osaka"
   },
   {
    "id": "osaka-habitat",
@@ -3413,7 +3714,9 @@
    "conseil": "Kimono : arriver tôt, nombre limité.",
    "resume": "Rue d'Osaka à l'époque d'Edo reconstituée, location de kimono.",
    "photo": "Osaka Museum of Housing and Living",
-   "groupe": "kita"
+   "groupe": "kita",
+   "photoEn": "Osaka Museum of Housing and Living",
+   "commons": "Osaka Museum of Housing and Living"
   },
   {
    "id": "osaka-shitennoji",
@@ -3431,7 +3734,9 @@
    "conseil": "",
    "resume": "Un des plus anciens temples du Japon, fondé au VIe siècle.",
    "photo": "Shitennō-ji",
-   "groupe": "tennoji"
+   "groupe": "tennoji",
+   "photoEn": "Shitennō-ji",
+   "commons": "Shitennō-ji Osaka"
   },
   {
    "id": "osaka-tenjinbashi",
@@ -3449,7 +3754,9 @@
    "conseil": "",
    "resume": "La plus longue galerie commerçante couverte du Japon (2,6 km).",
    "photo": "Tenjinbashisuji",
-   "groupe": "kita"
+   "groupe": "kita",
+   "photoEn": "Tenjinbashisuji",
+   "commons": "Tenjinbashisuji Osaka"
   },
   {
    "id": "osaka-shinsaibashi",
@@ -3467,7 +3774,9 @@
    "conseil": "",
    "resume": "Grande galerie commerçante couverte qui mène à Dotonbori.",
    "photo": "Shinsaibashi",
-   "groupe": "minami"
+   "groupe": "minami",
+   "photoEn": "Shinsaibashi",
+   "commons": "Shinsaibashi Osaka"
   },
   {
    "id": "osaka-amerikamura",
@@ -3485,7 +3794,9 @@
    "conseil": "",
    "resume": "Quartier jeune et coloré : friperies, street art, glaces.",
    "photo": "Amerikamura",
-   "groupe": "minami"
+   "groupe": "minami",
+   "photoEn": "Amerika-mura",
+   "commons": "Amerika-mura Osaka"
   },
   {
    "id": "osaka-denden",
@@ -3503,7 +3814,9 @@
    "conseil": "",
    "resume": "La rue des jeux vidéo, figurines et électronique d'Osaka.",
    "photo": "Den Den Town",
-   "groupe": "minami"
+   "groupe": "minami",
+   "photoEn": "Den Den Town",
+   "commons": "Den Den Town Osaka"
   },
   {
    "id": "osaka-abeno",
@@ -3521,7 +3834,9 @@
    "conseil": "À combiner avec Shinsekai et Shitenno-ji.",
    "resume": "Observatoire au sommet d'un des plus hauts gratte-ciel du Japon.",
    "photo": "Abeno Harukas",
-   "groupe": "tennoji"
+   "groupe": "tennoji",
+   "photoEn": "Abeno Harukas",
+   "commons": "Abeno Harukas Osaka"
   },
   {
    "id": "osaka-histoire",
@@ -3539,7 +3854,9 @@
    "conseil": "Juste en face du château.",
    "resume": "Palais antique reconstitué et vue plongeante sur le château.",
    "photo": "Osaka Museum of History",
-   "groupe": "osaka-chateau"
+   "groupe": "osaka-chateau",
+   "photoEn": "Osaka Museum of History",
+   "commons": "Osaka Museum of History"
   },
   {
    "id": "arima-onsen",
@@ -3556,7 +3873,10 @@
    "tampon": false,
    "conseil": "Bains publics simples à la journée ; tatouages souvent refusés.",
    "resume": "Eaux dorées (Kin no yu) et argentées (Gin no yu), ruelles en pente.",
-   "photo": "Arima Onsen"
+   "photo": "Arima Onsen",
+   "photoEn": "Arima Onsen",
+   "commons": "Arima Onsen street",
+   "commonsDabord": true
   },
   {
    "id": "hiroshima-shukkeien",
@@ -3574,7 +3894,9 @@
    "conseil": "",
    "resume": "Jardin de promenade autour d'un étang, ponts et maisons de thé.",
    "photo": "Shukkei-en",
-   "groupe": "hiroshima-centre"
+   "groupe": "hiroshima-centre",
+   "photoEn": "Shukkei-en",
+   "commons": "Shukkei-en Hiroshima"
   },
   {
    "id": "hiroshima-mitaki",
@@ -3591,7 +3913,9 @@
    "tampon": true,
    "conseil": "Escaliers en forêt : bonnes chaussures.",
    "resume": "Temple dans la forêt, cascades et pagode, loin de la foule.",
-   "photo": "Mitaki-dera"
+   "photo": "Mitaki-dera",
+   "photoEn": "Mitaki-dera",
+   "commons": "Mitaki-dera Hiroshima"
   },
   {
    "id": "hiroshima-pokemon",
@@ -3609,7 +3933,9 @@
    "conseil": "",
    "resume": "Boutique Pokémon avec objets propres à Hiroshima.",
    "photo": "Pokémon Center",
-   "groupe": "hiroshima-centre"
+   "groupe": "hiroshima-centre",
+   "commons": "Pokemon Center Hiroshima",
+   "commonsDabord": true
   },
   {
    "id": "miyajima-momiji",
@@ -3627,7 +3953,9 @@
    "conseil": "Certaines boutiques montrent la fabrication.",
    "resume": "Gâteaux en forme de feuille d'érable, fourrés aux haricots ou à la crème.",
    "photo": "Momiji manjū",
-   "groupe": "miyajima"
+   "groupe": "miyajima",
+   "commons": "Momiji manju",
+   "commonsDabord": true
   },
   {
    "id": "okunoshima-lapins",
@@ -3645,7 +3973,10 @@
    "conseil": "Apporter des légumes ou granulés pour lapins (pas de pain) ; ne pas les porter.",
    "resume": "Des centaines de lapins en liberté qui viennent à votre rencontre.",
    "photo": "Ōkunoshima",
-   "saison": "En été, les lapins se cachent à l'ombre aux heures chaudes : venir le matin."
+   "saison": "En été, les lapins se cachent à l'ombre aux heures chaudes : venir le matin.",
+   "photoEn": "Ōkunoshima",
+   "commons": "Okunoshima rabbits",
+   "commonsDabord": true
   },
   {
    "id": "kawaguchiko-oshino",
@@ -3663,7 +3994,9 @@
    "conseil": "Très fréquenté en journée : venir tôt.",
    "resume": "Huit étangs d'eau de source limpide dans un village au pied du Fuji.",
    "photo": "Oshino Hakkai",
-   "groupe": "fuji-est"
+   "groupe": "fuji-est",
+   "photoEn": "Oshino Hakkai",
+   "commons": "Oshino Hakkai Kawaguchiko"
   },
   {
    "id": "kawaguchiko-panoramique",
@@ -3682,7 +4015,9 @@
    "resume": "Montée de 3 minutes jusqu'à un belvédère face au Fuji et au lac.",
    "photo": "Mount Tenjō",
    "groupe": "fuji-lac",
-   "saison": "Juin : vue sur le Fuji incertaine (saison des pluies) ; monter tôt le matin."
+   "saison": "Juin : vue sur le Fuji incertaine (saison des pluies) ; monter tôt le matin.",
+   "commons": "Kachi Kachi Ropeway Mount Fuji",
+   "commonsDabord": true
   },
   {
    "id": "kawaguchiko-yamanaka",
@@ -3701,7 +4036,9 @@
    "resume": "Le plus grand des Cinq Lacs : bateau-cygne, balades et vue sur le Fuji.",
    "photo": "Lac Yamanaka",
    "groupe": "fuji-est",
-   "saison": "Juin : Fuji souvent caché ; la balade autour du lac reste agréable."
+   "saison": "Juin : Fuji souvent caché ; la balade autour du lac reste agréable.",
+   "photoEn": "Lake Yamanaka",
+   "commons": "Lake Yamanaka Kawaguchiko"
   },
   {
    "id": "kawaguchiko-onsen",
@@ -3720,7 +4057,9 @@
    "resume": "Bain chaud en plein air face au mont Fuji, au bord du lac.",
    "photo": "Fujikawaguchiko",
    "groupe": "fuji-lac",
-   "saison": "Juin : Fuji souvent dans les nuages ; réserver un bain au lever du jour maximise les chances de le voir."
+   "saison": "Juin : Fuji souvent dans les nuages ; réserver un bain au lever du jour maximise les chances de le voir.",
+   "commons": "Kawaguchiko onsen Mount Fuji view",
+   "commonsDabord": true
   },
   {
    "id": "kawaguchiko-kitaguchi",
@@ -3738,7 +4077,9 @@
    "conseil": "",
    "resume": "Allée de cèdres géants et grand torii, point de départ historique de l'ascension.",
    "photo": "Kitaguchi Hongū Fuji Sengen Jinja",
-   "groupe": "fuji-est"
+   "groupe": "fuji-est",
+   "photoEn": "Kitaguchi Hongū Fuji Sengen Jinja",
+   "commons": "Kitaguchi Hongū Fuji Sengen Jinja Kawaguchiko"
   },
   {
    "id": "tokyo-mairie",
@@ -3756,7 +4097,9 @@
    "conseil": "Gratuit ; vérifier quel observatoire est ouvert ce jour-là.",
    "resume": "Vue à 202 m sur Tokyo (et le Fuji par temps clair), entrée libre.",
    "photo": "Tokyo Metropolitan Government Building",
-   "groupe": "shinjuku"
+   "groupe": "shinjuku",
+   "photoEn": "Tokyo Metropolitan Government Building",
+   "commons": "Tokyo Metropolitan Government Building"
   },
   {
    "id": "tokyo-jardins-est",
@@ -3774,7 +4117,9 @@
    "conseil": "Entrée libre ; fermés le lundi et le vendredi (vérifier).",
    "resume": "Jardins ouverts au public sur l'ancienne enceinte du château d'Edo.",
    "photo": "East Gardens of the Imperial Palace",
-   "groupe": "ginza"
+   "groupe": "ginza",
+   "photoEn": "East Gardens of the Imperial Palace",
+   "commons": "East Gardens of the Imperial Palace Tokyo"
   },
   {
    "id": "tokyo-yanaka",
@@ -3792,7 +4137,9 @@
    "conseil": "",
    "resume": "Le Tokyo d'autrefois : ruelles, petits temples, chats et rue Ginza.",
    "photo": "Yanaka (Tokyo)",
-   "groupe": "ueno"
+   "groupe": "ueno",
+   "photoEn": "Yanaka, Taitō",
+   "commons": "Yanaka Tokyo"
   },
   {
    "id": "tokyo-ameyoko",
@@ -3810,7 +4157,9 @@
    "conseil": "",
    "resume": "Marché animé sous la voie ferrée d'Ueno : fruits, snacks, bonnes affaires.",
    "photo": "Ameya-Yokochō",
-   "groupe": "ueno"
+   "groupe": "ueno",
+   "photoEn": "Ameya-Yokochō",
+   "commons": "Ameya-Yokochō Tokyo"
   },
   {
    "id": "tokyo-kappabashi",
@@ -3828,7 +4177,9 @@
    "conseil": "Fermé en partie le dimanche.",
    "resume": "Couteaux, vaisselle et faux plats en plastique plus vrais que nature.",
    "photo": "Kappabashi",
-   "groupe": "asakusa"
+   "groupe": "asakusa",
+   "photoEn": "Kappabashi-dori",
+   "commons": "Kappabashi-dori Tokyo"
   },
   {
    "id": "tokyo-hanayashiki",
@@ -3846,7 +4197,9 @@
    "conseil": "Plutôt pour les enfants jusqu'à 12 ans.",
    "resume": "Le plus vieux parc d'attractions du Japon, petit et rétro.",
    "photo": "Hanayashiki",
-   "groupe": "asakusa"
+   "groupe": "asakusa",
+   "photoEn": "Hanayashiki",
+   "commons": "Hanayashiki Tokyo"
   },
   {
    "id": "tokyo-imado",
@@ -3864,7 +4217,9 @@
    "conseil": "",
    "resume": "Sanctuaire des chats porte-bonheur (maneki-neko).",
    "photo": "Imado Shrine",
-   "groupe": "asakusa"
+   "groupe": "asakusa",
+   "photoEn": "Imado Shrine",
+   "commons": "Imado Shrine Tokyo"
   },
   {
    "id": "tokyo-croisiere",
@@ -3882,7 +4237,9 @@
    "conseil": "Horaires et réservations sur le site des bateaux-bus de Tokyo.",
    "resume": "Bateau-bus d'Asakusa vers Hamarikyu ou Odaiba.",
    "photo": "Sumida River",
-   "groupe": "asakusa"
+   "groupe": "asakusa",
+   "commons": "Tokyo water bus Sumida River Asakusa",
+   "commonsDabord": true
   },
   {
    "id": "tokyo-asakusa-terrasse",
@@ -3900,7 +4257,8 @@
    "conseil": "Gratuit.",
    "resume": "Terrasse gratuite au 8e étage, vue sur Nakamise et la Skytree.",
    "photo": "Asakusa Culture Tourist Information Center",
-   "groupe": "asakusa"
+   "groupe": "asakusa",
+   "commons": "Asakusa Culture Tourist Information Center"
   },
   {
    "id": "tokyo-shimokitazawa",
@@ -3918,7 +4276,9 @@
    "conseil": "",
    "resume": "Quartier bohème : friperies, cafés, disquaires.",
    "photo": "Shimokitazawa",
-   "groupe": "tokyo-local"
+   "groupe": "tokyo-local",
+   "photoEn": "Shimokitazawa",
+   "commons": "Shimokitazawa Tokyo"
   },
   {
    "id": "tokyo-koenji",
@@ -3936,7 +4296,9 @@
    "conseil": "",
    "resume": "Quartier alternatif : vintage, petites galeries, izakaya.",
    "photo": "Kōenji",
-   "groupe": "tokyo-local"
+   "groupe": "tokyo-local",
+   "photoEn": "Kōenji",
+   "commons": "Kōenji Tokyo"
   },
   {
    "id": "tokyo-kagurazaka",
@@ -3954,7 +4316,9 @@
    "conseil": "",
    "resume": "Ruelles pavées, ancien quartier des geishas et petite touche française.",
    "photo": "Kagurazaka",
-   "groupe": "tokyo-local"
+   "groupe": "tokyo-local",
+   "photoEn": "Kagurazaka",
+   "commons": "Kagurazaka Tokyo"
   },
   {
    "id": "tokyo-nakameguro",
@@ -3973,7 +4337,9 @@
    "resume": "Canal bordé de cerisiers, boutiques et cafés.",
    "photo": "Nakameguro",
    "groupe": "tokyo-local",
-   "saison": "Les cerisiers du canal fleurissent fin mars : en juin, c'est une balade verte et tranquille."
+   "saison": "Les cerisiers du canal fleurissent fin mars : en juin, c'est une balade verte et tranquille.",
+   "photoEn": "Nakameguro",
+   "commons": "Nakameguro Tokyo"
   },
   {
    "id": "tokyo-omotesando",
@@ -3991,7 +4357,9 @@
    "conseil": "Dans le prolongement de Harajuku.",
    "resume": "Avenue arborée d'architecture moderne et de boutiques.",
    "photo": "Omotesandō",
-   "groupe": "shibuya"
+   "groupe": "shibuya",
+   "photoEn": "Omotesandō",
+   "commons": "Omotesandō Tokyo"
   },
   {
    "id": "tokyo-roppongi",
@@ -4009,7 +4377,9 @@
    "conseil": "",
    "resume": "Observatoire sur la tour Mori, vue sur la Tokyo Tower.",
    "photo": "Roppongi Hills",
-   "groupe": "roppongi"
+   "groupe": "roppongi",
+   "photoEn": "Roppongi Hills",
+   "commons": "Roppongi Hills Tokyo"
   },
   {
    "id": "tokyo-tower",
@@ -4027,7 +4397,9 @@
    "conseil": "",
    "resume": "La tour rouge et blanche emblématique (333 m).",
    "photo": "Tour de Tokyo",
-   "groupe": "roppongi"
+   "groupe": "roppongi",
+   "photoEn": "Tokyo Tower",
+   "commons": "Tokyo Tower"
   },
   {
    "id": "tokyo-kiddyland",
@@ -4045,7 +4417,9 @@
    "conseil": "",
    "resume": "Cinq étages de jouets et de personnages (Sanrio, Snoopy, Pokémon…).",
    "photo": "Kiddy Land",
-   "groupe": "shibuya"
+   "groupe": "shibuya",
+   "photoEn": "Kiddy Land",
+   "commons": "Kiddy Land Tokyo"
   },
   {
    "id": "tokyo-ginza",
@@ -4063,7 +4437,9 @@
    "conseil": "Rue principale piétonne le samedi et le dimanche après-midi.",
    "resume": "Grands magasins, Itoya (papeterie) et rues piétonnes le week-end.",
    "photo": "Ginza",
-   "groupe": "ginza"
+   "groupe": "ginza",
+   "photoEn": "Ginza",
+   "commons": "Ginza Tokyo"
   },
   {
    "id": "kamakura-hokokuji",
@@ -4081,7 +4457,9 @@
    "conseil": "Avant 10 h pour le calme.",
    "resume": "Bosquet de 2 000 bambous et thé matcha au milieu des tiges.",
    "photo": "Hōkoku-ji (Kamakura)",
-   "groupe": "kamakura-est"
+   "groupe": "kamakura-est",
+   "photoEn": "Hōkoku-ji (Kamakura)",
+   "commons": "Hōkoku-ji Kamakura"
   },
   {
    "id": "kamakura-tsurugaoka",
@@ -4099,7 +4477,9 @@
    "conseil": "",
    "resume": "Grand sanctuaire de Kamakura, étangs aux lotus et grand escalier.",
    "photo": "Tsurugaoka Hachiman-gū",
-   "groupe": "kamakura-est"
+   "groupe": "kamakura-est",
+   "photoEn": "Tsurugaoka Hachimangū",
+   "commons": "Tsurugaoka Hachimangū Kamakura"
   },
   {
    "id": "kamakura-komachi",
@@ -4117,7 +4497,9 @@
    "conseil": "",
    "resume": "Rue gourmande entre la gare et le sanctuaire : snacks, souvenirs.",
    "photo": "Komachi-dōri",
-   "groupe": "kamakura-est"
+   "groupe": "kamakura-est",
+   "commons": "Komachi-dori Kamakura",
+   "commonsDabord": true
   },
   {
    "id": "kamakura-meigetsuin",
@@ -4136,7 +4518,9 @@
    "resume": "Hortensias bleus par milliers en juin et fenêtre ronde célèbre.",
    "photo": "Meigetsu-in",
    "groupe": "kamakura-est",
-   "saison": "Juin, c'est la pleine saison des hortensias : le meilleur moment… et le plus fréquenté."
+   "saison": "Juin, c'est la pleine saison des hortensias : le meilleur moment… et le plus fréquenté.",
+   "photoEn": "Meigetsu-in",
+   "commons": "Meigetsu-in Kamakura"
   },
   {
    "id": "kamakura-enoden",
@@ -4154,7 +4538,9 @@
    "conseil": "Passe à la journée Noriorikun pratique.",
    "resume": "Petit train rétro qui longe la mer jusqu'à Enoshima.",
    "photo": "Enoshima Electric Railway",
-   "groupe": "kamakura-ouest"
+   "groupe": "kamakura-ouest",
+   "photoEn": "Enoshima Electric Railway",
+   "commons": "Enoshima Electric Railway Kamakura"
   },
   {
    "id": "nagoya-toyota-memorial",
@@ -4172,7 +4558,9 @@
    "conseil": "Démonstrations de machines : génial pour les curieux.",
    "resume": "Des métiers à tisser aux robots : l'industrie dans l'ancienne usine.",
    "photo": "Toyota Commemorative Museum of Industry and Technology",
-   "groupe": "nagoya-centre"
+   "groupe": "nagoya-centre",
+   "photoEn": "Toyota Commemorative Museum of Industry and Technology",
+   "commons": "Toyota Commemorative Museum of Industry and Technology Nagoya"
   },
   {
    "id": "nagoya-mirai",
@@ -4190,7 +4578,9 @@
    "conseil": "Oasis 21 est plus joli à la nuit tombée.",
    "resume": "Tour d'observation et « vaisseau » de verre sur l'eau au centre de Sakae.",
    "photo": "Oasis 21",
-   "groupe": "nagoya-centre"
+   "groupe": "nagoya-centre",
+   "photoEn": "Oasis 21",
+   "commons": "Oasis 21 Nagoya"
   },
   {
    "id": "nagoya-shirotori",
@@ -4208,7 +4598,9 @@
    "conseil": "À côté d'Atsuta Jingu.",
    "resume": "Jardin japonais avec cascade, étang et maison de thé.",
    "photo": "Shirotori Garden",
-   "groupe": "nagoya-sud"
+   "groupe": "nagoya-sud",
+   "photoEn": "Shirotori Garden",
+   "commons": "Shirotori Garden Nagoya"
   },
   {
    "id": "nagoya-tsuruma",
@@ -4226,7 +4618,9 @@
    "conseil": "",
    "resume": "Grand parc avec étang aux tortues et fontaines.",
    "photo": "Tsuruma Park",
-   "groupe": "nagoya-centre"
+   "groupe": "nagoya-centre",
+   "photoEn": "Tsuruma Park",
+   "commons": "Tsuruma Park Nagoya"
   },
   {
    "id": "nagoya-auto",
@@ -4244,7 +4638,9 @@
    "conseil": "À côté du parc Ghibli (même ligne Linimo).",
    "resume": "Voitures du monde entier, de 1880 à aujourd'hui, à Nagakute.",
    "photo": "Toyota Automobile Museum",
-   "groupe": "nagakute"
+   "groupe": "nagakute",
+   "photoEn": "Toyota Automobile Museum",
+   "commons": "Toyota Automobile Museum Nagoya"
   },
   {
    "id": "nakasendo-rando",
@@ -4262,7 +4658,10 @@
    "conseil": "Sens Magome → Tsumago plus facile (plus de descente) ; service de bagages entre les deux offices de tourisme.",
    "resume": "8 km sur l'ancienne route du Nakasendo, entre deux villages en bois.",
    "photo": "Tsumago-juku",
-   "saison": "Juin : sentier humide et glissant après la pluie ; bonnes chaussures et K-way."
+   "saison": "Juin : sentier humide et glissant après la pluie ; bonnes chaussures et K-way.",
+   "photoEn": "Tsumago-juku",
+   "commons": "Nakasendo trail Magome Tsumago",
+   "commonsDabord": true
   },
   {
    "id": "omiya-railway",
@@ -4280,7 +4679,9 @@
    "conseil": "Simulateurs très demandés : tirage au sort sur place le matin.",
    "resume": "Plus de 30 trains réels, simulateurs et grande maquette.",
    "photo": "Railway Museum (Saitama)",
-   "groupe": "omiya"
+   "groupe": "omiya",
+   "photoEn": "Railway Museum (Saitama)",
+   "commons": "Railway Museum Omiya"
   },
   {
    "id": "omiya-bonsai",
@@ -4298,7 +4699,9 @@
    "conseil": "",
    "resume": "Bonsaïs centenaires et village du bonsaï voisin.",
    "photo": "Omiya Bonsai Art Museum",
-   "groupe": "omiya"
+   "groupe": "omiya",
+   "photoEn": "Omiya Bonsai Art Museum",
+   "commons": "Omiya Bonsai Art Museum"
   },
   {
    "id": "omiya-hikawa",
@@ -4316,7 +4719,9 @@
    "conseil": "",
    "resume": "Grand sanctuaire au bout d'une allée de 2 km bordée d'arbres.",
    "photo": "Hikawa Shrine",
-   "groupe": "omiya"
+   "groupe": "omiya",
+   "photoEn": "Hikawa Shrine",
+   "commons": "Hikawa Shrine Omiya"
   },
   {
    "id": "naoshima-ando",
@@ -4333,7 +4738,9 @@
    "tampon": false,
    "conseil": "À combiner avec l'Art House Project de Honmura.",
    "resume": "Petite maison traditionnelle qui cache un intérieur en béton signé Tadao Ando.",
-   "photo": "Ando Museum"
+   "photo": "Ando Museum",
+   "photoEn": "Ando Museum",
+   "commons": "Ando Museum Naoshima"
   },
   {
    "id": "naoshima-jardin",
@@ -4350,7 +4757,9 @@
    "tampon": false,
    "conseil": "Gratuit en extérieur ; bus ou vélo depuis le port.",
    "resume": "Œuvres posées sur la plage et dans les jardins, face à la mer intérieure.",
-   "photo": "Benesse Art Site Naoshima"
+   "photo": "Benesse Art Site Naoshima",
+   "commons": "Benesse House outdoor sculpture Naoshima",
+   "commonsDabord": true
   },
   {
    "id": "naoshima-haisha",
@@ -4367,7 +4776,9 @@
    "tampon": false,
    "conseil": "Billet Art House Project (plusieurs maisons).",
    "resume": "Ancien cabinet de dentiste transformé en collage géant par Shinro Ohtake.",
-   "photo": "Art House Project"
+   "photo": "Art House Project",
+   "commons": "Haisha Naoshima Shinro Ohtake",
+   "commonsDabord": true
   },
   {
    "id": "kinosaki-bains",
@@ -4384,7 +4795,10 @@
    "tampon": true,
    "conseil": "Pass gratuit pour les clients des ryokan ; bains séparés hommes / femmes.",
    "resume": "En yukata et geta, d'un bain public à l'autre le long du canal.",
-   "photo": "Kinosaki Onsen"
+   "photo": "Kinosaki Onsen",
+   "photoEn": "Kinosaki, Hyōgo",
+   "commons": "Kinosaki Onsen canal yukata",
+   "commonsDabord": true
   }
  ],
  "routes": [
@@ -4543,7 +4957,8 @@
    "lat": 35.6812,
    "lon": 139.7671,
    "conseil": "Pratique un jour de trajet en Shinkansen.",
-   "activiteId": ""
+   "activiteId": "",
+   "commons": "Tokyo Ramen Street"
   },
   {
    "id": "l-tokyo-ichiran",
@@ -4554,7 +4969,8 @@
    "lat": 35.6614,
    "lon": 139.701,
    "conseil": "Chaîne présente dans toutes les grandes villes.",
-   "activiteId": ""
+   "activiteId": "",
+   "commons": "Ichiran Shibuya Tokyo"
   },
   {
    "id": "l-tokyo-afuri",
@@ -4565,7 +4981,8 @@
    "lat": 35.6709,
    "lon": 139.7062,
    "conseil": "",
-   "activiteId": ""
+   "activiteId": "",
+   "commons": "AFURI Harajuku Tokyo"
   },
   {
    "id": "l-yokohama-ramenmuseum",
@@ -4576,7 +4993,8 @@
    "lat": 35.509,
    "lon": 139.617,
    "conseil": "Mini-bols pour goûter plusieurs styles.",
-   "activiteId": ""
+   "activiteId": "",
+   "commons": "Musée du ramen de Shin-Yokohama"
   },
   {
    "id": "l-tokyo-sushizanmai",
@@ -4587,7 +5005,8 @@
    "lat": 35.6655,
    "lon": 139.7705,
    "conseil": "",
-   "activiteId": ""
+   "activiteId": "",
+   "commons": "Sushi Zanmai Tsukiji Tokyo"
   },
   {
    "id": "l-tokyo-uobei",
@@ -4598,7 +5017,8 @@
    "lat": 35.659,
    "lon": 139.698,
    "conseil": "Très ludique avec un enfant.",
-   "activiteId": ""
+   "activiteId": "",
+   "commons": "Uobei Shibuya Tokyo"
   },
   {
    "id": "l-tokyo-monja",
@@ -4609,7 +5029,8 @@
    "lat": 35.663,
    "lon": 139.782,
    "conseil": "",
-   "activiteId": ""
+   "activiteId": "",
+   "commons": "Rue du monjayaki Tokyo"
   },
   {
    "id": "l-tokyo-pokemoncafe",
@@ -4620,7 +5041,8 @@
    "lat": 35.681,
    "lon": 139.774,
    "conseil": "Sur réservation.",
-   "activiteId": "tokyo-pokemon-cafe"
+   "activiteId": "tokyo-pokemon-cafe",
+   "commons": "Pokémon Café Tokyo"
   },
   {
    "id": "l-tokyo-kirbycafe",
@@ -4631,7 +5053,8 @@
    "lat": 35.71,
    "lon": 139.812,
    "conseil": "Sur réservation.",
-   "activiteId": "tokyo-kirby-cafe"
+   "activiteId": "tokyo-kirby-cafe",
+   "commons": "Kirby Café Tokyo"
   },
   {
    "id": "l-tokyo-mocha",
@@ -4642,7 +5065,8 @@
    "lat": 35.66,
    "lon": 139.7,
    "conseil": "Vérifier l'âge minimum accepté selon l'établissement.",
-   "activiteId": ""
+   "activiteId": "",
+   "commons": "Bar à chats MOCHA Tokyo"
   },
   {
    "id": "l-tokyo-itoya",
@@ -4653,7 +5077,8 @@
    "lat": 35.6719,
    "lon": 139.7671,
    "conseil": "",
-   "activiteId": ""
+   "activiteId": "",
+   "commons": "G.Itoya Tokyo"
   },
   {
    "id": "l-tokyo-loft",
@@ -4664,7 +5089,8 @@
    "lat": 35.662,
    "lon": 139.699,
    "conseil": "",
-   "activiteId": ""
+   "activiteId": "",
+   "commons": "Loft Shibuya Tokyo"
   },
   {
    "id": "l-tokyo-hands",
@@ -4675,7 +5101,8 @@
    "lat": 35.6878,
    "lon": 139.7024,
    "conseil": "",
-   "activiteId": ""
+   "activiteId": "",
+   "commons": "Hands Shinjuku Tokyo"
   },
   {
    "id": "l-tokyo-sekaido",
@@ -4686,7 +5113,8 @@
    "lat": 35.6905,
    "lon": 139.7055,
    "conseil": "",
-   "activiteId": ""
+   "activiteId": "",
+   "commons": "Sekaido Shinjuku Tokyo"
   },
   {
    "id": "l-tokyo-gigo",
@@ -4697,7 +5125,8 @@
    "lat": 35.6995,
    "lon": 139.771,
    "conseil": "",
-   "activiteId": ""
+   "activiteId": "",
+   "commons": "GiGO Akihabara Tokyo"
   },
   {
    "id": "l-tokyo-taito",
@@ -4708,7 +5137,8 @@
    "lat": 35.699,
    "lon": 139.772,
    "conseil": "",
-   "activiteId": ""
+   "activiteId": "",
+   "commons": "Taito Station Akihabara Tokyo"
   },
   {
    "id": "l-tokyo-round1",
@@ -4719,7 +5149,8 @@
    "lat": 35.73,
    "lon": 139.714,
    "conseil": "",
-   "activiteId": ""
+   "activiteId": "",
+   "commons": "Round1 Stadium Ikebukuro Tokyo"
   },
   {
    "id": "l-tokyo-gashapon-ikebukuro",
@@ -4730,7 +5161,8 @@
    "lat": 35.7289,
    "lon": 139.7193,
    "conseil": "Monnayeurs sur place : prévoir des pièces de 100 ¥.",
-   "activiteId": ""
+   "activiteId": "",
+   "commons": "Gashapon Department Store Ikebukuro Tokyo"
   },
   {
    "id": "l-tokyo-crossstore",
@@ -4741,7 +5173,8 @@
    "lat": 35.73,
    "lon": 139.717,
    "conseil": "",
-   "activiteId": ""
+   "activiteId": "",
+   "commons": "Bandai Namco Cross Store Tokyo"
   },
   {
    "id": "l-tokyo-gashapon-akiba",
@@ -4752,7 +5185,8 @@
    "lat": 35.6993,
    "lon": 139.7714,
    "conseil": "",
-   "activiteId": ""
+   "activiteId": "",
+   "commons": "Gashapon Department Store Akihabara Tokyo"
   },
   {
    "id": "l-tokyo-nintendo",
@@ -4763,7 +5197,8 @@
    "lat": 35.662,
    "lon": 139.6987,
    "conseil": "",
-   "activiteId": ""
+   "activiteId": "",
+   "commons": "Nintendo TOKYO"
   },
   {
    "id": "l-tokyo-pokemondx",
@@ -4774,7 +5209,8 @@
    "lat": 35.681,
    "lon": 139.774,
    "conseil": "",
-   "activiteId": ""
+   "activiteId": "",
+   "commons": "Pokémon Center Tokyo DX"
   },
   {
    "id": "l-tokyo-characterstreet",
@@ -4785,7 +5221,8 @@
    "lat": 35.68,
    "lon": 139.768,
    "conseil": "",
-   "activiteId": ""
+   "activiteId": "",
+   "commons": "Character Street"
   },
   {
    "id": "l-tokyo-kiddyland",
@@ -4796,7 +5233,8 @@
    "lat": 35.668,
    "lon": 139.707,
    "conseil": "",
-   "activiteId": ""
+   "activiteId": "",
+   "commons": "Kiddy Land Harajuku Tokyo"
   },
   {
    "id": "l-tokyo-nakano",
@@ -4807,7 +5245,8 @@
    "lat": 35.709,
    "lon": 139.666,
    "conseil": "",
-   "activiteId": ""
+   "activiteId": "",
+   "commons": "Nakano Broadway Tokyo"
   },
   {
    "id": "l-tokyo-donki",
@@ -4818,7 +5257,8 @@
    "lat": 35.661,
    "lon": 139.697,
    "conseil": "Détaxe sur présentation du passeport.",
-   "activiteId": ""
+   "activiteId": "",
+   "commons": "Don Quijote Shibuya Tokyo"
   },
   {
    "id": "l-tokyo-daiso",
@@ -4829,7 +5269,8 @@
    "lat": 35.671,
    "lon": 139.704,
    "conseil": "",
-   "activiteId": ""
+   "activiteId": "",
+   "commons": "Daiso Harajuku Tokyo"
   },
   {
    "id": "l-osaka-kinryu",
@@ -4840,7 +5281,8 @@
    "lat": 34.6687,
    "lon": 135.503,
    "conseil": "",
-   "activiteId": ""
+   "activiteId": "",
+   "commons": "Kinryu Ramen Dotonbori Osaka"
   },
   {
    "id": "l-osaka-ichiran",
@@ -4851,7 +5293,8 @@
    "lat": 34.6688,
    "lon": 135.502,
    "conseil": "",
-   "activiteId": ""
+   "activiteId": "",
+   "commons": "Ichiran Dotonbori Osaka"
   },
   {
    "id": "l-osaka-chibo",
@@ -4862,7 +5305,8 @@
    "lat": 34.6688,
    "lon": 135.5025,
    "conseil": "",
-   "activiteId": ""
+   "activiteId": "",
+   "commons": "Chibo Dotonbori Osaka"
   },
   {
    "id": "l-osaka-takoyaki",
@@ -4873,7 +5317,8 @@
    "lat": 34.6687,
    "lon": 135.5013,
    "conseil": "",
-   "activiteId": ""
+   "activiteId": "",
+   "commons": "Takoyaki à Dotonbori Osaka"
   },
   {
    "id": "l-osaka-pokemoncafe",
@@ -4884,7 +5329,8 @@
    "lat": 34.674,
    "lon": 135.501,
    "conseil": "Sur réservation.",
-   "activiteId": "osaka-pokemon-cafe"
+   "activiteId": "osaka-pokemon-cafe",
+   "commons": "Pokémon Café Osaka"
   },
   {
    "id": "l-osaka-pokemondx",
@@ -4895,7 +5341,8 @@
    "lat": 34.674,
    "lon": 135.501,
    "conseil": "",
-   "activiteId": ""
+   "activiteId": "",
+   "commons": "Pokémon Center Osaka DX"
   },
   {
    "id": "l-osaka-nintendo",
@@ -4906,7 +5353,8 @@
    "lat": 34.702,
    "lon": 135.496,
    "conseil": "",
-   "activiteId": ""
+   "activiteId": "",
+   "commons": "Nintendo OSAKA"
   },
   {
    "id": "l-osaka-denden",
@@ -4917,7 +5365,8 @@
    "lat": 34.659,
    "lon": 135.506,
    "conseil": "",
-   "activiteId": ""
+   "activiteId": "",
+   "commons": "Den Den Town Osaka"
   },
   {
    "id": "l-osaka-round1",
@@ -4928,7 +5377,8 @@
    "lat": 34.666,
    "lon": 135.504,
    "conseil": "",
-   "activiteId": ""
+   "activiteId": "",
+   "commons": "Round1 Sennichimae Osaka"
   },
   {
    "id": "l-osaka-loft",
@@ -4939,7 +5389,8 @@
    "lat": 34.706,
    "lon": 135.499,
    "conseil": "",
-   "activiteId": ""
+   "activiteId": "",
+   "commons": "Loft Umeda Osaka"
   },
   {
    "id": "l-osaka-donki",
@@ -4950,7 +5401,8 @@
    "lat": 34.6688,
    "lon": 135.5034,
    "conseil": "",
-   "activiteId": ""
+   "activiteId": "",
+   "commons": "Don Quijote Dotonbori Osaka"
   },
   {
    "id": "l-kyoto-ramenkoji",
@@ -4961,7 +5413,8 @@
    "lat": 34.9858,
    "lon": 135.7588,
    "conseil": "",
-   "activiteId": ""
+   "activiteId": "",
+   "commons": "Kyoto Ramen Koji"
   },
   {
    "id": "l-kyoto-tsujiri",
@@ -4972,7 +5425,8 @@
    "lat": 35.0036,
    "lon": 135.774,
    "conseil": "File d'attente fréquente.",
-   "activiteId": ""
+   "activiteId": "",
+   "commons": "Gion Tsujiri Kyoto"
   },
   {
    "id": "l-kyoto-nintendo",
@@ -4983,7 +5437,8 @@
    "lat": 35.0036,
    "lon": 135.769,
    "conseil": "",
-   "activiteId": ""
+   "activiteId": "",
+   "commons": "Nintendo KYOTO"
   },
   {
    "id": "l-kyoto-loft",
@@ -4994,7 +5449,8 @@
    "lat": 35.004,
    "lon": 135.768,
    "conseil": "",
-   "activiteId": ""
+   "activiteId": "",
+   "commons": "Loft Kyoto"
   },
   {
    "id": "l-nagoya-yabaton",
@@ -5005,7 +5461,8 @@
    "lat": 35.162,
    "lon": 136.905,
    "conseil": "",
-   "activiteId": ""
+   "activiteId": "",
+   "commons": "Yabaton Nagoya"
   },
   {
    "id": "l-nagoya-horaiken",
@@ -5016,7 +5473,8 @@
    "lat": 35.1275,
    "lon": 136.908,
    "conseil": "Files d'attente : venir tôt.",
-   "activiteId": ""
+   "activiteId": "",
+   "commons": "Atsuta Horaiken Nagoya"
   },
   {
    "id": "l-tokyo-kagetsudo",
@@ -5027,7 +5485,8 @@
    "lat": 35.7136,
    "lon": 139.7955,
    "conseil": "",
-   "activiteId": ""
+   "activiteId": "",
+   "commons": "Asakusa Kagetsudo Tokyo"
   },
   {
    "id": "l-nagoya-hitsumabushi",
@@ -5038,7 +5497,8 @@
    "lat": 35.17,
    "lon": 136.908,
    "conseil": "",
-   "activiteId": ""
+   "activiteId": "",
+   "commons": "Hitsumabushi à Sakae Nagoya"
   },
   {
    "id": "l-osaka-kushikatsu",
@@ -5049,7 +5509,8 @@
    "lat": 34.652,
    "lon": 135.506,
    "conseil": "",
-   "activiteId": ""
+   "activiteId": "",
+   "commons": "Kushikatsu Daruma Osaka"
   },
   {
    "id": "l-nara-kakinoha",
@@ -5060,7 +5521,8 @@
    "lat": 34.6837,
    "lon": 135.829,
    "conseil": "",
-   "activiteId": ""
+   "activiteId": "",
+   "commons": "Kakinoha-zushi Nara"
   }
  ],
  "escales": {

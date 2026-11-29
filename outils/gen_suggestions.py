@@ -675,6 +675,8 @@ ESCALES = {
 }
 L += G.NL
 lieux=[dict(id=a,villeId=b,nom=c,categorie=d,description=e,lat=f,lon=g,conseil=h,activiteId=i) for a,b,c,d,e,f,g,h,i in L]
+_vn0={v["id"]:v["nom"].split(" (")[0] for v in villes}
+for l in lieux: l["commons"] = l["nom"].split(" (")[0] + ("" if _vn0[l["villeId"]].lower() in l["nom"].lower() else " " + _vn0[l["villeId"]])
 for l in lieux:
     assert l["villeId"] in ids, l
     if l["activiteId"]: assert any(a["id"]==l["activiteId"] for a in acts), l
@@ -699,6 +701,19 @@ for _a in acts:
         _a["guide"] = {k:v for k,v in G.GUIDES[_a["id"]].items() if k!="dureeH"}
         if "dureeH" in G.GUIDES[_a["id"]]: _a["dureeH"] = G.GUIDES[_a["id"]]["dureeH"]
     if _a["id"] in G.SAISON: _a["saison"] = G.SAISON[_a["id"]]
+import photos as PH
+_vn={v["id"]:v["nom"] for v in villes}
+for _a in acts:
+    en = PH.PHOTO_EN.get(_a["id"])
+    if en: _a["photoEn"] = en
+    base = (en or _a.get("photo") or _a["titre"]).split(" (")[0].split(",")[0]
+    vn = _vn[_a["villeId"]].split(" (")[0]
+    _a["commons"] = PH.COMMONS.get(_a["id"]) or (base if vn.lower() in base.lower() else base + " " + vn)
+    if _a["id"] in PH.COMMONS_DABORD: _a["commonsDabord"] = True
+assert set(PH.PHOTO_EN) <= _ida, set(PH.PHOTO_EN) - _ida
+assert set(PH.COMMONS) <= _ida and PH.COMMONS_DABORD <= set(PH.COMMONS), (set(PH.COMMONS) - _ida, PH.COMMONS_DABORD - set(PH.COMMONS))
+for v in villes:
+    v["commons"] = PH.COMMONS_VILLES.get(v["id"]) or (v["nom"].split(" (")[0] + " Japan")
 assert set(G.LOGER) <= ids
 assert set(G.SAISON) <= _ida, set(G.SAISON) - _ida
 assert all(a["id"] in ACCROCHES for a in acts if a["id"] in {x[0] for x in G.NA})
@@ -707,9 +722,12 @@ assert all(a["id"] in ACCROCHES for a in acts if a["id"] in {x[0] for x in G.NA}
 # Version, date de vérification et journal des changements (affiché dans l'appli : « Informations mises à jour »)
 # À chaque publication : incrémenter VERSION, mettre VERIFIE à la date du jour, ajouter une entrée à CHANGEMENTS.
 # ---------------------------------------------------------------------------
-VERSION = 21
+VERSION = 22
 VERIFIE = "2026-11-29"
 CHANGEMENTS = [
+ {"version":22,"date":"2026-11-29","textes":[
+   "Photos : une photo du lieu précis pour chaque envie et chaque adresse (Wikipédia ou photos libres de Wikimedia Commons), en meilleure définition, avec l'auteur indiqué.",
+ ]},
  {"version":21,"date":"2026-11-29","textes":[
    "Kyoto loin des foules : 11 nouvelles envies (Otagi Nenbutsu-ji, Ohara, Kurama et Kibune avec ses repas au-dessus de la rivière en juin, Daigo-ji…).",
    "Hôtels : quartiers conseillés pour loger en famille à Tokyo, Kyoto, Osaka, Hiroshima et Nagoya.",

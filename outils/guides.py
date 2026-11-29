@@ -544,3 +544,55 @@ ACCES_ACT = {
  "kawaguchiko-chureito":(0.3,"Fujikyu Line jusqu'à Shimoyoshida, puis 400 marches."),
  "hiroshima-mitaki":(0.4,"JR Kabe Line jusqu'à Mitaki (~10 min), puis 15 min de montée."),
 }
+
+# Horaires d'ouverture habituels en juin (heure du Japon) : (ouverture, fermeture, jours de fermeture 1 = lundi … 7 = dimanche, remarque)
+# Indicatifs, vérifiés chaque mois ; le planning évite les jours de fermeture et place la visite pendant l'ouverture.
+HORAIRES = {
+ # Kyoto
+ "kyoto-kinkakuji":("09:00","17:00",[],""), "kyoto-ginkakuji":("08:30","17:00",[],""), "kyoto-kiyomizu":("06:00","18:00",[],""),
+ "kyoto-nijo":("08:45","16:00",[],"Dernière entrée 16 h, fermeture 17 h."), "kyoto-nishiki":("09:30","17:30",[3],"Selon les boutiques ; une partie ferme le mercredi (et le dimanche)."),
+ "kyoto-monkey":("09:00","16:00",[],"Dernière entrée 16 h."), "kyoto-railway":("10:00","17:00",[3],""), "kyoto-manga":("10:30","17:30",[3],""),
+ "kyoto-toei":("09:00","17:00",[],""), "kyoto-sanjusangendo":("08:30","17:00",[],""), "kyoto-ryoanji":("08:00","17:00",[],""),
+ "kyoto-toji":("08:00","17:00",[],""), "kyoto-heian":("08:30","17:30",[],"Jardin payant ; sanctuaire ouvert plus tôt."), "kyoto-tower":("10:00","21:00",[],""),
+ "kyoto-palais":("09:00","17:00",[1],""), "kyoto-kenninji":("10:00","17:00",[],""), "kyoto-daigoji":("09:00","17:00",[],""),
+ "kyoto-otagi":("08:00","17:00",[],""), "kyoto-adashino":("09:00","16:30",[],""), "kyoto-ohara":("09:00","17:00",[],""),
+ "kyoto-shorenin":("09:00","17:00",[],""), "kyoto-ninnaji":("09:00","17:00",[],""), "kyoto-kamigamo":("08:00","17:00",[],""),
+ "kyoto-murinan":("09:00","17:00",[],""), "kyoto-kurama-kibune":("09:00","17:00",[],"Temple de Kurama jusqu'à 16 h 15."),
+ "kyoto-yoshimine":("08:30","17:00",[],""), "kyoto-poterie":("10:00","17:00",[],"Sur réservation."), "kyoto-gion":("10:00","22:00",[],"Plus beau en fin de journée."),
+ # Nara, Uji, Himeji, Kobe
+ "nara-todaiji":("07:30","17:30",[],""), "nara-kasuga":("06:30","17:30",[],""), "nara-kofukuji":("09:00","17:00",[],""),
+ "nara-isuien":("09:30","16:30",[2],""), "nara-naramachi":("10:00","17:00",[],""), "nara-parc":("07:00","18:00",[],""),
+ "uji-byodoin":("08:30","17:30",[],""), "uji-nintendo":("10:00","18:00",[2],"Sur réservation (tirage au sort)."),
+ "himeji-chateau":("09:00","17:00",[],"Dernière entrée 16 h."), "kobe-kitano":("09:00","18:00",[],""), "kobe-boeuf":("11:30","21:30",[],"Pause l'après-midi dans beaucoup de restaurants : déjeuner ou dîner."),
+ # Osaka
+ "osaka-chateau":("09:00","17:00",[],"Dernière entrée 16 h 30."), "osaka-kaiyukan":("10:00","20:00",[],""), "osaka-umeda-sky":("09:30","22:30",[],""),
+ "osaka-kuromon":("09:00","17:00",[],"Plus animé le matin ; beaucoup d'étals ferment tôt."), "osaka-cupnoodles":("09:30","16:30",[2],""),
+ "osaka-usj":("09:00","21:00",[],"Horaires variables selon les jours."), "osaka-sumiyoshi":("06:00","17:00",[],""), "osaka-abeno":("09:00","22:00",[],""),
+ "osaka-histoire":("09:30","17:00",[2],""), "osaka-habitat":("10:00","17:00",[2],""), "osaka-shitennoji":("08:30","16:30",[],""),
+ "osaka-tempozan":("10:00","22:00",[],""), "osaka-denden":("11:00","20:00",[],""),
+ # Hiroshima, Miyajima, Naoshima
+ "hiroshima-memorial":("07:30","19:00",[],"Musée ; parc ouvert en permanence."), "hiroshima-chateau":("09:00","18:00",[],""), "hiroshima-shukkeien":("09:00","18:00",[],""),
+ "miyajima-itsukushima":("06:30","18:00",[],""), "miyajima-misen":("09:00","17:00",[],"Téléphérique."),
+ "naoshima-chichu":("10:00","18:00",[1],"Billet horaire à réserver."), "naoshima-benesse":("08:00","21:00",[],""), "naoshima-honmura":("10:00","16:30",[1],""), "naoshima-ando":("10:00","16:30",[1],""),
+ # Tokyo
+ "tokyo-sensoji":("06:00","17:00",[],"Pavillon principal ; l'allée Nakamise ferme vers 19 h."), "tokyo-skytree":("10:00","21:00",[],""), "tokyo-shibuyasky":("10:00","22:30",[],"Billet horaire."),
+ "tokyo-teamlab-planets":("09:00","22:00",[],"Billet horaire."), "tokyo-ghibli":("10:00","18:00",[2],"Billet horaire (entrée à l'heure du billet)."),
+ "tokyo-tsukiji":("07:00","14:00",[3,7],"Beaucoup de boutiques ferment le mercredi et le dimanche."), "tokyo-shinjuku-gyoen":("09:00","18:00",[1],""),
+ "tokyo-miraikan":("10:00","17:00",[2],""), "tokyo-harrypotter":("08:30","22:00",[],"Billet horaire."), "tokyo-disneyland":("09:00","21:00",[],""), "tokyo-disneysea":("09:00","21:00",[],""),
+ "tokyo-jardins-est":("09:00","17:00",[1,5],""), "tokyo-mairie":("09:30","22:00",[],""), "tokyo-tower":("09:00","22:30",[],""),
+ "tokyo-kappabashi":("10:00","17:00",[7],"Beaucoup de boutiques fermées le dimanche."), "tokyo-ameyoko":("10:00","20:00",[],""), "tokyo-hanayashiki":("10:00","18:00",[],""),
+ "tokyo-harajuku":("09:00","20:00",[],""), "tokyo-kiddyland":("11:00","21:00",[],""), "tokyo-akihabara":("11:00","21:00",[],""), "tokyo-pokemon":("10:00","20:00",[],""),
+ "tokyo-ueno":("05:00","23:00",[],"Parc ; musées et zoo de 9 h 30 à 17 h, fermés le lundi."), "tokyo-roppongi":("10:00","22:00",[],""),
+ # Kamakura
+ "kamakura-daibutsu":("08:00","17:30",[],""), "kamakura-hasedera":("08:00","17:00",[],""), "kamakura-hokokuji":("09:00","16:00",[],""),
+ "kamakura-tsurugaoka":("06:00","20:00",[],""), "kamakura-meigetsuin":("08:30","17:00",[],"En juin, ouverture plus tôt pour les hortensias."),
+ # Nagoya, Fuji, Hakone, autres
+ "nagoya-chateau":("09:00","16:30",[],""), "nagoya-ghibli":("09:00","17:00",[2],"Fermé le mardi ; billet daté."), "nagoya-scmaglev":("10:00","17:30",[2],""),
+ "nagoya-legoland":("10:00","17:00",[],"Fermé certains jours de semaine : vérifier le calendrier."), "nagoya-toyota-memorial":("09:30","17:00",[1],""), "nagoya-auto":("09:30","17:00",[1],""),
+ "nagoya-shirotori":("09:00","17:00",[1],""), "nagoya-osu":("10:00","19:00",[],""),
+ "hakone-openair":("09:00","17:00",[],""), "kawaguchiko-fujiq":("09:00","17:00",[],"Horaires variables."), "kawaguchiko-oshino":("09:00","17:00",[],""),
+ "kawaguchiko-panoramique":("09:30","17:00",[],""), "nikko-toshogu":("08:00","17:00",[],""), "nikko-kegon":("08:00","17:00",[],""),
+ "nagano-zenkoji":("05:30","16:30",[],""), "nagano-singes":("09:00","16:00",[],""), "matsumoto-chateau":("08:30","17:00",[],""),
+ "kanazawa-kenrokuen":("07:00","18:00",[],""), "kanazawa-21":("10:00","18:00",[1],""), "kanazawa-omicho":("09:00","17:00",[3],"Une partie des étals ferme le mercredi."),
+ "omiya-railway":("10:00","17:00",[2],""), "omiya-bonsai":("09:00","16:30",[4],""), "hitachi-seaside":("09:30","17:00",[2],""),
+}

@@ -1,7 +1,14 @@
 {
- "version": 27,
+ "version": 28,
  "verifie": "2026-11-29",
  "changements": [
+  {
+   "version": 28,
+   "date": "2026-11-29",
+   "textes": [
+    "Horaires d'ouverture et jours de fermeture d'une centaine de lieux (ex. marché Nishiki : 9 h 30 – 17 h 30, éviter le mercredi) : le planning en tient compte."
+   ]
+  },
   {
    "version": 27,
    "date": "2026-11-29",
@@ -641,6 +648,12 @@
    "resume": "Donjon-musée et grand parc autour des douves.",
    "photo": "Château d'Osaka",
    "groupe": "osaka-chateau",
+   "horaires": {
+    "ouvre": "09:00",
+    "ferme": "17:00",
+    "fermeJours": [],
+    "note": "Dernière entrée 16 h 30."
+   },
    "photoEn": "Osaka Castle",
    "commons": "Osaka Castle"
   },
@@ -661,6 +674,12 @@
    "resume": "Un des plus grands aquariums du monde, avec un requin-baleine.",
    "photo": "Kaiyukan",
    "groupe": "osaka-baie",
+   "horaires": {
+    "ouvre": "10:00",
+    "ferme": "20:00",
+    "fermeJours": [],
+    "note": ""
+   },
    "acces": {
     "duree": 0.4,
     "texte": "Métro Chuo jusqu'à Osakako, puis 5 min à pied."
@@ -690,6 +709,12 @@
    },
    "resume": "Parc d'attractions avec Super Nintendo World.",
    "photo": "Universal Studios Japan",
+   "horaires": {
+    "ouvre": "09:00",
+    "ferme": "21:00",
+    "fermeJours": [],
+    "note": "Horaires variables selon les jours."
+   },
    "acces": {
     "duree": 0.5,
     "texte": "JR Osaka Loop Line jusqu'à Nishikujo, puis JR Yumesaki Line jusqu'à Universal City (~15 min)."
@@ -734,6 +759,12 @@
    "resume": "Marché couvert : fruits de mer et en-cas à goûter sur place.",
    "photo": "Kuromon Ichiba",
    "groupe": "minami",
+   "horaires": {
+    "ouvre": "09:00",
+    "ferme": "17:00",
+    "fermeJours": [],
+    "note": "Plus animé le matin ; beaucoup d'étals ferment tôt."
+   },
    "photoEn": "Kuromon Market",
    "commons": "Kuromon Market Osaka"
   },
@@ -754,6 +785,12 @@
    "resume": "Observatoire en plein air entre deux tours.",
    "photo": "Umeda Sky Building",
    "groupe": "kita",
+   "horaires": {
+    "ouvre": "09:30",
+    "ferme": "22:30",
+    "fermeJours": [],
+    "note": ""
+   },
    "photoEn": "Umeda Sky Building",
    "commons": "Umeda Sky Building Osaka"
   },
@@ -773,6 +810,14 @@
    "conseil": "À 30 min du centre ; certains ateliers se réservent.",
    "resume": "Créer et décorer son propre pot de nouilles.",
    "photo": "Musée des nouilles instantanées Momofuku Andō",
+   "horaires": {
+    "ouvre": "09:30",
+    "ferme": "16:30",
+    "fermeJours": [
+     2
+    ],
+    "note": ""
+   },
    "acces": {
     "duree": 0.5,
     "texte": "Hankyu Takarazuka Line depuis Umeda jusqu'à Ikeda (~25 min), puis 5 min à pied."
@@ -796,6 +841,12 @@
    "conseil": "",
    "resume": "Un des plus anciens sanctuaires, pont rouge en arc.",
    "photo": "Sumiyoshi-taisha",
+   "horaires": {
+    "ouvre": "06:00",
+    "ferme": "17:00",
+    "fermeJours": [],
+    "note": ""
+   },
    "photoEn": "Sumiyoshi-taisha",
    "commons": "Sumiyoshi-taisha Osaka"
   },
@@ -929,6 +980,12 @@
    "resume": "Pavillon recouvert de feuille d'or au bord d'un étang.",
    "photo": "Kinkaku-ji",
    "groupe": "kyoto-nord-ouest",
+   "horaires": {
+    "ouvre": "09:00",
+    "ferme": "17:00",
+    "fermeJours": [],
+    "note": ""
+   },
    "acces": {
     "duree": 0.6,
     "texte": "Bus 101 ou 205 depuis la gare de Kyoto (~40 min), ou métro jusqu'à Kitaoji puis taxi."
@@ -977,6 +1034,12 @@
    "resume": "Montée de 20 min pour approcher des macaques et voir Kyoto d'en haut.",
    "photo": "Iwatayama",
    "groupe": "arashiyama",
+   "horaires": {
+    "ouvre": "09:00",
+    "ferme": "16:00",
+    "fermeJours": [],
+    "note": "Dernière entrée 16 h."
+   },
    "photoEn": "Arashiyama Monkey Park Iwatayama",
    "commons": "Iwatayama Monkey Park"
   },
@@ -997,6 +1060,12 @@
    "resume": "Temple sur pilotis et ruelles pavées commerçantes.",
    "photo": "Kiyomizu-dera",
    "groupe": "kyoto-est",
+   "horaires": {
+    "ouvre": "06:00",
+    "ferme": "18:00",
+    "fermeJours": [],
+    "note": ""
+   },
    "photoEn": "Kiyomizu-dera",
    "commons": "Kiyomizu-dera Kyoto"
   },
@@ -1017,6 +1086,12 @@
    "resume": "Maisons de thé en bois et ruelle Hanamikoji.",
    "photo": "Gion",
    "groupe": "kyoto-est",
+   "horaires": {
+    "ouvre": "10:00",
+    "ferme": "22:00",
+    "fermeJours": [],
+    "note": "Plus beau en fin de journée."
+   },
    "photoEn": "Gion",
    "commons": "Gion Kyoto"
   },
@@ -1037,6 +1112,14 @@
    "resume": "« La cuisine de Kyoto » : 400 m d'étals couverts.",
    "photo": "Marché Nishiki",
    "groupe": "kyoto-centre",
+   "horaires": {
+    "ouvre": "09:30",
+    "ferme": "17:30",
+    "fermeJours": [
+     3
+    ],
+    "note": "Selon les boutiques ; une partie ferme le mercredi (et le dimanche)."
+   },
    "photoEn": "Nishiki Market",
    "commons": "Nishiki Market Kyoto"
   },
@@ -1058,6 +1141,12 @@
    "photo": "Ginkaku-ji",
    "groupe": "kyoto-nord-est",
    "saison": "Juin : lucioles possibles le long du chemin de la Philosophie à la nuit tombée (début à mi-juin).",
+   "horaires": {
+    "ouvre": "08:30",
+    "ferme": "17:00",
+    "fermeJours": [],
+    "note": ""
+   },
    "photoEn": "Ginkaku-ji",
    "commons": "Ginkaku-ji Kyoto"
   },
@@ -1118,6 +1207,14 @@
    "resume": "Shinkansen, locomotives à vapeur et simulateurs.",
    "photo": "Musée ferroviaire de Kyoto",
    "groupe": "kyoto-sud",
+   "horaires": {
+    "ouvre": "10:00",
+    "ferme": "17:00",
+    "fermeJours": [
+     3
+    ],
+    "note": ""
+   },
    "acces": {
     "duree": 0.25,
     "texte": "15 min à pied depuis la gare de Kyoto, ou bus 86/88."
@@ -1142,6 +1239,14 @@
    "resume": "Des milliers de mangas à lire sur place.",
    "photo": "Kyoto International Manga Museum",
    "groupe": "kyoto-centre",
+   "horaires": {
+    "ouvre": "10:30",
+    "ferme": "17:30",
+    "fermeJours": [
+     3
+    ],
+    "note": ""
+   },
    "photoEn": "Kyoto International Manga Museum",
    "commons": "Kyoto International Manga Museum"
   },
@@ -1162,6 +1267,12 @@
    "resume": "Décors de films d'époque, spectacles de ninjas et samouraïs.",
    "photo": "Toei Kyoto Studio Park",
    "groupe": "arashiyama",
+   "horaires": {
+    "ouvre": "09:00",
+    "ferme": "17:00",
+    "fermeJours": [],
+    "note": ""
+   },
    "acces": {
     "duree": 0.4,
     "texte": "JR Sagano Line jusqu'à Uzumasa (~10 min), puis 5 min à pied."
@@ -1186,6 +1297,12 @@
    "resume": "Résidence du shogun aux parquets « rossignol » qui chantent.",
    "photo": "Château de Nijō",
    "groupe": "kyoto-centre",
+   "horaires": {
+    "ouvre": "08:45",
+    "ferme": "16:00",
+    "fermeJours": [],
+    "note": "Dernière entrée 16 h, fermeture 17 h."
+   },
    "photoEn": "Nijō Castle",
    "commons": "Nijō Castle Kyoto"
   },
@@ -1296,6 +1413,12 @@
     ],
     "enfant": "Les biscuits pour daims et le passage dans le pilier du Todai-ji sont deux grands moments pour une enfant ; prévoir des lingettes."
    },
+   "horaires": {
+    "ouvre": "07:00",
+    "ferme": "18:00",
+    "fermeJours": [],
+    "note": ""
+   },
    "photoEn": "Nara Park",
    "commons": "Nara Park deer",
    "commonsDabord": true
@@ -1317,6 +1440,12 @@
    "resume": "Immense statue en bronze dans un gigantesque bâtiment en bois.",
    "photo": "Tōdai-ji",
    "groupe": "nara",
+   "horaires": {
+    "ouvre": "07:30",
+    "ferme": "17:30",
+    "fermeJours": [],
+    "note": ""
+   },
    "photoEn": "Tōdai-ji",
    "commons": "Tōdai-ji Nara"
   },
@@ -1337,6 +1466,12 @@
    "resume": "Sanctuaire aux milliers de lanternes.",
    "photo": "Kasuga-taisha",
    "groupe": "nara",
+   "horaires": {
+    "ouvre": "06:30",
+    "ferme": "17:30",
+    "fermeJours": [],
+    "note": ""
+   },
    "photoEn": "Kasuga-taisha",
    "commons": "Kasuga-taisha Nara"
   },
@@ -1356,6 +1491,12 @@
    "conseil": "",
    "resume": "Le pavillon du Phénix, gravé sur la pièce de 10 yens.",
    "photo": "Byōdō-in",
+   "horaires": {
+    "ouvre": "08:30",
+    "ferme": "17:30",
+    "fermeJours": [],
+    "note": ""
+   },
    "photoEn": "Byōdō-in",
    "commons": "Byōdō-in Uji"
   },
@@ -1380,6 +1521,14 @@
    },
    "resume": "Histoire de Nintendo et jeux interactifs géants.",
    "photo": "Nintendo Museum",
+   "horaires": {
+    "ouvre": "10:00",
+    "ferme": "18:00",
+    "fermeJours": [
+     2
+    ],
+    "note": "Sur réservation (tirage au sort)."
+   },
    "photoEn": "Nintendo Museum",
    "commons": "Nintendo Museum Uji"
   },
@@ -1418,6 +1567,12 @@
    "conseil": "Beaucoup d'escaliers raides à l'intérieur.",
    "resume": "Le « Héron blanc », château original classé à l'UNESCO.",
    "photo": "Château de Himeji",
+   "horaires": {
+    "ouvre": "09:00",
+    "ferme": "17:00",
+    "fermeJours": [],
+    "note": "Dernière entrée 16 h."
+   },
    "photoEn": "Himeji Castle",
    "commons": "Himeji Castle"
   },
@@ -1438,6 +1593,12 @@
    "resume": "Parc, dôme de Genbaku et musée sur la bombe atomique.",
    "photo": "Mémorial pour la paix d'Hiroshima",
    "groupe": "hiroshima-centre",
+   "horaires": {
+    "ouvre": "07:30",
+    "ferme": "19:00",
+    "fermeJours": [],
+    "note": "Musée ; parc ouvert en permanence."
+   },
    "photoEn": "Hiroshima Peace Memorial",
    "commons": "Hiroshima Peace Memorial"
   },
@@ -1478,6 +1639,12 @@
    "resume": "Château reconstruit, musée sur les samouraïs.",
    "photo": "Château de Hiroshima",
    "groupe": "hiroshima-centre",
+   "horaires": {
+    "ouvre": "09:00",
+    "ferme": "18:00",
+    "fermeJours": [],
+    "note": ""
+   },
    "photoEn": "Hiroshima Castle",
    "commons": "Hiroshima Castle"
   },
@@ -1498,6 +1665,12 @@
    "resume": "Le célèbre torii qui semble flotter à marée haute.",
    "photo": "Itsukushima-jinja",
    "groupe": "miyajima",
+   "horaires": {
+    "ouvre": "06:30",
+    "ferme": "18:00",
+    "fermeJours": [],
+    "note": ""
+   },
    "photoEn": "Itsukushima Shrine",
    "commons": "Itsukushima Shrine Miyajima"
   },
@@ -1518,6 +1691,12 @@
    "resume": "Téléphérique et randonnée jusqu'au sommet, vue sur la mer intérieure.",
    "photo": "Mont Misen",
    "groupe": "miyajima",
+   "horaires": {
+    "ouvre": "09:00",
+    "ferme": "17:00",
+    "fermeJours": [],
+    "note": "Téléphérique."
+   },
    "photoEn": "Mount Misen",
    "commons": "Mount Misen Miyajima"
   },
@@ -1535,6 +1714,14 @@
    "reservation": true,
    "tampon": false,
    "conseil": "Billet à heure fixe à réserver en ligne ; fermé le lundi (vérifier le calendrier).",
+   "horaires": {
+    "ouvre": "10:00",
+    "ferme": "18:00",
+    "fermeJours": [
+     1
+    ],
+    "note": "Billet horaire à réserver."
+   },
    "photoEn": "Chichu Art Museum",
    "commons": "Chichu Art Museum Naoshima"
   },
@@ -1552,6 +1739,12 @@
    "reservation": false,
    "tampon": false,
    "conseil": "Navette gratuite depuis Tsutsuji-so ; fermé certains lundis.",
+   "horaires": {
+    "ouvre": "08:00",
+    "ferme": "21:00",
+    "fermeJours": [],
+    "note": ""
+   },
    "photoEn": "Benesse House",
    "commons": "Benesse House Naoshima"
   },
@@ -1569,6 +1762,14 @@
    "reservation": false,
    "tampon": false,
    "conseil": "Billet combiné en vente à Honmura ; certaines maisons demandent un créneau.",
+   "horaires": {
+    "ouvre": "10:00",
+    "ferme": "16:30",
+    "fermeJours": [
+     1
+    ],
+    "note": ""
+   },
    "photoEn": "Art House Project",
    "commons": "Art House Project Naoshima"
   },
@@ -1588,6 +1789,12 @@
    "conseil": "",
    "resume": "Un des trois plus beaux jardins du Japon.",
    "photo": "Kenroku-en",
+   "horaires": {
+    "ouvre": "07:00",
+    "ferme": "18:00",
+    "fermeJours": [],
+    "note": ""
+   },
    "photoEn": "Kenroku-en",
    "commons": "Kenroku-en Kanazawa"
   },
@@ -1626,6 +1833,14 @@
    "conseil": "",
    "resume": "Art contemporain ludique, dont la célèbre « piscine ».",
    "photo": "Musée d'art contemporain du XXIe siècle de Kanazawa",
+   "horaires": {
+    "ouvre": "10:00",
+    "ferme": "18:00",
+    "fermeJours": [
+     1
+    ],
+    "note": ""
+   },
    "photoEn": "21st Century Museum of Contemporary Art, Kanazawa",
    "commons": "21st Century Museum of Contemporary Art Kanazawa"
   },
@@ -1645,6 +1860,14 @@
    "conseil": "",
    "resume": "Marché aux poissons et bols de fruits de mer.",
    "photo": "Marché Ōmichō",
+   "horaires": {
+    "ouvre": "09:00",
+    "ferme": "17:00",
+    "fermeJours": [
+     3
+    ],
+    "note": "Une partie des étals ferme le mercredi."
+   },
    "photoEn": "Ōmi-chō Market",
    "commons": "Ōmi-chō Market Kanazawa"
   },
@@ -1778,6 +2001,12 @@
    "conseil": "",
    "resume": "Sculptures géantes dans un parc, structures à escalader pour les enfants.",
    "photo": "Musée en plein air de Hakone",
+   "horaires": {
+    "ouvre": "09:00",
+    "ferme": "17:00",
+    "fermeJours": [],
+    "note": ""
+   },
    "photoEn": "Hakone Open-Air Museum",
    "commons": "Hakone Open-Air Museum"
   },
@@ -1862,6 +2091,12 @@
    "conseil": "Vérifier les tailles minimales des attractions.",
    "resume": "Parc aux montagnes russes records.",
    "photo": "Fuji-Q Highland",
+   "horaires": {
+    "ouvre": "09:00",
+    "ferme": "17:00",
+    "fermeJours": [],
+    "note": "Horaires variables."
+   },
    "acces": {
     "duree": 0.15,
     "texte": "Fujikyu Line jusqu'à Fujikyu-Highland (une gare depuis Kawaguchiko)."
@@ -1975,6 +2210,12 @@
     ],
     "enfant": "Hanayashiki, le melon pan géant et le tirage de l'omikuji plaisent beaucoup aux enfants."
    },
+   "horaires": {
+    "ouvre": "06:00",
+    "ferme": "17:00",
+    "fermeJours": [],
+    "note": "Pavillon principal ; l'allée Nakamise ferme vers 19 h."
+   },
    "photoEn": "Sensō-ji",
    "commons": "Sensō-ji Tokyo"
   },
@@ -2021,6 +2262,12 @@
    "resume": "Toit-terrasse vitré à 230 m au-dessus de Shibuya.",
    "photo": "Shibuya Scramble Square",
    "groupe": "shibuya",
+   "horaires": {
+    "ouvre": "10:00",
+    "ferme": "22:30",
+    "fermeJours": [],
+    "note": "Billet horaire."
+   },
    "photoEn": "Shibuya Scramble Square",
    "commons": "Shibuya Sky observation deck",
    "commonsDabord": true
@@ -2121,6 +2368,12 @@
     ],
     "enfant": "Le quartier idéal pour une enfant de 11 ans : crêpes, purikura et Kiddy Land."
    },
+   "horaires": {
+    "ouvre": "09:00",
+    "ferme": "20:00",
+    "fermeJours": [],
+    "note": ""
+   },
    "photoEn": "Takeshita Street",
    "commons": "Takeshita Street Harajuku"
   },
@@ -2147,6 +2400,12 @@
    "resume": "Musée immersif où l'on marche pieds nus dans l'eau et la lumière.",
    "photo": "teamLab Planets",
    "groupe": "baie",
+   "horaires": {
+    "ouvre": "09:00",
+    "ferme": "22:00",
+    "fermeJours": [],
+    "note": "Billet horaire."
+   },
    "acces": {
     "duree": 0.5,
     "texte": "Métro Yurakucho ou Yurikamome jusqu'à Shin-Toyosu, puis 1 min à pied."
@@ -2203,6 +2462,14 @@
    },
    "resume": "L'univers de Miyazaki, court-métrage exclusif.",
    "photo": "Musée Ghibli",
+   "horaires": {
+    "ouvre": "10:00",
+    "ferme": "18:00",
+    "fermeJours": [
+     2
+    ],
+    "note": "Billet horaire (entrée à l'heure du billet)."
+   },
    "acces": {
     "duree": 0.75,
     "texte": "JR Chuo Line depuis Shinjuku jusqu'à Mitaka (~20 min), puis bus jaune du musée (~5 min) ou 15 min à pied le long du canal."
@@ -2226,6 +2493,12 @@
    "conseil": "Billets datés à réserver.",
    "resume": "Décors et costumes des films (Warner Bros. Studio Tour Tokyo).",
    "photo": "Warner Bros. Studio Tour Tokyo",
+   "horaires": {
+    "ouvre": "08:30",
+    "ferme": "22:00",
+    "fermeJours": [],
+    "note": "Billet horaire."
+   },
    "acces": {
     "duree": 0.75,
     "texte": "Seibu Ikebukuro Line depuis Ikebukuro jusqu'à Toshimaen (~15 min), puis 2 min à pied."
@@ -2255,6 +2528,12 @@
    },
    "resume": "Parc Disney unique au monde, très apprécié des familles.",
    "photo": "Tokyo DisneySea",
+   "horaires": {
+    "ouvre": "09:00",
+    "ferme": "21:00",
+    "fermeJours": [],
+    "note": ""
+   },
    "acces": {
     "duree": 0.85,
     "texte": "JR Keiyo Line jusqu'à Maihama, puis Disney Resort Line jusqu'à Tokyo DisneySea Station."
@@ -2284,6 +2563,12 @@
    },
    "resume": "Le parc Disney classique.",
    "photo": "Tokyo Disneyland",
+   "horaires": {
+    "ouvre": "09:00",
+    "ferme": "21:00",
+    "fermeJours": [],
+    "note": ""
+   },
    "acces": {
     "duree": 0.75,
     "texte": "JR Keiyo Line depuis Tokyo jusqu'à Maihama (~15 min, mais quai très loin dans la gare de Tokyo : compter 10 min de marche)."
@@ -2308,6 +2593,12 @@
    "resume": "Jeux vidéo, manga, salles d'arcade.",
    "photo": "Akihabara",
    "groupe": "ueno",
+   "horaires": {
+    "ouvre": "11:00",
+    "ferme": "21:00",
+    "fermeJours": [],
+    "note": ""
+   },
    "photoEn": "Akihabara",
    "commons": "Akihabara Tokyo"
   },
@@ -2327,6 +2618,12 @@
    "conseil": "",
    "resume": "La grande boutique Pokémon (Ikebukuro).",
    "photo": "Pokémon Center",
+   "horaires": {
+    "ouvre": "10:00",
+    "ferme": "20:00",
+    "fermeJours": [],
+    "note": ""
+   },
    "commons": "Pokemon Center Mega Tokyo",
    "commonsDabord": true
   },
@@ -2347,6 +2644,15 @@
    "resume": "Sushis, omelette tamagoyaki et brochettes de la mer.",
    "photo": "Marché de Tsukiji",
    "groupe": "ginza",
+   "horaires": {
+    "ouvre": "07:00",
+    "ferme": "14:00",
+    "fermeJours": [
+     3,
+     7
+    ],
+    "note": "Beaucoup de boutiques ferment le mercredi et le dimanche."
+   },
    "photoEn": "Tsukiji Outer Market",
    "commons": "Tsukiji Outer Market Tokyo"
   },
@@ -2367,6 +2673,12 @@
    "resume": "Grand parc, musées et zoo.",
    "photo": "Parc d'Ueno",
    "groupe": "ueno",
+   "horaires": {
+    "ouvre": "05:00",
+    "ferme": "23:00",
+    "fermeJours": [],
+    "note": "Parc ; musées et zoo de 9 h 30 à 17 h, fermés le lundi."
+   },
    "photoEn": "Ueno Park",
    "commons": "Ueno Park Tokyo"
   },
@@ -2387,6 +2699,12 @@
    "resume": "La plus haute tour du Japon (634 m).",
    "photo": "Tokyo Skytree",
    "groupe": "asakusa",
+   "horaires": {
+    "ouvre": "10:00",
+    "ferme": "21:00",
+    "fermeJours": [],
+    "note": ""
+   },
    "photoEn": "Tokyo Skytree",
    "commons": "Tokyo Skytree"
   },
@@ -2431,6 +2749,14 @@
    "resume": "Musée des sciences et des robots.",
    "photo": "Miraikan",
    "groupe": "baie",
+   "horaires": {
+    "ouvre": "10:00",
+    "ferme": "17:00",
+    "fermeJours": [
+     2
+    ],
+    "note": ""
+   },
    "acces": {
     "duree": 0.5,
     "texte": "Yurikamome depuis Shimbashi jusqu'à Telecom Center (~20 min)."
@@ -2455,6 +2781,14 @@
    "resume": "Grand jardin aux styles japonais, anglais et français.",
    "photo": "Shinjuku Gyoen",
    "groupe": "shinjuku",
+   "horaires": {
+    "ouvre": "09:00",
+    "ferme": "18:00",
+    "fermeJours": [
+     1
+    ],
+    "note": ""
+   },
    "photoEn": "Shinjuku Gyoen",
    "commons": "Shinjuku Gyoen Tokyo"
   },
@@ -2618,6 +2952,12 @@
     ],
     "enfant": "Entrer dans le Grand Bouddha et le petit train Enoden sont les moments forts pour une enfant."
    },
+   "horaires": {
+    "ouvre": "08:00",
+    "ferme": "17:30",
+    "fermeJours": [],
+    "note": ""
+   },
    "photoEn": "Kōtoku-in",
    "commons": "Kōtoku-in Kamakura"
   },
@@ -2639,6 +2979,12 @@
    "photo": "Hase-dera (Kamakura)",
    "groupe": "kamakura-ouest",
    "saison": "Juin : sentier des hortensias (souvent un ticket horaire à prendre sur place, files d'attente).",
+   "horaires": {
+    "ouvre": "08:00",
+    "ferme": "17:00",
+    "fermeJours": [],
+    "note": ""
+   },
    "photoEn": "Hase-dera (Kamakura)",
    "commons": "Hase-dera Kamakura"
   },
@@ -2678,6 +3024,12 @@
    "conseil": "",
    "resume": "Sanctuaire richement décoré, singes de la sagesse.",
    "photo": "Nikkō Tōshō-gū",
+   "horaires": {
+    "ouvre": "08:00",
+    "ferme": "17:00",
+    "fermeJours": [],
+    "note": ""
+   },
    "photoEn": "Nikkō Tōshō-gū",
    "commons": "Nikkō Tōshō-gū Nikko"
   },
@@ -2697,6 +3049,12 @@
    "conseil": "",
    "resume": "Cascade de 97 m et lac de montagne.",
    "photo": "Chutes de Kegon",
+   "horaires": {
+    "ouvre": "08:00",
+    "ferme": "17:00",
+    "fermeJours": [],
+    "note": ""
+   },
    "photoEn": "Kegon Falls",
    "commons": "Kegon Falls Nikko"
   },
@@ -2816,6 +3174,14 @@
     ],
     "enfant": "Le parc n'a presque pas de manèges : c'est une visite de décors. À 11 ans, l'enfant ne peut plus jouer dans la ville des enfants (moins de 13 ans : à vérifier) mais adorera la maison de Satsuki et Mei."
    },
+   "horaires": {
+    "ouvre": "09:00",
+    "ferme": "17:00",
+    "fermeJours": [
+     2
+    ],
+    "note": "Fermé le mardi ; billet daté."
+   },
    "acces": {
     "duree": 0.75,
     "texte": "Gare de Nagoya → métro Higashiyama jusqu'à Fujigaoka (~25 min), puis Linimo jusqu'à Ai-Chikyuhaku-Kinen-Koen (~13 min) ; entrée à quelques minutes à pied."
@@ -2839,6 +3205,14 @@
    "conseil": "Idéal par temps de pluie.",
    "resume": "Musée des trains : Shinkansen, train à sustentation magnétique, simulateurs.",
    "photo": "SCMaglev and Railway Park",
+   "horaires": {
+    "ouvre": "10:00",
+    "ferme": "17:30",
+    "fermeJours": [
+     2
+    ],
+    "note": ""
+   },
    "acces": {
     "duree": 0.5,
     "texte": "Gare de Nagoya → Aonami Line jusqu'à Kinjo-futo (~25 min)."
@@ -2862,6 +3236,12 @@
    "conseil": "Plutôt pour les moins de 12 ans.",
    "resume": "Parc Lego : attractions et Miniland du Japon en briques.",
    "photo": "Legoland Japan",
+   "horaires": {
+    "ouvre": "10:00",
+    "ferme": "17:00",
+    "fermeJours": [],
+    "note": "Fermé certains jours de semaine : vérifier le calendrier."
+   },
    "acces": {
     "duree": 0.5,
     "texte": "Gare de Nagoya → Aonami Line jusqu'à Kinjo-futo (~25 min)."
@@ -2886,6 +3266,12 @@
    "resume": "Château aux dauphins dorés et palais Honmaru.",
    "photo": "Château de Nagoya",
    "groupe": "nagoya-centre",
+   "horaires": {
+    "ouvre": "09:00",
+    "ferme": "16:30",
+    "fermeJours": [],
+    "note": ""
+   },
    "photoEn": "Nagoya Castle",
    "commons": "Nagoya Castle"
   },
@@ -2906,6 +3292,12 @@
    "resume": "Galeries commerçantes, street food et temple Osu Kannon.",
    "photo": "Ōsu (Nagoya)",
    "groupe": "nagoya-centre",
+   "horaires": {
+    "ouvre": "10:00",
+    "ferme": "19:00",
+    "fermeJours": [],
+    "note": ""
+   },
    "photoEn": "Ōsu Kannon",
    "commons": "Ōsu Kannon Nagoya"
   },
@@ -2945,6 +3337,12 @@
    "conseil": "",
    "resume": "Grand temple : passage dans le noir sous l'autel pour trouver la « clé du paradis ».",
    "photo": "Zenkō-ji",
+   "horaires": {
+    "ouvre": "05:30",
+    "ferme": "16:30",
+    "fermeJours": [],
+    "note": ""
+   },
    "photoEn": "Zenkō-ji",
    "commons": "Zenkō-ji Nagano"
   },
@@ -2964,6 +3362,12 @@
    "conseil": "Bus depuis Nagano puis 30 min de marche en forêt ; en juin les singes vont moins dans l'eau.",
    "resume": "Macaques qui se baignent dans les sources chaudes (présents toute l'année).",
    "photo": "Jigokudani Yaen-kōen",
+   "horaires": {
+    "ouvre": "09:00",
+    "ferme": "16:00",
+    "fermeJours": [],
+    "note": ""
+   },
    "photoEn": "Jigokudani Monkey Park",
    "commons": "Jigokudani Monkey Park Nagano"
   },
@@ -3002,6 +3406,12 @@
    "conseil": "",
    "resume": "Un des rares châteaux d'origine, surnommé le « château du corbeau ».",
    "photo": "Château de Matsumoto",
+   "horaires": {
+    "ouvre": "08:30",
+    "ferme": "17:00",
+    "fermeJours": [],
+    "note": ""
+   },
    "photoEn": "Matsumoto Castle",
    "commons": "Matsumoto Castle"
   },
@@ -3040,6 +3450,12 @@
    "conseil": "Réserver, surtout le soir.",
    "resume": "Teppanyaki de bœuf de Kobe.",
    "photo": "Bœuf de Kobe",
+   "horaires": {
+    "ouvre": "11:30",
+    "ferme": "21:30",
+    "fermeJours": [],
+    "note": "Pause l'après-midi dans beaucoup de restaurants : déjeuner ou dîner."
+   },
    "photoEn": "Kobe beef",
    "commons": "Kobe beef teppanyaki",
    "commonsDabord": true
@@ -3079,6 +3495,12 @@
    "conseil": "",
    "resume": "Anciennes maisons des marchands étrangers sur la colline.",
    "photo": "Kitano-chō",
+   "horaires": {
+    "ouvre": "09:00",
+    "ferme": "18:00",
+    "fermeJours": [],
+    "note": ""
+   },
    "photoEn": "Kitano-chō",
    "commons": "Kitano-chō Kobe"
   },
@@ -3312,6 +3734,14 @@
    "resume": "Immense parc floral en bord de mer, grande roue et parc d'attractions.",
    "photo": "Parc national de Hitachi Seaside",
    "saison": "Les célèbres némophiles bleues fleurissent fin avril–début mai, les kochias rouges en octobre : en juin, autres fleurs de saison (vérifier le calendrier du parc).",
+   "horaires": {
+    "ouvre": "09:30",
+    "ferme": "17:00",
+    "fermeJours": [
+     2
+    ],
+    "note": ""
+   },
    "photoEn": "Hitachi Seaside Park",
    "commons": "Hitachi Seaside Park Hitachinaka"
   },
@@ -3332,6 +3762,12 @@
    "resume": "Jardin zen de 15 pierres qu'on ne voit jamais toutes à la fois.",
    "photo": "Ryōan-ji",
    "groupe": "kyoto-nord-ouest",
+   "horaires": {
+    "ouvre": "08:00",
+    "ferme": "17:00",
+    "fermeJours": [],
+    "note": ""
+   },
    "photoEn": "Ryōan-ji",
    "commons": "Ryōan-ji Kyoto"
   },
@@ -3372,6 +3808,12 @@
    "resume": "1 001 statues dorées de la déesse Kannon alignées dans un hall de 120 m.",
    "photo": "Sanjūsangen-dō",
    "groupe": "kyoto-sud",
+   "horaires": {
+    "ouvre": "08:30",
+    "ferme": "17:00",
+    "fermeJours": [],
+    "note": ""
+   },
    "photoEn": "Sanjūsangen-dō",
    "commons": "Sanjūsangen-dō Kyoto"
   },
@@ -3413,6 +3855,14 @@
    "resume": "Ancienne résidence des empereurs, au milieu d'un immense parc.",
    "photo": "Palais impérial de Kyoto",
    "groupe": "kyoto-centre",
+   "horaires": {
+    "ouvre": "09:00",
+    "ferme": "17:00",
+    "fermeJours": [
+     1
+    ],
+    "note": ""
+   },
    "photoEn": "Kyoto Imperial Palace",
    "commons": "Kyoto Imperial Palace"
   },
@@ -3433,6 +3883,12 @@
    "resume": "La plus haute pagode en bois du Japon (55 m), près de la gare.",
    "photo": "Tō-ji",
    "groupe": "kyoto-sud",
+   "horaires": {
+    "ouvre": "08:00",
+    "ferme": "17:00",
+    "fermeJours": [],
+    "note": ""
+   },
    "photoEn": "Tō-ji",
    "commons": "Tō-ji Kyoto"
   },
@@ -3453,6 +3909,12 @@
    "resume": "Tour face à la gare, vue sur toute la ville et ses montagnes.",
    "photo": "Kyoto Tower",
    "groupe": "kyoto-sud",
+   "horaires": {
+    "ouvre": "10:00",
+    "ferme": "21:00",
+    "fermeJours": [],
+    "note": ""
+   },
    "photoEn": "Kyoto Tower",
    "commons": "Kyoto Tower"
   },
@@ -3473,6 +3935,12 @@
    "resume": "Grand torii orange et jardins avec pont couvert et étang.",
    "photo": "Heian-jingū",
    "groupe": "kyoto-nord-est",
+   "horaires": {
+    "ouvre": "08:30",
+    "ferme": "17:30",
+    "fermeJours": [],
+    "note": "Jardin payant ; sanctuaire ouvert plus tôt."
+   },
    "photoEn": "Heian Shrine",
    "commons": "Heian Shrine Kyoto"
   },
@@ -3493,6 +3961,12 @@
    "resume": "Façonner son bol en céramique de Kyoto (envoi après cuisson).",
    "photo": "Kiyomizu-yaki",
    "groupe": "kyoto-est",
+   "horaires": {
+    "ouvre": "10:00",
+    "ferme": "17:00",
+    "fermeJours": [],
+    "note": "Sur réservation."
+   },
    "commons": "Kiyomizu-yaki pottery Kyoto",
    "commonsDabord": true
   },
@@ -3533,6 +4007,12 @@
    "resume": "1 200 petites statues rieuses couvertes de mousse, au fond d'Arashiyama.",
    "photo": "Otagi Nenbutsu-ji",
    "groupe": "arashiyama",
+   "horaires": {
+    "ouvre": "08:00",
+    "ferme": "17:00",
+    "fermeJours": [],
+    "note": ""
+   },
    "acces": {
     "duree": 0.75,
     "texte": "JR jusqu'à Saga-Arashiyama, puis bus Kyoto 62/72 jusqu'à Otagi-dera-mae."
@@ -3557,6 +4037,12 @@
    "resume": "Champ de 8 000 statues de pierre et petit sentier de bambous.",
    "photo": "Adashino Nenbutsu-ji",
    "groupe": "arashiyama",
+   "horaires": {
+    "ouvre": "09:00",
+    "ferme": "16:30",
+    "fermeJours": [],
+    "note": ""
+   },
    "photoEn": "Adashino Nenbutsu-ji",
    "commons": "Adashino Nenbutsu-ji Kyoto"
   },
@@ -3576,6 +4062,12 @@
    "conseil": "",
    "resume": "Un des plus anciens sanctuaires de Kyoto, cônes de sable sacrés et ruisseau.",
    "photo": "Kamigamo-jinja",
+   "horaires": {
+    "ouvre": "08:00",
+    "ferme": "17:00",
+    "fermeJours": [],
+    "note": ""
+   },
    "photoEn": "Kamigamo Shrine",
    "commons": "Kamigamo Shrine Kyoto"
   },
@@ -3596,6 +4088,12 @@
    "resume": "Temple paisible aux jardins de mousse, près de Gion mais presque sans foule.",
    "photo": "Shōren-in",
    "groupe": "kyoto-est",
+   "horaires": {
+    "ouvre": "09:00",
+    "ferme": "17:00",
+    "fermeJours": [],
+    "note": ""
+   },
    "photoEn": "Shōren-in",
    "commons": "Shōren-in Kyoto"
   },
@@ -3616,6 +4114,12 @@
    "resume": "Village de montagne : jardin de mousse et petites statues souriantes.",
    "photo": "Sanzen-in",
    "saison": "Juin : hortensias au Sanzen-in et fraîcheur de la montagne.",
+   "horaires": {
+    "ouvre": "09:00",
+    "ferme": "17:00",
+    "fermeJours": [],
+    "note": ""
+   },
    "acces": {
     "duree": 1.0,
     "texte": "Bus Kyoto 17 depuis la gare de Kyoto (~1 h), arrêt Ohara."
@@ -3640,6 +4144,12 @@
    "resume": "Petit jardin avec ruisseau et vue empruntée sur les collines, près du sanctuaire Heian.",
    "photo": "Murin-an",
    "groupe": "kyoto-nord-est",
+   "horaires": {
+    "ouvre": "09:00",
+    "ferme": "17:00",
+    "fermeJours": [],
+    "note": ""
+   },
    "photoEn": "Murin-an",
    "commons": "Murin-an Kyoto"
   },
@@ -3660,6 +4170,12 @@
    "resume": "Ancien temple impérial : grande porte, pagode et palais aux jardins.",
    "photo": "Ninna-ji",
    "groupe": "kyoto-nord-ouest",
+   "horaires": {
+    "ouvre": "09:00",
+    "ferme": "17:00",
+    "fermeJours": [],
+    "note": ""
+   },
    "photoEn": "Ninna-ji",
    "commons": "Ninna-ji Kyoto"
   },
@@ -3680,6 +4196,12 @@
    "resume": "Randonnée en forêt entre deux villages de montagne, et repas au-dessus de la rivière.",
    "photo": "Kibune-jinja",
    "saison": "Juin : saison des kawadoko, repas sur des plateformes au-dessus de la rivière à Kibune (en général de mai à septembre) ; réserver, et prévoir un budget repas élevé.",
+   "horaires": {
+    "ouvre": "09:00",
+    "ferme": "17:00",
+    "fermeJours": [],
+    "note": "Temple de Kurama jusqu'à 16 h 15."
+   },
    "acces": {
     "duree": 0.75,
     "texte": "Keihan jusqu'à Demachiyanagi, puis train Eizan jusqu'à Kibuneguchi ou Kurama (~30 min)."
@@ -3705,6 +4227,12 @@
    "resume": "Le plus ancien temple zen de Kyoto, deux dragons géants peints au plafond.",
    "photo": "Kennin-ji",
    "groupe": "kyoto-est",
+   "horaires": {
+    "ouvre": "10:00",
+    "ferme": "17:00",
+    "fermeJours": [],
+    "note": ""
+   },
    "photoEn": "Kennin-ji",
    "commons": "Kennin-ji Kyoto"
   },
@@ -3724,6 +4252,12 @@
    "conseil": "Métro Tozai jusqu'à Daigo.",
    "resume": "Immense temple dans la montagne : pagode du Xe siècle et jardins.",
    "photo": "Daigo-ji",
+   "horaires": {
+    "ouvre": "09:00",
+    "ferme": "17:00",
+    "fermeJours": [],
+    "note": ""
+   },
    "acces": {
     "duree": 0.5,
     "texte": "Métro Tozai jusqu'à Daigo, puis 15 min à pied."
@@ -3747,6 +4281,12 @@
    "conseil": "Bus puis montée : prévoir de bonnes chaussures.",
    "resume": "Temple accroché à la montagne avec une vue large sur Kyoto.",
    "photo": "Yoshimine-dera",
+   "horaires": {
+    "ouvre": "08:30",
+    "ferme": "17:00",
+    "fermeJours": [],
+    "note": ""
+   },
    "acces": {
     "duree": 1.0,
     "texte": "Hankyu jusqu'à Higashi-Muko, puis bus 66 jusqu'à Yoshimine-dera (montée à pied)."
@@ -3771,6 +4311,12 @@
    "resume": "Pagode à cinq étages et trésors bouddhiques au cœur du parc.",
    "photo": "Kōfuku-ji",
    "groupe": "nara",
+   "horaires": {
+    "ouvre": "09:00",
+    "ferme": "17:00",
+    "fermeJours": [],
+    "note": ""
+   },
    "photoEn": "Kōfuku-ji",
    "commons": "Kōfuku-ji Nara"
   },
@@ -3791,6 +4337,12 @@
    "resume": "Vieux quartier marchand : maisons en bois, cafés et boutiques.",
    "photo": "Naramachi",
    "groupe": "nara",
+   "horaires": {
+    "ouvre": "10:00",
+    "ferme": "17:00",
+    "fermeJours": [],
+    "note": ""
+   },
    "photoEn": "Naramachi",
    "commons": "Naramachi"
   },
@@ -3811,6 +4363,14 @@
    "resume": "Jardin paysager qui « emprunte » la vue sur les toits du Todai-ji.",
    "photo": "Isui-en",
    "groupe": "nara",
+   "horaires": {
+    "ouvre": "09:30",
+    "ferme": "16:30",
+    "fermeJours": [
+     2
+    ],
+    "note": ""
+   },
    "photoEn": "Isui-en",
    "commons": "Isui-en Nara"
   },
@@ -3831,6 +4391,12 @@
    "resume": "Une des plus grandes roues du Japon, à côté de l'aquarium.",
    "photo": "Tempozan Ferris Wheel",
    "groupe": "osaka-baie",
+   "horaires": {
+    "ouvre": "10:00",
+    "ferme": "22:00",
+    "fermeJours": [],
+    "note": ""
+   },
    "acces": {
     "duree": 0.4,
     "texte": "Métro Chuo jusqu'à Osakako, puis 5 min à pied."
@@ -3855,6 +4421,14 @@
    "resume": "Rue d'Osaka à l'époque d'Edo reconstituée, location de kimono.",
    "photo": "Osaka Museum of Housing and Living",
    "groupe": "kita",
+   "horaires": {
+    "ouvre": "10:00",
+    "ferme": "17:00",
+    "fermeJours": [
+     2
+    ],
+    "note": ""
+   },
    "photoEn": "Osaka Museum of Housing and Living",
    "commons": "Osaka Museum of Housing and Living"
   },
@@ -3875,6 +4449,12 @@
    "resume": "Un des plus anciens temples du Japon, fondé au VIe siècle.",
    "photo": "Shitennō-ji",
    "groupe": "tennoji",
+   "horaires": {
+    "ouvre": "08:30",
+    "ferme": "16:30",
+    "fermeJours": [],
+    "note": ""
+   },
    "photoEn": "Shitennō-ji",
    "commons": "Shitennō-ji Osaka"
   },
@@ -3955,6 +4535,12 @@
    "resume": "La rue des jeux vidéo, figurines et électronique d'Osaka.",
    "photo": "Den Den Town",
    "groupe": "minami",
+   "horaires": {
+    "ouvre": "11:00",
+    "ferme": "20:00",
+    "fermeJours": [],
+    "note": ""
+   },
    "photoEn": "Den Den Town",
    "commons": "Den Den Town Osaka"
   },
@@ -3975,6 +4561,12 @@
    "resume": "Observatoire au sommet d'un des plus hauts gratte-ciel du Japon.",
    "photo": "Abeno Harukas",
    "groupe": "tennoji",
+   "horaires": {
+    "ouvre": "09:00",
+    "ferme": "22:00",
+    "fermeJours": [],
+    "note": ""
+   },
    "photoEn": "Abeno Harukas",
    "commons": "Abeno Harukas Osaka"
   },
@@ -3995,6 +4587,14 @@
    "resume": "Palais antique reconstitué et vue plongeante sur le château.",
    "photo": "Osaka Museum of History",
    "groupe": "osaka-chateau",
+   "horaires": {
+    "ouvre": "09:30",
+    "ferme": "17:00",
+    "fermeJours": [
+     2
+    ],
+    "note": ""
+   },
    "photoEn": "Osaka Museum of History",
    "commons": "Osaka Museum of History"
   },
@@ -4035,6 +4635,12 @@
    "resume": "Jardin de promenade autour d'un étang, ponts et maisons de thé.",
    "photo": "Shukkei-en",
    "groupe": "hiroshima-centre",
+   "horaires": {
+    "ouvre": "09:00",
+    "ferme": "18:00",
+    "fermeJours": [],
+    "note": ""
+   },
    "photoEn": "Shukkei-en",
    "commons": "Shukkei-en Hiroshima"
   },
@@ -4139,6 +4745,12 @@
    "resume": "Huit étangs d'eau de source limpide dans un village au pied du Fuji.",
    "photo": "Oshino Hakkai",
    "groupe": "fuji-est",
+   "horaires": {
+    "ouvre": "09:00",
+    "ferme": "17:00",
+    "fermeJours": [],
+    "note": ""
+   },
    "photoEn": "Oshino Hakkai",
    "commons": "Oshino Hakkai Kawaguchiko"
   },
@@ -4160,6 +4772,12 @@
    "photo": "Mount Tenjō",
    "groupe": "fuji-lac",
    "saison": "Juin : vue sur le Fuji incertaine (saison des pluies) ; monter tôt le matin.",
+   "horaires": {
+    "ouvre": "09:30",
+    "ferme": "17:00",
+    "fermeJours": [],
+    "note": ""
+   },
    "commons": "Kachi Kachi Ropeway Mount Fuji",
    "commonsDabord": true
   },
@@ -4242,6 +4860,12 @@
    "resume": "Vue à 202 m sur Tokyo (et le Fuji par temps clair), entrée libre.",
    "photo": "Tokyo Metropolitan Government Building",
    "groupe": "shinjuku",
+   "horaires": {
+    "ouvre": "09:30",
+    "ferme": "22:00",
+    "fermeJours": [],
+    "note": ""
+   },
    "photoEn": "Tokyo Metropolitan Government Building",
    "commons": "Tokyo Metropolitan Government Building"
   },
@@ -4262,6 +4886,15 @@
    "resume": "Jardins ouverts au public sur l'ancienne enceinte du château d'Edo.",
    "photo": "East Gardens of the Imperial Palace",
    "groupe": "ginza",
+   "horaires": {
+    "ouvre": "09:00",
+    "ferme": "17:00",
+    "fermeJours": [
+     1,
+     5
+    ],
+    "note": ""
+   },
    "photoEn": "East Gardens of the Imperial Palace",
    "commons": "East Gardens of the Imperial Palace Tokyo"
   },
@@ -4302,6 +4935,12 @@
    "resume": "Marché animé sous la voie ferrée d'Ueno : fruits, snacks, bonnes affaires.",
    "photo": "Ameya-Yokochō",
    "groupe": "ueno",
+   "horaires": {
+    "ouvre": "10:00",
+    "ferme": "20:00",
+    "fermeJours": [],
+    "note": ""
+   },
    "photoEn": "Ameya-Yokochō",
    "commons": "Ameya-Yokochō Tokyo"
   },
@@ -4322,6 +4961,14 @@
    "resume": "Couteaux, vaisselle et faux plats en plastique plus vrais que nature.",
    "photo": "Kappabashi",
    "groupe": "asakusa",
+   "horaires": {
+    "ouvre": "10:00",
+    "ferme": "17:00",
+    "fermeJours": [
+     7
+    ],
+    "note": "Beaucoup de boutiques fermées le dimanche."
+   },
    "photoEn": "Kappabashi-dori",
    "commons": "Kappabashi-dori Tokyo"
   },
@@ -4342,6 +4989,12 @@
    "resume": "Le plus vieux parc d'attractions du Japon, petit et rétro.",
    "photo": "Hanayashiki",
    "groupe": "asakusa",
+   "horaires": {
+    "ouvre": "10:00",
+    "ferme": "18:00",
+    "fermeJours": [],
+    "note": ""
+   },
    "photoEn": "Hanayashiki",
    "commons": "Hanayashiki Tokyo"
   },
@@ -4522,6 +5175,12 @@
    "resume": "Observatoire sur la tour Mori, vue sur la Tokyo Tower.",
    "photo": "Roppongi Hills",
    "groupe": "roppongi",
+   "horaires": {
+    "ouvre": "10:00",
+    "ferme": "22:00",
+    "fermeJours": [],
+    "note": ""
+   },
    "photoEn": "Roppongi Hills",
    "commons": "Roppongi Hills Tokyo"
   },
@@ -4542,6 +5201,12 @@
    "resume": "La tour rouge et blanche emblématique (333 m).",
    "photo": "Tour de Tokyo",
    "groupe": "roppongi",
+   "horaires": {
+    "ouvre": "09:00",
+    "ferme": "22:30",
+    "fermeJours": [],
+    "note": ""
+   },
    "photoEn": "Tokyo Tower",
    "commons": "Tokyo Tower"
   },
@@ -4562,6 +5227,12 @@
    "resume": "Cinq étages de jouets et de personnages (Sanrio, Snoopy, Pokémon…).",
    "photo": "Kiddy Land",
    "groupe": "shibuya",
+   "horaires": {
+    "ouvre": "11:00",
+    "ferme": "21:00",
+    "fermeJours": [],
+    "note": ""
+   },
    "photoEn": "Kiddy Land",
    "commons": "Kiddy Land Tokyo"
   },
@@ -4602,6 +5273,12 @@
    "resume": "Bosquet de 2 000 bambous et thé matcha au milieu des tiges.",
    "photo": "Hōkoku-ji (Kamakura)",
    "groupe": "kamakura-est",
+   "horaires": {
+    "ouvre": "09:00",
+    "ferme": "16:00",
+    "fermeJours": [],
+    "note": ""
+   },
    "photoEn": "Hōkoku-ji (Kamakura)",
    "commons": "Hōkoku-ji Kamakura"
   },
@@ -4622,6 +5299,12 @@
    "resume": "Grand sanctuaire de Kamakura, étangs aux lotus et grand escalier.",
    "photo": "Tsurugaoka Hachiman-gū",
    "groupe": "kamakura-est",
+   "horaires": {
+    "ouvre": "06:00",
+    "ferme": "20:00",
+    "fermeJours": [],
+    "note": ""
+   },
    "photoEn": "Tsurugaoka Hachimangū",
    "commons": "Tsurugaoka Hachimangū Kamakura"
   },
@@ -4663,6 +5346,12 @@
    "photo": "Meigetsu-in",
    "groupe": "kamakura-est",
    "saison": "Juin, c'est la pleine saison des hortensias : le meilleur moment… et le plus fréquenté.",
+   "horaires": {
+    "ouvre": "08:30",
+    "ferme": "17:00",
+    "fermeJours": [],
+    "note": "En juin, ouverture plus tôt pour les hortensias."
+   },
    "photoEn": "Meigetsu-in",
    "commons": "Meigetsu-in Kamakura"
   },
@@ -4703,6 +5392,14 @@
    "resume": "Des métiers à tisser aux robots : l'industrie dans l'ancienne usine.",
    "photo": "Toyota Commemorative Museum of Industry and Technology",
    "groupe": "nagoya-centre",
+   "horaires": {
+    "ouvre": "09:30",
+    "ferme": "17:00",
+    "fermeJours": [
+     1
+    ],
+    "note": ""
+   },
    "photoEn": "Toyota Commemorative Museum of Industry and Technology",
    "commons": "Toyota Commemorative Museum of Industry and Technology Nagoya"
   },
@@ -4743,6 +5440,14 @@
    "resume": "Jardin japonais avec cascade, étang et maison de thé.",
    "photo": "Shirotori Garden",
    "groupe": "nagoya-sud",
+   "horaires": {
+    "ouvre": "09:00",
+    "ferme": "17:00",
+    "fermeJours": [
+     1
+    ],
+    "note": ""
+   },
    "photoEn": "Shirotori Garden",
    "commons": "Shirotori Garden Nagoya"
   },
@@ -4783,6 +5488,14 @@
    "resume": "Voitures du monde entier, de 1880 à aujourd'hui, à Nagakute.",
    "photo": "Toyota Automobile Museum",
    "groupe": "nagakute",
+   "horaires": {
+    "ouvre": "09:30",
+    "ferme": "17:00",
+    "fermeJours": [
+     1
+    ],
+    "note": ""
+   },
    "acces": {
     "duree": 0.75,
     "texte": "Métro Higashiyama jusqu'à Fujigaoka, puis Linimo jusqu'à Geidai-dori (~5 min à pied)."
@@ -4828,6 +5541,14 @@
    "resume": "Plus de 30 trains réels, simulateurs et grande maquette.",
    "photo": "Railway Museum (Saitama)",
    "groupe": "omiya",
+   "horaires": {
+    "ouvre": "10:00",
+    "ferme": "17:00",
+    "fermeJours": [
+     2
+    ],
+    "note": ""
+   },
    "photoEn": "Railway Museum (Saitama)",
    "commons": "Railway Museum Omiya"
   },
@@ -4848,6 +5569,14 @@
    "resume": "Bonsaïs centenaires et village du bonsaï voisin.",
    "photo": "Omiya Bonsai Art Museum",
    "groupe": "omiya",
+   "horaires": {
+    "ouvre": "09:00",
+    "ferme": "16:30",
+    "fermeJours": [
+     4
+    ],
+    "note": ""
+   },
    "photoEn": "Omiya Bonsai Art Museum",
    "commons": "Omiya Bonsai Art Museum"
   },
@@ -4887,6 +5616,14 @@
    "conseil": "À combiner avec l'Art House Project de Honmura.",
    "resume": "Petite maison traditionnelle qui cache un intérieur en béton signé Tadao Ando.",
    "photo": "Ando Museum",
+   "horaires": {
+    "ouvre": "10:00",
+    "ferme": "16:30",
+    "fermeJours": [
+     1
+    ],
+    "note": ""
+   },
    "photoEn": "Ando Museum",
    "commons": "Ando Museum Naoshima"
   },

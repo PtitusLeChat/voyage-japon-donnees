@@ -73,8 +73,14 @@ P = {
   ("Bonne nuit","おやすみなさい","oyasuminasai"),
  ],
 }
+import os as _o, sys as _s
+_s.path.insert(0,_o.path.dirname(_o.path.abspath(__file__)))
+from guides import PHRASES_NV
+for _t,_f,_j,_r in PHRASES_NV:
+    P.setdefault(_t,[])
+    if not any(x[0]==_f for x in P[_t]): P[_t].append((_f,_j,_r))
 out=[{"theme":t,"phrases":[{"fr":a,"ja":b,"romaji":c} for a,b,c in l]} for t,l in P.items()]
 import os, sys
 SORTIE = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
-json.dump({"version":1,"themes":out},open(os.path.join(SORTIE,'phrases.json'),'w'),ensure_ascii=False,indent=1)
+json.dump({"version":2,"themes":out},open(os.path.join(SORTIE,'phrases.json'),'w'),ensure_ascii=False,indent=1)
 print(sum(len(l) for l in P.values()))

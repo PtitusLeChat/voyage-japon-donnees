@@ -1,5 +1,5 @@
 {
- "version": 1,
+ "version": 2,
  "themes": [
   {
    "theme": "Essentiels",
@@ -108,6 +108,11 @@
      "fr": "C'était délicieux, merci (en partant)",
      "ja": "ごちそうさまでした",
      "romaji": "gochisōsama deshita"
+    },
+    {
+     "fr": "C'est délicieux !",
+     "ja": "おいしい！",
+     "romaji": "oishii !"
     }
    ]
   },
@@ -193,6 +198,11 @@
      "fr": "Arrêtez-vous ici, s'il vous plaît",
      "ja": "ここで止めてください",
      "romaji": "koko de tomete kudasai"
+    },
+    {
+     "fr": "La carte IC est-elle acceptée ?",
+     "ja": "ICカードは使えますか？",
+     "romaji": "ai-shī kādo wa tsukaemasu ka ?"
     }
    ]
   },
@@ -253,6 +263,11 @@
      "fr": "Un sac, s'il vous plaît",
      "ja": "袋をお願いします",
      "romaji": "fukuro o onegaishimasu"
+    },
+    {
+     "fr": "Avez-vous une autre couleur ?",
+     "ja": "他の色はありますか？",
+     "romaji": "hoka no iro wa arimasu ka ?"
     }
    ]
   },
@@ -288,6 +303,16 @@
      "fr": "Où est l'hôpital ?",
      "ja": "病院はどこですか？",
      "romaji": "byōin wa doko desu ka ?"
+    },
+    {
+     "fr": "Appelez un médecin, s'il vous plaît",
+     "ja": "医者を呼んでください",
+     "romaji": "isha o yonde kudasai"
+    },
+    {
+     "fr": "Est-ce que vous parlez anglais ?",
+     "ja": "英語は大丈夫ですか？",
+     "romaji": "eigo wa daijōbu desu ka ?"
     }
    ]
   },
@@ -318,6 +343,81 @@
      "fr": "Bonne nuit",
      "ja": "おやすみなさい",
      "romaji": "oyasuminasai"
+    }
+   ]
+  },
+  {
+   "theme": "Boissons",
+   "phrases": [
+    {
+     "fr": "De l'eau",
+     "ja": "水",
+     "romaji": "mizu"
+    },
+    {
+     "fr": "Du thé vert",
+     "ja": "お茶",
+     "romaji": "o-cha"
+    },
+    {
+     "fr": "Du thé noir",
+     "ja": "紅茶",
+     "romaji": "kōcha"
+    },
+    {
+     "fr": "Un café",
+     "ja": "コーヒー",
+     "romaji": "kōhī"
+    },
+    {
+     "fr": "Un café au lait",
+     "ja": "カフェラテ",
+     "romaji": "kafe rate"
+    },
+    {
+     "fr": "Un chocolat chaud",
+     "ja": "ココア",
+     "romaji": "kokoa"
+    },
+    {
+     "fr": "Du lait",
+     "ja": "牛乳",
+     "romaji": "gyūnyū"
+    },
+    {
+     "fr": "Un soda",
+     "ja": "ソーダ",
+     "romaji": "sōda"
+    },
+    {
+     "fr": "Un jus d'orange",
+     "ja": "オレンジジュース",
+     "romaji": "orenji jūsu"
+    },
+    {
+     "fr": "Un bubble tea",
+     "ja": "タピオカミルクティー",
+     "romaji": "tapioka miruku tī"
+    },
+    {
+     "fr": "Une bière",
+     "ja": "ビール",
+     "romaji": "bīru"
+    },
+    {
+     "fr": "Du vin",
+     "ja": "ワイン",
+     "romaji": "wain"
+    },
+    {
+     "fr": "Sans glace, s'il vous plaît",
+     "ja": "氷なしでお願いします",
+     "romaji": "kōri nashi de onegaishimasu"
+    },
+    {
+     "fr": "Chaud / froid",
+     "ja": "ホット / アイス",
+     "romaji": "hotto / aisu"
     }
    ]
   }

@@ -134,6 +134,10 @@ A = [
 ("tokyo-kirby-cafe","tokyo","Kirby Café Tokyo","Café Kirby au pied de la Skytree (Solamachi, 4e étage).","EXPERIENCE",1.5,True,True,35.7100,139.8120,True,False,"Réservation obligatoire : compte et vérification par téléphone à prévoir."),
 ("hitachi-seaside","hitachi","Parc Hitachi Seaside","Immense parc floral en bord de mer, grande roue et parc d'attractions.","NATURE",4,True,False,36.4038,140.5940,False,False,"En juin : roses, fleurs d'été et kochias encore vertes ; les némophiles bleues fleurissent au printemps."),
 ]
+import os as _o2, sys as _s2
+_s2.path.insert(0, _o2.path.dirname(_o2.path.abspath(__file__)))
+import guides as G
+V += G.NV; A += G.NA
 villes=[dict(id=a,nom=b,nomJaponais=c,region=d,lat=e,lon=f,ordre=g,dormirSurPlace=h,bases=i,trajetH=j,description=k) for a,b,c,d,e,f,g,h,i,j,k in V]
 # Terme de recherche de la photo de chaque ville (« Kobe » seul donnait la photo de Kobe Bryant)
 PHOTOS_VILLES = {"osaka":"Osaka","kyoto":"Kyoto","nara":"Nara (ville)","uji":"Uji (Kyoto)","himeji":"Château de Himeji",
@@ -141,6 +145,7 @@ PHOTOS_VILLES = {"osaka":"Osaka","kyoto":"Kyoto","nara":"Nara (ville)","uji":"Uj
  "takayama":"Takayama (Gifu)","kawaguchiko":"Lac Kawaguchi","hakone":"Hakone","kamakura":"Kamakura","nikko":"Nikkō",
  "tokyo":"Tokyo","nagoya":"Nagoya","nagano":"Nagano (ville)","matsumoto":"Château de Matsumoto","kobe":"Kōbe",
  "koyasan":"Kōya-san","yokohama":"Yokohama","kawagoe":"Kawagoe (Saitama)","hitachi":"Parc maritime national de Hitachi"}
+PHOTOS_VILLES.update(G.PHOTOS_NV)
 for v in villes: v["photo"] = PHOTOS_VILLES[v["id"]]
 ids={v["id"] for v in villes}
 acts=[]
@@ -166,6 +171,7 @@ ACCES = {
  "kawagoe":"Tobu Tojo Line depuis Ikebukuro (~30 min).",
  "hitachi":"Train jusqu'à Katsuta (~1 h 15 depuis Shinagawa), puis bus jusqu'au parc (~15-20 min).",
 }
+ACCES.update(G.ACCES_NV)
 for v in villes: v["acces"]=ACCES.get(v["id"],"")
 ROUTES = [
  ("osaka","kyoto","JR Special Rapid (~30 min) ou Shinkansen depuis Shin-Osaka (~15 min)."),
@@ -194,6 +200,7 @@ ROUTES = [
  ("hakone","nagoya","Shinkansen Hikari jusqu'à Odawara (~1 h 15), puis train vers Hakone-Yumoto."),
  ("kawaguchiko","nagoya","Shinkansen jusqu'à Mishima puis bus (~3 h)."),
 ]
+ROUTES += [("kinosaki","kyoto","Limited Express Kinosaki (~2 h 25), JR Pass."),("kinosaki","osaka","Limited Express Konotori (~2 h 45), JR Pass.")]
 routes=[dict(a=min(a,b),b=max(a,b),texte=t) for a,b,t in ROUTES]
 for r in routes: assert r["a"] in ids and r["b"] in ids, r
 AEROPORTS = {
@@ -291,6 +298,9 @@ TRONCONS = {
  "excursion:nagano>matsumoto":[T(TR,"Limited Express Shinano","特急しなの","Nagano","長野","Matsumoto","松本",50,"oui",2900,dir="Matsumoto / Nagoya",dirj="松本・名古屋方面",dirR="Nagano",dirRj="長野")],
  "excursion:tokyo>hakone":None, "excursion:tokyo>kawaguchiko":None,
 }
+# Kinosaki Onsen (lot Pinterest & guides)
+TRONCONS["kyoto>kinosaki"]=[T(TR,"Limited Express Kinosaki","特急きのさき","Kyoto","京都","Kinosaki-Onsen","城崎温泉",145,"oui",5000,dir="Kinosaki-Onsen",dirj="城崎温泉",dirR="Kyoto",dirRj="京都")]
+TRONCONS["osaka>kinosaki"]=[T(TR,"Limited Express Konotori","特急こうのとり","Osaka","大阪","Kinosaki-Onsen","城崎温泉",165,"oui",5500,dir="Kinosaki-Onsen",dirj="城崎温泉",dirR="Shin-Osaka",dirRj="新大阪")]
 TRONCONS={k:v for k,v in TRONCONS.items() if v is not None}
 for k in TRONCONS:
     a,b=k.split(":")[-1].split(">")
@@ -351,6 +361,7 @@ CLIMAT_JUIN = {
  "nagano":[26.6,16.6,74,10], "matsumoto":[26.6,16.5,72,11], "hakone":[21.0,15.0,90,14], "kawaguchiko":[24.6,15.4,79,12],
  "nikko":[23.5,15.5,85,14], "koyasan":[22.5,14.5,88,15], "hitachi":[24.0,17.6,85,11],
 }
+CLIMAT_JUIN.update(G.CLIMAT_NV)
 assert set(CLIMAT_JUIN) == ids, ids - set(CLIMAT_JUIN)
 
 # Numéros et contacts utiles (vérifiés le 22/11/2026 : JNTO, diplomatie.gouv.fr)
@@ -407,6 +418,7 @@ COUTUMES = [
  {"id":"fumer","emoji":"🚭","titre":"Fumer dans la rue","erreur":False,"texte":
   "Il est interdit de fumer en marchant dans beaucoup de quartiers de Tokyo, Kyoto ou Osaka ; on fume uniquement dans les espaces fumeurs signalés (喫煙所)."},
 ]
+COUTUMES += G.COUTUMES_NV
 
 # Côté où l'on se tient sur les escalators : gauche / droite / immobile (les deux côtés) / variable
 ESCALATORS_TEXTES = {
@@ -423,6 +435,7 @@ ESCALATORS = {
  "kyoto":"kyoto",
  "hiroshima":"gauche","miyajima":"gauche","naoshima":"gauche","kanazawa":"gauche","shirakawago":"gauche","takayama":"gauche","nagano":"gauche","matsumoto":"gauche",
 }
+ESCALATORS.update(G.ESCALATORS_NV)
 assert set(ESCALATORS) == ids, ids ^ set(ESCALATORS)
 ESCALATORS_GENERAL = ("Escalators : à Tokyo on se tient à gauche, dans le Kansai (Osaka, Kyoto, Nara, Kobe) à droite. "
   "Nagoya et la préfecture de Saitama (Kawagoe) demandent par règlement de rester immobile des deux côtés. "
@@ -524,6 +537,7 @@ TAMPONS_OU = {
  "koyasan-kongobuji":["goshuin",GOSHUIN],
  "kawagoe-vieille-ville":["site","Goshuin au sanctuaire Hikawa et au temple Kita-in ; tampon à l'office de tourisme de la gare de Kawagoe."],
 }
+TAMPONS_OU.update(G.TAMPONS_NV)
 assert set(TAMPONS_OU) <= {a["id"] for a in acts}, set(TAMPONS_OU) - {a["id"] for a in acts}
 
 # Gare principale de chaque ville (tampon de gare)
@@ -554,6 +568,7 @@ GARES = {
  "kawagoe":["Gare de Kawagoe (川越駅)",GARE_DEFAUT],
  "hitachi":["Gare de Katsuta (勝田駅)",GARE_DEFAUT],
 }
+GARES.update(G.GARES_NV)
 assert set(GARES) == ids, ids ^ set(GARES)
 TAMPONS["trouver"] = [
  "Repérez les panneaux スタンプ (sutanpu) ou 記念スタンプ (tampon souvenir) ; pour les goshuin : 御朱印 (goshuin).",
@@ -583,6 +598,7 @@ RESA = {
  "tokyo-disneyland": {"type":"MOIS_MEME_JOUR","mois":2,"heure":"14:00","note":"Site ou appli officielle Tokyo Disney Resort, ou Klook."},
  "tokyo-shibuyasky": {"type":"JOURS","jours":28,"heure":"00:00","note":"Délai variable selon les sources (2 à 4 semaines) : vérifier sur le site officiel."},
 }
+RESA.update(G.RESA_NV)
 for a in acts:
     if a["id"] in RESA: a["resa"]=RESA[a["id"]]
 for k in RESA: assert any(a["id"]==k for a in acts), k
@@ -657,6 +673,7 @@ ESCALES = {
   ]
  },
 }
+L += G.NL
 lieux=[dict(id=a,villeId=b,nom=c,categorie=d,description=e,lat=f,lon=g,conseil=h,activiteId=i) for a,b,c,d,e,f,g,h,i in L]
 for l in lieux:
     assert l["villeId"] in ids, l
@@ -666,19 +683,40 @@ assert len({l["id"] for l in lieux})==len(lieux)
 import os as _os, sys as _sys
 _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
 from accroches import ACCROCHES
+ACCROCHES.update(G.ACCROCHES_NV)
 for _a in acts:
     if _a["id"] in ACCROCHES:
         # Description courte pour la liste des envies ; description détaillée pour la fiche
         _a["resume"] = _a["description"]
         _a["description"], _a["photo"] = ACCROCHES[_a["id"]]
+# Journées à thème (visites proches regroupées le même jour) et guides de visite
+_ida={a["id"] for a in acts}
+assert set(G.GROUPES) <= _ida, set(G.GROUPES) - _ida
+assert set(G.GUIDES) <= _ida, set(G.GUIDES) - _ida
+for _a in acts:
+    if _a["id"] in G.GROUPES: _a["groupe"] = G.GROUPES[_a["id"]]
+    if _a["id"] in G.GUIDES:
+        _a["guide"] = {k:v for k,v in G.GUIDES[_a["id"]].items() if k!="dureeH"}
+        if "dureeH" in G.GUIDES[_a["id"]]: _a["dureeH"] = G.GUIDES[_a["id"]]["dureeH"]
+    if _a["id"] in G.SAISON: _a["saison"] = G.SAISON[_a["id"]]
+assert set(G.SAISON) <= _ida, set(G.SAISON) - _ida
+assert all(a["id"] in ACCROCHES for a in acts if a["id"] in {x[0] for x in G.NA})
 
 # ---------------------------------------------------------------------------
 # Version, date de vérification et journal des changements (affiché dans l'appli : « Informations mises à jour »)
 # À chaque publication : incrémenter VERSION, mettre VERIFIE à la date du jour, ajouter une entrée à CHANGEMENTS.
 # ---------------------------------------------------------------------------
-VERSION = 18
-VERIFIE = "2026-11-28"
+VERSION = 19
+VERIFIE = "2026-11-29"
 CHANGEMENTS = [
+ {"version":19,"date":"2026-11-29","textes":[
+   "66 nouvelles envies (Kyoto, Nara, Osaka, Tokyo, Kamakura, Nagoya, Fuji…) dont des onsen : Arima, Kinosaki et un bain face au Fuji.",
+   "Nouvelles destinations : Kinosaki Onsen, Arima Onsen, l'île aux lapins d'Okunoshima, Magome–Tsumago et Omiya (musée du train).",
+   "Guides de visite pas à pas : Fushimi Inari, Nara en une journée, Asakusa, Harajuku, Kamakura et le parc Ghibli.",
+   "Journées à thème : les visites proches sont regroupées le même jour.",
+   "Rappels de réservation pour teamLab et Universal Studios ; remarques de saison pour juin (Fuji, hortensias…).",
+   "Us et coutumes : prendre le Shinkansen et l'onsen en famille ; nouvelle liste « Souvenirs & achats ».",
+ ]},
  {"version":18,"date":"2026-11-28","textes":[
    "Trajet détaillé aéroport du Kansai → Hiroshima (Haruka puis Shinkansen, ~2 h 45 porte-à-porte).",
  ]},
@@ -716,4 +754,4 @@ CHANGEMENTS = [
 ]
 import os, sys
 SORTIE = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
-json.dump({"version":VERSION,"verifie":VERIFIE,"changements":CHANGEMENTS,"villes":villes,"activites":acts,"routes":routes,"aeroports":AEROPORTS,"lieux":lieux,"escales":ESCALES,"arrivees":ARRIVEES,"troncons":TRONCONS,"evenements":EVENEMENTS,"climat_juin":CLIMAT_JUIN,"urgences":URGENCES,"coutumes":COUTUMES,"escalators":{"villes":ESCALATORS,"textes":ESCALATORS_TEXTES,"general":ESCALATORS_GENERAL},"heures_pointe":HEURES_POINTE,"plans":PLANS,"bagages":BAGAGES,"tampons":TAMPONS},open(os.path.join(SORTIE,"suggestions.json"),"w"),ensure_ascii=False,indent=1)
+json.dump({"version":VERSION,"verifie":VERIFIE,"changements":CHANGEMENTS,"villes":villes,"activites":acts,"routes":routes,"aeroports":AEROPORTS,"lieux":lieux,"escales":ESCALES,"arrivees":ARRIVEES,"troncons":TRONCONS,"evenements":EVENEMENTS,"climat_juin":CLIMAT_JUIN,"urgences":URGENCES,"coutumes":COUTUMES,"escalators":{"villes":ESCALATORS,"textes":ESCALATORS_TEXTES,"general":ESCALATORS_GENERAL},"heures_pointe":HEURES_POINTE,"plans":PLANS,"bagages":BAGAGES,"tampons":TAMPONS,"souvenirs":G.SOUVENIRS},open(os.path.join(SORTIE,"suggestions.json"),"w"),ensure_ascii=False,indent=1)

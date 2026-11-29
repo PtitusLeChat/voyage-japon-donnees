@@ -1,7 +1,19 @@
 {
- "version": 18,
- "verifie": "2026-11-28",
+ "version": 19,
+ "verifie": "2026-11-29",
  "changements": [
+  {
+   "version": 19,
+   "date": "2026-11-29",
+   "textes": [
+    "66 nouvelles envies (Kyoto, Nara, Osaka, Tokyo, Kamakura, Nagoya, Fuji…) dont des onsen : Arima, Kinosaki et un bain face au Fuji.",
+    "Nouvelles destinations : Kinosaki Onsen, Arima Onsen, l'île aux lapins d'Okunoshima, Magome–Tsumago et Omiya (musée du train).",
+    "Guides de visite pas à pas : Fushimi Inari, Nara en une journée, Asakusa, Harajuku, Kamakura et le parc Ghibli.",
+    "Journées à thème : les visites proches sont regroupées le même jour.",
+    "Rappels de réservation pour teamLab et Universal Studios ; remarques de saison pour juin (Fuji, hortensias…).",
+    "Us et coutumes : prendre le Shinkansen et l'onsen en famille ; nouvelle liste « Souvenirs & achats »."
+   ]
+  },
   {
    "version": 18,
    "date": "2026-11-28",
@@ -433,6 +445,81 @@
    "description": "Parc floral en bord de mer.",
    "photo": "Parc maritime national de Hitachi",
    "acces": "Train jusqu'à Katsuta (~1 h 15 depuis Shinagawa), puis bus jusqu'au parc (~15-20 min)."
+  },
+  {
+   "id": "kinosaki",
+   "nom": "Kinosaki Onsen",
+   "nomJaponais": "城崎温泉",
+   "region": "Hyogo",
+   "lat": 35.6261,
+   "lon": 134.8114,
+   "ordre": 19,
+   "dormirSurPlace": true,
+   "bases": "",
+   "trajetH": 0,
+   "description": "Village thermal au bord d'un canal : on passe de bain en bain en yukata.",
+   "photo": "Kinosaki Onsen",
+   "acces": "Limited Express Kinosaki depuis Kyoto (~2 h 25) ou Konotori depuis Osaka (~2 h 45), couverts par le JR Pass."
+  },
+  {
+   "id": "arima",
+   "nom": "Arima Onsen",
+   "nomJaponais": "有馬温泉",
+   "region": "Hyogo",
+   "lat": 34.7967,
+   "lon": 135.2475,
+   "ordre": 9,
+   "dormirSurPlace": false,
+   "bases": "osaka,kyoto",
+   "trajetH": 1.0,
+   "description": "Un des plus anciens onsen du Japon, dans les montagnes derrière Kobe.",
+   "photo": "Arima Onsen",
+   "acces": "Bus direct depuis Osaka (Umeda, ~1 h) ou train Kobe Dentetsu depuis Kobe (~40 min)."
+  },
+  {
+   "id": "okunoshima",
+   "nom": "Okunoshima",
+   "nomJaponais": "大久野島",
+   "region": "Hiroshima",
+   "lat": 34.3086,
+   "lon": 132.9917,
+   "ordre": 5,
+   "dormirSurPlace": false,
+   "bases": "hiroshima",
+   "trajetH": 1.5,
+   "description": "Petite île peuplée de centaines de lapins en liberté.",
+   "photo": "Ōkunoshima",
+   "acces": "JR jusqu'à Tadanoumi (~1 h 30 depuis Hiroshima, changement à Mihara), puis ferry (~15 min)."
+  },
+  {
+   "id": "nakasendo",
+   "nom": "Magome et Tsumago",
+   "nomJaponais": "馬籠・妻籠",
+   "region": "Kiso",
+   "lat": 35.5262,
+   "lon": 137.5664,
+   "ordre": 41,
+   "dormirSurPlace": false,
+   "bases": "nagoya",
+   "trajetH": 1.75,
+   "description": "Anciens relais de poste de la route Nakasendo, reliés par un sentier en forêt.",
+   "photo": "Tsumago-juku",
+   "acces": "JR Chuo Line depuis Nagoya jusqu'à Nakatsugawa (~1 h 15), puis bus pour Magome (~25 min) ; retour depuis Tsumago par bus jusqu'à Nagiso."
+  },
+  {
+   "id": "omiya",
+   "nom": "Omiya (Saitama)",
+   "nomJaponais": "大宮",
+   "region": "Saitama",
+   "lat": 35.9064,
+   "lon": 139.6238,
+   "ordre": 59,
+   "dormirSurPlace": false,
+   "bases": "tokyo",
+   "trajetH": 0.5,
+   "description": "Musée du chemin de fer, village du bonsaï et grand sanctuaire Hikawa.",
+   "photo": "Hikawa-jinja (Saitama)",
+   "acces": "JR Utsunomiya / Takasaki ou Shonan-Shinjuku depuis Tokyo, Ueno ou Shinjuku (~30 min). Kawagoe est à 20 min."
   }
  ],
  "activites": [
@@ -451,7 +538,8 @@
    "tampon": false,
    "conseil": "Plus spectaculaire à la tombée de la nuit.",
    "resume": "Néons, canal et street food (takoyaki, kushikatsu).",
-   "photo": "Dōtonbori"
+   "photo": "Dōtonbori",
+   "groupe": "minami"
   },
   {
    "id": "osaka-chateau",
@@ -468,7 +556,8 @@
    "tampon": true,
    "conseil": "",
    "resume": "Donjon-musée et grand parc autour des douves.",
-   "photo": "Château d'Osaka"
+   "photo": "Château d'Osaka",
+   "groupe": "osaka-chateau"
   },
   {
    "id": "osaka-kaiyukan",
@@ -485,7 +574,8 @@
    "tampon": false,
    "conseil": "Billets en ligne conseillés pour éviter la file.",
    "resume": "Un des plus grands aquariums du monde, avec un requin-baleine.",
-   "photo": "Kaiyukan"
+   "photo": "Kaiyukan",
+   "groupe": "osaka-baie"
   },
   {
    "id": "osaka-usj",
@@ -501,6 +591,12 @@
    "reservation": true,
    "tampon": false,
    "conseil": "Super Nintendo World : prévoir un billet daté et un accès à horaire.",
+   "resa": {
+    "type": "JOURS",
+    "jours": 60,
+    "heure": "00:00",
+    "note": "Billet daté + Express Pass ou accès à horaire pour Super Nintendo World et Harry Potter (site officiel USJ ou Klook)."
+   },
    "resume": "Parc d'attractions avec Super Nintendo World.",
    "photo": "Universal Studios Japan"
   },
@@ -519,7 +615,8 @@
    "tampon": false,
    "conseil": "",
    "resume": "Quartier rétro des années 1920, ambiance populaire.",
-   "photo": "Shinsekai"
+   "photo": "Shinsekai",
+   "groupe": "tennoji"
   },
   {
    "id": "osaka-kuromon",
@@ -536,7 +633,8 @@
    "tampon": false,
    "conseil": "Venir le matin, beaucoup d'étals ferment tôt.",
    "resume": "Marché couvert : fruits de mer et en-cas à goûter sur place.",
-   "photo": "Kuromon Ichiba"
+   "photo": "Kuromon Ichiba",
+   "groupe": "minami"
   },
   {
    "id": "osaka-umeda-sky",
@@ -553,7 +651,8 @@
    "tampon": false,
    "conseil": "Magnifique au coucher du soleil.",
    "resume": "Observatoire en plein air entre deux tours.",
-   "photo": "Umeda Sky Building"
+   "photo": "Umeda Sky Building",
+   "groupe": "kita"
   },
   {
    "id": "osaka-cupnoodles",
@@ -595,7 +694,7 @@
    "titre": "Fushimi Inari",
    "description": "Des milliers de portiques vermillon serrés en tunnels qui grimpent dans la forêt, gardés par des renards de pierre. Partir tôt le matin pour les photos sans foule.",
    "categorie": "TEMPLE",
-   "dureeH": 2.5,
+   "dureeH": 3,
    "enfant": true,
    "interieur": false,
    "lat": 34.9671,
@@ -604,7 +703,95 @@
    "tampon": true,
    "conseil": "Arriver tôt le matin pour éviter la foule.",
    "resume": "Des milliers de torii orange sur la montagne.",
-   "photo": "Fushimi Inari-taisha"
+   "photo": "Fushimi Inari-taisha",
+   "groupe": "kyoto-sud",
+   "guide": {
+    "titre": "Le sentier des mille torii",
+    "etapes": [
+     {
+      "nom": "Porte Rōmon et sanctuaire principal",
+      "texte": "La grande porte vermillon offerte par Toyotomi Hideyoshi, puis le pavillon principal. Fushimi Inari est le sanctuaire principal de milliers de sanctuaires Inari au Japon ; les renards en pierre sont les messagers de la divinité.",
+      "lat": 34.9671,
+      "lon": 135.7727
+     },
+     {
+      "nom": "Senbon Torii",
+      "texte": "Les deux tunnels parallèles de portiques serrés : chaque torii a été offert par une entreprise ou une famille, son nom est écrit au dos. C'est l'endroit le plus photographié… et le plus fréquenté.",
+      "lat": 34.9669,
+      "lon": 135.7745
+     },
+     {
+      "nom": "Okusha Hōhaisho",
+      "texte": "Le sanctuaire intérieur. Essayez les pierres Omokaru : faites un vœu, soulevez la pierre ; si elle vous semble plus légère que prévu, le vœu se réalisera. Beaucoup de visiteurs font demi-tour ici (environ 30 min de montée).",
+      "lat": 34.9664,
+      "lon": 135.7755
+     },
+     {
+      "nom": "Carrefour Yotsutsuji",
+      "texte": "Après une montée plus raide, le carrefour à mi-hauteur offre la plus belle vue sur Kyoto. Petits salons de thé pour une pause.",
+      "lat": 34.9645,
+      "lon": 135.7818
+     },
+     {
+      "nom": "Sommet du mont Inari (233 m)",
+      "texte": "La boucle du sommet passe par des dizaines de petits sanctuaires couverts de mini-torii offerts par les fidèles. Pas de vue au sommet lui-même : la récompense, c'est l'ambiance mystérieuse de la forêt.",
+      "lat": 34.9678,
+      "lon": 135.7862
+     }
+    ],
+    "trace": [
+     [
+      34.9671,
+      135.7727
+     ],
+     [
+      34.9669,
+      135.7745
+     ],
+     [
+      34.9664,
+      135.7755
+     ],
+     [
+      34.9655,
+      135.7785
+     ],
+     [
+      34.9645,
+      135.7818
+     ],
+     [
+      34.966,
+      135.7845
+     ],
+     [
+      34.9678,
+      135.7862
+     ],
+     [
+      34.9655,
+      135.785
+     ],
+     [
+      34.9645,
+      135.7818
+     ]
+    ],
+    "reperes": {
+     "duree": "2 à 3 h aller-retour jusqu'au sommet ; 1 h jusqu'à Yotsutsuji",
+     "distance": "≈ 4 km (boucle du sommet comprise)",
+     "denivele": "≈ 230 m, beaucoup de marches",
+     "entree": "Libre, ouvert jour et nuit",
+     "acces": "Gare JR Inari (en face de l'entrée) ou Keihan Fushimi-Inari (≈ 5 min à pied)"
+    },
+    "conseils": [
+     "Venir avant 8 h ou en fin d'après-midi : les tunnels de torii sont alors presque vides.",
+     "Rester sur les chemins et ne pas bloquer les passages étroits pour une photo.",
+     "Ne pas manger en marchant ; pauses dans les salons de thé du parcours.",
+     "En juin, prévoir de l'eau et un anti-moustique : la montée est humide."
+    ],
+    "enfant": "Avec une enfant de 11 ans : viser le carrefour Yotsutsuji (vue + pause), puis décider ensemble de continuer vers le sommet (environ 45 min de plus aller-retour)."
+   }
   },
   {
    "id": "kyoto-kinkakuji",
@@ -621,7 +808,8 @@
    "tampon": true,
    "conseil": "",
    "resume": "Pavillon recouvert de feuille d'or au bord d'un étang.",
-   "photo": "Kinkaku-ji"
+   "photo": "Kinkaku-ji",
+   "groupe": "kyoto-nord-ouest"
   },
   {
    "id": "kyoto-arashiyama",
@@ -638,7 +826,8 @@
    "tampon": true,
    "conseil": "La bambouseraie est plus calme avant 8 h.",
    "resume": "Forêt de bambous, pont Togetsukyo et temple Tenryu-ji.",
-   "photo": "Arashiyama"
+   "photo": "Arashiyama",
+   "groupe": "arashiyama"
   },
   {
    "id": "kyoto-monkey",
@@ -655,7 +844,8 @@
    "tampon": false,
    "conseil": "À combiner avec Arashiyama.",
    "resume": "Montée de 20 min pour approcher des macaques et voir Kyoto d'en haut.",
-   "photo": "Iwatayama"
+   "photo": "Iwatayama",
+   "groupe": "arashiyama"
   },
   {
    "id": "kyoto-kiyomizu",
@@ -672,7 +862,8 @@
    "tampon": true,
    "conseil": "",
    "resume": "Temple sur pilotis et ruelles pavées commerçantes.",
-   "photo": "Kiyomizu-dera"
+   "photo": "Kiyomizu-dera",
+   "groupe": "kyoto-est"
   },
   {
    "id": "kyoto-gion",
@@ -689,7 +880,8 @@
    "tampon": false,
    "conseil": "En fin de journée ; ne pas photographier les geiko de près.",
    "resume": "Maisons de thé en bois et ruelle Hanamikoji.",
-   "photo": "Gion"
+   "photo": "Gion",
+   "groupe": "kyoto-est"
   },
   {
    "id": "kyoto-nishiki",
@@ -706,7 +898,8 @@
    "tampon": false,
    "conseil": "",
    "resume": "« La cuisine de Kyoto » : 400 m d'étals couverts.",
-   "photo": "Marché Nishiki"
+   "photo": "Marché Nishiki",
+   "groupe": "kyoto-centre"
   },
   {
    "id": "kyoto-ginkakuji",
@@ -723,7 +916,9 @@
    "tampon": true,
    "conseil": "",
    "resume": "Pavillon d'argent, jardin de sable et balade le long d'un canal.",
-   "photo": "Ginkaku-ji"
+   "photo": "Ginkaku-ji",
+   "groupe": "kyoto-nord-est",
+   "saison": "Juin : lucioles possibles le long du chemin de la Philosophie à la nuit tombée (début à mi-juin)."
   },
   {
    "id": "kyoto-kimono",
@@ -740,7 +935,8 @@
    "tampon": false,
    "conseil": "Réserver la location ; tailles enfant disponibles.",
    "resume": "Location de kimono pour la journée dans le vieux Kyoto.",
-   "photo": "Kimono"
+   "photo": "Kimono",
+   "groupe": "kyoto-est"
   },
   {
    "id": "kyoto-the",
@@ -757,7 +953,8 @@
    "tampon": false,
    "conseil": "",
    "resume": "Initiation au rituel du thé matcha.",
-   "photo": "Cérémonie du thé japonaise"
+   "photo": "Cérémonie du thé japonaise",
+   "groupe": "kyoto-est"
   },
   {
    "id": "kyoto-railway",
@@ -774,7 +971,8 @@
    "tampon": false,
    "conseil": "Idéal par temps de pluie.",
    "resume": "Shinkansen, locomotives à vapeur et simulateurs.",
-   "photo": "Musée ferroviaire de Kyoto"
+   "photo": "Musée ferroviaire de Kyoto",
+   "groupe": "kyoto-sud"
   },
   {
    "id": "kyoto-manga",
@@ -791,7 +989,8 @@
    "tampon": false,
    "conseil": "",
    "resume": "Des milliers de mangas à lire sur place.",
-   "photo": "Kyoto International Manga Museum"
+   "photo": "Kyoto International Manga Museum",
+   "groupe": "kyoto-centre"
   },
   {
    "id": "kyoto-toei",
@@ -808,7 +1007,8 @@
    "tampon": false,
    "conseil": "",
    "resume": "Décors de films d'époque, spectacles de ninjas et samouraïs.",
-   "photo": "Toei Kyoto Studio Park"
+   "photo": "Toei Kyoto Studio Park",
+   "groupe": "arashiyama"
   },
   {
    "id": "kyoto-nijo",
@@ -825,7 +1025,8 @@
    "tampon": true,
    "conseil": "",
    "resume": "Résidence du shogun aux parquets « rossignol » qui chantent.",
-   "photo": "Château de Nijō"
+   "photo": "Château de Nijō",
+   "groupe": "kyoto-centre"
   },
   {
    "id": "nara-parc",
@@ -833,7 +1034,7 @@
    "titre": "Parc de Nara et ses daims",
    "description": "Plus de 1 000 daims sacrés en liberté qui saluent… en inclinant la tête pour réclamer des biscuits shika senbei. Rires garantis (attention aux plus gourmands !).",
    "categorie": "NATURE",
-   "dureeH": 2,
+   "dureeH": 6,
    "enfant": true,
    "interieur": false,
    "lat": 34.6851,
@@ -842,7 +1043,98 @@
    "tampon": false,
    "conseil": "Ranger cartes et papiers : les daims les mangent.",
    "resume": "Plus de 1 000 daims en liberté qui saluent pour des biscuits.",
-   "photo": "Parc de Nara"
+   "photo": "Parc de Nara",
+   "groupe": "nara",
+   "guide": {
+    "titre": "Nara à pied en une journée",
+    "etapes": [
+     {
+      "nom": "Kasuga Taisha (8 h 30)",
+      "texte": "Commencer tôt par le sanctuaire aux 3 000 lanternes de pierre et de bronze, dans la forêt, avant l'arrivée des groupes.",
+      "lat": 34.6813,
+      "lon": 135.8484
+     },
+     {
+      "nom": "Parc de Nara et les daims (9 h 30)",
+      "texte": "Les daims sacrés saluent d'une inclinaison de tête pour obtenir un biscuit (shika senbei, vendu sur place). Montrer les mains vides quand on n'en a plus.",
+      "lat": 34.6851,
+      "lon": 135.843
+     },
+     {
+      "nom": "Todai-ji (10 h)",
+      "texte": "Le Grand Bouddha de bronze dans un des plus grands bâtiments en bois du monde. Derrière la statue, un pilier percé d'un trou de la taille de sa narine : y passer porterait chance.",
+      "lat": 34.689,
+      "lon": 135.8398
+     },
+     {
+      "nom": "Déjeuner (12 h)",
+      "texte": "Spécialités de Nara : kakinoha-zushi (sushis pressés dans une feuille de kaki) ou un bol d'udon.",
+      "lat": 34.6837,
+      "lon": 135.829
+     },
+     {
+      "nom": "Kofuku-ji",
+      "texte": "La pagode à cinq étages, symbole de la ville, sur le chemin du sud.",
+      "lat": 34.683,
+      "lon": 135.8318
+     },
+     {
+      "nom": "Naramachi (13 h 30)",
+      "texte": "Le vieux quartier marchand : maisons en bois, artisans, petits musées et cafés.",
+      "lat": 34.677,
+      "lon": 135.829
+     },
+     {
+      "nom": "Pavillon Ukimido (15 h)",
+      "texte": "Petit pavillon posé sur l'étang Sagi-ike, à l'ombre, pour finir la journée au calme.",
+      "lat": 34.68,
+      "lon": 135.8402
+     }
+    ],
+    "trace": [
+     [
+      34.6813,
+      135.8484
+     ],
+     [
+      34.6851,
+      135.843
+     ],
+     [
+      34.689,
+      135.8398
+     ],
+     [
+      34.6837,
+      135.829
+     ],
+     [
+      34.683,
+      135.8318
+     ],
+     [
+      34.677,
+      135.829
+     ],
+     [
+      34.68,
+      135.8402
+     ]
+    ],
+    "reperes": {
+     "duree": "Une journée",
+     "distance": "≈ 6 km à pied",
+     "denivele": "Faible",
+     "entree": "Parc et Kasuga (extérieurs) libres ; Todai-ji et Kofuku-ji payants",
+     "acces": "Gare Kintetsu-Nara (≈ 5 min du parc) ou JR Nara (≈ 20 min)"
+    },
+    "conseils": [
+     "Ranger cartes, papiers et sacs plastique : les daims les mangent.",
+     "Les daims peuvent pousser ou mordiller : ne pas taquiner avec les biscuits.",
+     "Todai-ji est plus calme tôt le matin ou après 15 h."
+    ],
+    "enfant": "Les biscuits pour daims et le passage dans le pilier du Todai-ji sont deux grands moments pour une enfant ; prévoir des lingettes."
+   }
   },
   {
    "id": "nara-todaiji",
@@ -859,7 +1151,8 @@
    "tampon": true,
    "conseil": "Passer dans le trou du pilier porterait chance.",
    "resume": "Immense statue en bronze dans un gigantesque bâtiment en bois.",
-   "photo": "Tōdai-ji"
+   "photo": "Tōdai-ji",
+   "groupe": "nara"
   },
   {
    "id": "nara-kasuga",
@@ -876,7 +1169,8 @@
    "tampon": true,
    "conseil": "",
    "resume": "Sanctuaire aux milliers de lanternes.",
-   "photo": "Kasuga-taisha"
+   "photo": "Kasuga-taisha",
+   "groupe": "nara"
   },
   {
    "id": "uji-byodoin",
@@ -966,7 +1260,8 @@
    "tampon": true,
    "conseil": "Certaines salles sont éprouvantes : à préparer avec un enfant.",
    "resume": "Parc, dôme de Genbaku et musée sur la bombe atomique.",
-   "photo": "Mémorial pour la paix d'Hiroshima"
+   "photo": "Mémorial pour la paix d'Hiroshima",
+   "groupe": "hiroshima-centre"
   },
   {
    "id": "hiroshima-okonomiyaki",
@@ -983,7 +1278,8 @@
    "tampon": false,
    "conseil": "",
    "resume": "Immeuble entier de comptoirs d'okonomiyaki.",
-   "photo": "Okonomiyaki"
+   "photo": "Okonomiyaki",
+   "groupe": "hiroshima-centre"
   },
   {
    "id": "hiroshima-chateau",
@@ -1000,7 +1296,8 @@
    "tampon": true,
    "conseil": "",
    "resume": "Château reconstruit, musée sur les samouraïs.",
-   "photo": "Château de Hiroshima"
+   "photo": "Château de Hiroshima",
+   "groupe": "hiroshima-centre"
   },
   {
    "id": "miyajima-itsukushima",
@@ -1017,7 +1314,8 @@
    "tampon": true,
    "conseil": "Vérifier les horaires des marées : à marée basse on marche jusqu'au torii.",
    "resume": "Le célèbre torii qui semble flotter à marée haute.",
-   "photo": "Itsukushima-jinja"
+   "photo": "Itsukushima-jinja",
+   "groupe": "miyajima"
   },
   {
    "id": "miyajima-misen",
@@ -1034,7 +1332,8 @@
    "tampon": true,
    "conseil": "",
    "resume": "Téléphérique et randonnée jusqu'au sommet, vue sur la mer intérieure.",
-   "photo": "Mont Misen"
+   "photo": "Mont Misen",
+   "groupe": "miyajima"
   },
   {
    "id": "naoshima-chichu",
@@ -1300,7 +1599,9 @@
    "tampon": true,
    "conseil": "Près de 400 marches ; le Fuji est souvent caché en juin.",
    "resume": "La vue de carte postale : pagode rouge et mont Fuji.",
-   "photo": "Pagode Chūreitō"
+   "photo": "Pagode Chūreitō",
+   "groupe": "fuji-est",
+   "saison": "Juin = saison des pluies (tsuyu) : le Fuji est souvent caché par les nuages. Regarder la météo et les webcams la veille, et garder une solution de repli."
   },
   {
    "id": "kawaguchiko-lac",
@@ -1317,7 +1618,9 @@
    "tampon": false,
    "conseil": "",
    "resume": "Vélo, téléphérique Kachi Kachi et bords du lac.",
-   "photo": "Lac Kawaguchi"
+   "photo": "Lac Kawaguchi",
+   "groupe": "fuji-lac",
+   "saison": "Juin : Fuji souvent dans les nuages ; les matins sont en général plus dégagés."
   },
   {
    "id": "kawaguchiko-fujiq",
@@ -1351,7 +1654,97 @@
    "tampon": true,
    "conseil": "",
    "resume": "Plus ancien temple de Tokyo et allée de boutiques.",
-   "photo": "Sensō-ji"
+   "photo": "Sensō-ji",
+   "groupe": "asakusa",
+   "guide": {
+    "titre": "Asakusa au-delà du Senso-ji",
+    "etapes": [
+     {
+      "nom": "Porte Kaminarimon et Nakamise",
+      "texte": "La porte du Tonnerre et sa lanterne géante, puis 250 m de boutiques de snacks (ningyo-yaki, galettes de riz) et de souvenirs.",
+      "lat": 35.7111,
+      "lon": 139.7964
+     },
+     {
+      "nom": "Temple Senso-ji",
+      "texte": "Le plus ancien temple de Tokyo : encens à respirer pour la santé et tirage de l'omikuji (oracle) pour 100 yens.",
+      "lat": 35.7148,
+      "lon": 139.7967
+     },
+     {
+      "nom": "Rue Denboin et Asakusa Kagetsudo",
+      "texte": "Rue aux façades à l'ancienne, et le melon pan géant de Kagetsudo, croustillant et encore tiède.",
+      "lat": 35.7128,
+      "lon": 139.7951
+     },
+     {
+      "nom": "Hanayashiki",
+      "texte": "Le plus vieux parc d'attractions du Japon, petit et rétro, idéal pour une enfant.",
+      "lat": 35.7155,
+      "lon": 139.7946
+     },
+     {
+      "nom": "Terrasse du centre d'information",
+      "texte": "Montée gratuite au 8e étage pour la vue sur Nakamise et la Skytree.",
+      "lat": 35.7109,
+      "lon": 139.7963
+     },
+     {
+      "nom": "Parc Sumida et croisière",
+      "texte": "Balade au bord de la rivière, puis bateau-bus vers Hamarikyu ou Odaiba.",
+      "lat": 35.712,
+      "lon": 139.801
+     },
+     {
+      "nom": "Tokyo Skytree et Solamachi",
+      "texte": "Par la promenade Sumida River Walk, rejoindre la tour de 634 m et son centre commercial (Kirby Café, aquarium).",
+      "lat": 35.7101,
+      "lon": 139.8107
+     }
+    ],
+    "trace": [
+     [
+      35.7111,
+      139.7964
+     ],
+     [
+      35.7148,
+      139.7967
+     ],
+     [
+      35.7128,
+      139.7951
+     ],
+     [
+      35.7155,
+      139.7946
+     ],
+     [
+      35.7109,
+      139.7963
+     ],
+     [
+      35.712,
+      139.801
+     ],
+     [
+      35.7101,
+      139.8107
+     ]
+    ],
+    "reperes": {
+     "duree": "Une demi-journée à une journée",
+     "distance": "≈ 4 km à pied",
+     "denivele": "Plat",
+     "entree": "Senso-ji libre ; Hanayashiki, croisière et Skytree payants",
+     "acces": "Métro Ginza ou Toei Asakusa, station Asakusa"
+    },
+    "conseils": [
+     "Nakamise est bondée vers midi : venir avant 9 h ou en soirée (les boutiques ferment vers 19 h, le temple reste beau illuminé).",
+     "Kappabashi (couteaux, faux plats) et le sanctuaire Imado (chats porte-bonheur) sont un peu plus loin : à ajouter si le temps le permet."
+    ],
+    "enfant": "Hanayashiki, le melon pan géant et le tirage de l'omikuji plaisent beaucoup aux enfants."
+   }
   },
   {
    "id": "tokyo-shibuya",
@@ -1368,7 +1761,8 @@
    "tampon": false,
    "conseil": "",
    "resume": "Le passage piéton le plus célèbre du monde.",
-   "photo": "Carrefour de Shibuya"
+   "photo": "Carrefour de Shibuya",
+   "groupe": "shibuya"
   },
   {
    "id": "tokyo-shibuyasky",
@@ -1391,7 +1785,8 @@
     "note": "Délai variable selon les sources (2 à 4 semaines) : vérifier sur le site officiel."
    },
    "resume": "Toit-terrasse vitré à 230 m au-dessus de Shibuya.",
-   "photo": "Shibuya Scramble Square"
+   "photo": "Shibuya Scramble Square",
+   "groupe": "shibuya"
   },
   {
    "id": "tokyo-harajuku",
@@ -1408,7 +1803,87 @@
    "tampon": true,
    "conseil": "",
    "resume": "Rue Takeshita colorée puis forêt du sanctuaire Meiji.",
-   "photo": "Meiji-jingū"
+   "photo": "Meiji-jingū",
+   "groupe": "shibuya",
+   "guide": {
+    "titre": "Harajuku version kawaii",
+    "etapes": [
+     {
+      "nom": "Sanctuaire Meiji",
+      "texte": "Commencer au calme par la forêt et l'immense torii en bois, à deux pas de la gare.",
+      "lat": 35.6764,
+      "lon": 139.6993
+     },
+     {
+      "nom": "Takeshita-dori",
+      "texte": "La rue des crêpes roulées, des barbes à papa géantes et des boutiques kawaii.",
+      "lat": 35.6715,
+      "lon": 139.7031
+     },
+     {
+      "nom": "Purikura",
+      "texte": "Photomatons à la japonaise : yeux agrandis, décorations et autocollants à partager.",
+      "lat": 35.671,
+      "lon": 139.704
+     },
+     {
+      "nom": "Kiddy Land",
+      "texte": "Cinq étages de jouets et de personnages, sur l'avenue Omotesando.",
+      "lat": 35.669,
+      "lon": 139.7067
+     },
+     {
+      "nom": "Ura-Harajuku et 6%DOKIDOKI",
+      "texte": "Les ruelles de derrière, plus créatives, et la boutique la plus colorée de Tokyo.",
+      "lat": 35.67,
+      "lon": 139.708
+     },
+     {
+      "nom": "Omotesando",
+      "texte": "L'avenue arborée des grandes marques et de l'architecture moderne, pour finir vers Aoyama.",
+      "lat": 35.6655,
+      "lon": 139.712
+     }
+    ],
+    "trace": [
+     [
+      35.6764,
+      139.6993
+     ],
+     [
+      35.6715,
+      139.7031
+     ],
+     [
+      35.671,
+      139.704
+     ],
+     [
+      35.669,
+      139.7067
+     ],
+     [
+      35.67,
+      139.708
+     ],
+     [
+      35.6655,
+      139.712
+     ]
+    ],
+    "reperes": {
+     "duree": "3 à 4 h",
+     "distance": "≈ 3 km à pied",
+     "denivele": "Plat",
+     "entree": "Libre",
+     "acces": "Gare JR Harajuku ou métro Meiji-jingumae"
+    },
+    "conseils": [
+     "Takeshita-dori est noire de monde le week-end : préférer un matin en semaine.",
+     "Un café à chats ou à animaux existe dans le quartier : choisir un lieu qui respecte les animaux."
+    ],
+    "enfant": "Le quartier idéal pour une enfant de 11 ans : crêpes, purikura et Kiddy Land."
+   }
   },
   {
    "id": "tokyo-teamlab-planets",
@@ -1424,8 +1899,15 @@
    "reservation": true,
    "tampon": false,
    "conseil": "Ouvert jusqu'à fin 2027 ; billets à horaire.",
+   "resa": {
+    "type": "JOURS",
+    "jours": 60,
+    "heure": "00:00",
+    "note": "Billets datés à horaire sur le site officiel teamLab ; les créneaux du week-end partent vite."
+   },
    "resume": "Musée immersif où l'on marche pieds nus dans l'eau et la lumière.",
-   "photo": "teamLab Planets"
+   "photo": "teamLab Planets",
+   "groupe": "baie"
   },
   {
    "id": "tokyo-teamlab-borderless",
@@ -1441,8 +1923,15 @@
    "reservation": true,
    "tampon": false,
    "conseil": "Billets à horaire.",
+   "resa": {
+    "type": "JOURS",
+    "jours": 60,
+    "heure": "00:00",
+    "note": "Billets datés à horaire sur le site officiel teamLab."
+   },
    "resume": "Œuvres numériques sans frontières qui se déplacent de salle en salle.",
-   "photo": "teamLab Borderless"
+   "photo": "teamLab Borderless",
+   "groupe": "roppongi"
   },
   {
    "id": "tokyo-ghibli",
@@ -1546,7 +2035,8 @@
    "tampon": false,
    "conseil": "",
    "resume": "Jeux vidéo, manga, salles d'arcade.",
-   "photo": "Akihabara"
+   "photo": "Akihabara",
+   "groupe": "ueno"
   },
   {
    "id": "tokyo-pokemon",
@@ -1580,7 +2070,8 @@
    "tampon": false,
    "conseil": "Le matin.",
    "resume": "Sushis, omelette tamagoyaki et brochettes de la mer.",
-   "photo": "Marché de Tsukiji"
+   "photo": "Marché de Tsukiji",
+   "groupe": "ginza"
   },
   {
    "id": "tokyo-ueno",
@@ -1597,7 +2088,8 @@
    "tampon": false,
    "conseil": "",
    "resume": "Grand parc, musées et zoo.",
-   "photo": "Parc d'Ueno"
+   "photo": "Parc d'Ueno",
+   "groupe": "ueno"
   },
   {
    "id": "tokyo-skytree",
@@ -1614,7 +2106,8 @@
    "tampon": false,
    "conseil": "",
    "resume": "La plus haute tour du Japon (634 m).",
-   "photo": "Tokyo Skytree"
+   "photo": "Tokyo Skytree",
+   "groupe": "asakusa"
   },
   {
    "id": "tokyo-odaiba",
@@ -1631,7 +2124,8 @@
    "tampon": false,
    "conseil": "",
    "resume": "Île artificielle : Gundam géant, front de mer, centres de loisirs.",
-   "photo": "Odaiba"
+   "photo": "Odaiba",
+   "groupe": "baie"
   },
   {
    "id": "tokyo-miraikan",
@@ -1648,7 +2142,8 @@
    "tampon": false,
    "conseil": "Parfait un jour de pluie.",
    "resume": "Musée des sciences et des robots.",
-   "photo": "Miraikan"
+   "photo": "Miraikan",
+   "groupe": "baie"
   },
   {
    "id": "tokyo-shinjuku-gyoen",
@@ -1665,7 +2160,8 @@
    "tampon": false,
    "conseil": "",
    "resume": "Grand jardin aux styles japonais, anglais et français.",
-   "photo": "Shinjuku Gyoen"
+   "photo": "Shinjuku Gyoen",
+   "groupe": "shinjuku"
   },
   {
    "id": "tokyo-shinjuku-soir",
@@ -1682,7 +2178,8 @@
    "tampon": false,
    "conseil": "En début de soirée avec un enfant.",
    "resume": "Ruelles d'Omoide Yokocho, néons et tête de Godzilla.",
-   "photo": "Shinjuku"
+   "photo": "Shinjuku",
+   "groupe": "shinjuku"
   },
   {
    "id": "tokyo-sumo",
@@ -1734,7 +2231,92 @@
    "tampon": true,
    "conseil": "",
    "resume": "Bouddha en bronze de 13 m, en plein air.",
-   "photo": "Grand Bouddha de Kamakura"
+   "photo": "Grand Bouddha de Kamakura",
+   "groupe": "kamakura-ouest",
+   "guide": {
+    "titre": "Kamakura en une journée",
+    "etapes": [
+     {
+      "nom": "Grand Bouddha (Kotoku-in)",
+      "texte": "Le Bouddha en bronze de plus de 11 m, en plein air depuis qu'un tsunami a emporté son temple ; on peut entrer à l'intérieur de la statue.",
+      "lat": 35.3169,
+      "lon": 139.5359
+     },
+     {
+      "nom": "Hase-dera",
+      "texte": "Temple à flanc de colline avec vue sur la baie, centaines de petites statues Jizo et, en juin, le sentier des hortensias.",
+      "lat": 35.3123,
+      "lon": 139.5334
+     },
+     {
+      "nom": "Enoden vers Kamakura",
+      "texte": "Petit train rétro qui revient vers la gare de Kamakura.",
+      "lat": 35.309,
+      "lon": 139.53
+     },
+     {
+      "nom": "Rue Komachi",
+      "texte": "Pause gourmande : beignets de shirasu, glaces au matcha, galettes de riz.",
+      "lat": 35.3205,
+      "lon": 139.553
+     },
+     {
+      "nom": "Tsurugaoka Hachimangu",
+      "texte": "Le grand sanctuaire, son escalier et ses étangs aux lotus.",
+      "lat": 35.3259,
+      "lon": 139.5564
+     },
+     {
+      "nom": "Hokoku-ji",
+      "texte": "La bambouseraie et un matcha au milieu des tiges (à faire plutôt le matin si on inverse le parcours).",
+      "lat": 35.3196,
+      "lon": 139.5658
+     }
+    ],
+    "trace": [
+     [
+      35.3169,
+      139.5359
+     ],
+     [
+      35.3123,
+      139.5334
+     ],
+     [
+      35.309,
+      139.53
+     ],
+     [
+      35.319,
+      139.55
+     ],
+     [
+      35.3205,
+      139.553
+     ],
+     [
+      35.3259,
+      139.5564
+     ],
+     [
+      35.3196,
+      139.5658
+     ]
+    ],
+    "reperes": {
+     "duree": "Une journée",
+     "distance": "≈ 7 km à pied + Enoden",
+     "denivele": "Quelques escaliers",
+     "entree": "Petits droits d'entrée dans la plupart des temples",
+     "acces": "JR Yokosuka depuis Tokyo (≈ 1 h), gare de Kamakura ; Enoden pour le Grand Bouddha (gare de Hase)"
+    },
+    "conseils": [
+     "Juin = hortensias : Meigetsu-in et Hase-dera sont très fréquentés, venir à l'ouverture.",
+     "Ajouter l'île d'Enoshima (Enoden, ≈ 20 min) pour une deuxième journée ou une fin d'après-midi.",
+     "Goûter les shirasu, les petits poissons blancs de la baie."
+    ],
+    "enfant": "Entrer dans le Grand Bouddha et le petit train Enoden sont les moments forts pour une enfant."
+   }
   },
   {
    "id": "kamakura-hasedera",
@@ -1751,7 +2333,9 @@
    "tampon": true,
    "conseil": "Pleine floraison des hortensias en juin : affluence.",
    "resume": "Temple à flanc de colline, célèbre pour ses hortensias en juin.",
-   "photo": "Hase-dera (Kamakura)"
+   "photo": "Hase-dera (Kamakura)",
+   "groupe": "kamakura-ouest",
+   "saison": "Juin : sentier des hortensias (souvent un ticket horaire à prendre sur place, files d'attente)."
   },
   {
    "id": "kamakura-enoshima",
@@ -1768,7 +2352,8 @@
    "tampon": true,
    "conseil": "",
    "resume": "Île avec grottes, sanctuaires et phare.",
-   "photo": "Enoshima"
+   "photo": "Enoshima",
+   "groupe": "kamakura-ouest"
   },
   {
    "id": "nikko-toshogu",
@@ -1827,7 +2412,7 @@
    "titre": "Parc Ghibli (Nagakute)",
    "description": "Entrer dans les films de Miyazaki : maison de Totoro, Grand Entrepôt rempli de scènes à reproduire, Vallée des sorcières de Kiki. Billets mis en vente 2 mois avant.",
    "categorie": "ATTRACTION",
-   "dureeH": 6,
+   "dureeH": 7,
    "enfant": true,
    "interieur": false,
    "lat": 35.172,
@@ -1843,7 +2428,81 @@
     "note": "Lawson Ticket ou Klook (vente internationale)."
    },
    "resume": "Les univers de Totoro, Mononoké, Kiki… dont le Grand Entrepôt.",
-   "photo": "Parc Ghibli"
+   "photo": "Parc Ghibli",
+   "groupe": "nagakute",
+   "guide": {
+    "titre": "Le parc Ghibli zone par zone",
+    "etapes": [
+     {
+      "nom": "Grand entrepôt de Ghibli",
+      "texte": "Le cœur du parc : expositions, décors de films, cinéma de courts-métrages (programme qui change chaque mois), boutique et café. La « ville des enfants » a un Chatbus géant (moins de 13 ans accompagnés, temps limité ; photos interdites à l'intérieur).",
+      "lat": 35.1735,
+      "lon": 137.0878
+     },
+     {
+      "nom": "Colline de la Jeunesse",
+      "texte": "La boutique d'antiquités de « Si tu tends l'oreille » et le Bureau des chats, près de l'entrée.",
+      "lat": 35.1705,
+      "lon": 137.089
+     },
+     {
+      "nom": "Forêt de Dondoko",
+      "texte": "La maison de Satsuki et Mei (« Mon voisin Totoro ») et une grande sculpture de Totoro dans les bois ; accès par une navette ou un funiculaire gratuit.",
+      "lat": 35.1756,
+      "lon": 137.0832
+     },
+     {
+      "nom": "Village de Mononoké",
+      "texte": "Décors inspirés de « Princesse Mononoké » et forge de Tatara-ba ; animation payante pour griller des galettes de riz.",
+      "lat": 35.1772,
+      "lon": 137.086
+     },
+     {
+      "nom": "Vallée des Sorcières",
+      "texte": "Les maisons de « Kiki la petite sorcière » et du « Château ambulant », et un manège payant.",
+      "lat": 35.17,
+      "lon": 137.0858
+     }
+    ],
+    "trace": [
+     [
+      35.1705,
+      137.089
+     ],
+     [
+      35.1735,
+      137.0878
+     ],
+     [
+      35.17,
+      137.0858
+     ],
+     [
+      35.1772,
+      137.086
+     ],
+     [
+      35.1756,
+      137.0832
+     ]
+    ],
+    "reperes": {
+     "duree": "Une journée pour tout voir ; 4 h pour l'essentiel (Grand entrepôt + Vallée des Sorcières)",
+     "distance": "Zones à 2–15 min à pied les unes des autres (navette gratuite)",
+     "denivele": "Quelques côtes",
+     "entree": "Billet daté obligatoire : « Ō-sanpo » (Grand entrepôt + extérieurs) ou « premium » (intérieurs des maisons), aucun billet sur place",
+     "acces": "Métro Higashiyama jusqu'à Fujigaoka puis Linimo jusqu'à Ai-Chikyuhaku-Kinen-Koen (≈ 45 min depuis la gare de Nagoya)"
+    },
+    "conseils": [
+     "Acheter les billets dès l'ouverture de la vente (environ 2 mois avant) : non échangeables ni remboursables.",
+     "Arriver avant l'ouverture pour être parmi les premiers.",
+     "Quand on sort d'une zone, on ne peut pas y revenir : faire les achats avant de partir.",
+     "Nourriture extérieure interdite dans les zones (gourde autorisée) : pique-nique possible dans le parc autour.",
+     "Prévoir un budget en plus du billet : restauration, souvenirs, animations payantes.",
+     "Vérifier sur le site officiel les jours de fermeture et les règles du moment (elles changent régulièrement)."
+    ],
+    "enfant": "Le parc n'a presque pas de manèges : c'est une visite de décors. À 11 ans, l'enfant ne peut plus jouer dans la ville des enfants (moins de 13 ans : à vérifier) mais adorera la maison de Satsuki et Mei."
+   }
   },
   {
    "id": "nagoya-scmaglev",
@@ -1894,7 +2553,8 @@
    "tampon": true,
    "conseil": "",
    "resume": "Château aux dauphins dorés et palais Honmaru.",
-   "photo": "Château de Nagoya"
+   "photo": "Château de Nagoya",
+   "groupe": "nagoya-centre"
   },
   {
    "id": "nagoya-osu",
@@ -1911,7 +2571,8 @@
    "tampon": true,
    "conseil": "",
    "resume": "Galeries commerçantes, street food et temple Osu Kannon.",
-   "photo": "Ōsu (Nagoya)"
+   "photo": "Ōsu (Nagoya)",
+   "groupe": "nagoya-centre"
   },
   {
    "id": "nagoya-atsuta",
@@ -1928,7 +2589,8 @@
    "tampon": true,
    "conseil": "",
    "resume": "Grand sanctuaire dans une forêt de camphriers.",
-   "photo": "Atsuta-jingū"
+   "photo": "Atsuta-jingū",
+   "groupe": "nagoya-sud"
   },
   {
    "id": "nagano-zenkoji",
@@ -2206,7 +2868,8 @@
     "note": "Ouverture environ 1 mois avant à 18 h (heure du Japon), parfois par périodes : vérifier le site officiel."
    },
    "resume": "Plats et desserts Pokémon, visite de Pikachu, à côté du Pokémon Center DX (Nihonbashi).",
-   "photo": "Pokémon Café"
+   "photo": "Pokémon Café",
+   "groupe": "ginza"
   },
   {
    "id": "osaka-pokemon-cafe",
@@ -2229,7 +2892,8 @@
     "note": "Ouverture environ 1 mois avant à 18 h (heure du Japon), parfois par périodes : vérifier le site officiel."
    },
    "resume": "Café Pokémon au 9e étage du Daimaru Shinsaibashi, avec le Pokémon Center.",
-   "photo": "Pokémon Café"
+   "photo": "Pokémon Café",
+   "groupe": "minami"
   },
   {
    "id": "tokyo-kirby-cafe",
@@ -2253,7 +2917,8 @@
     "note": "Le 10 du mois précédent (à vérifier) ; créer le compte et valider le téléphone avant."
    },
    "resume": "Café Kirby au pied de la Skytree (Solamachi, 4e étage).",
-   "photo": "Kirby Café"
+   "photo": "Kirby Café",
+   "groupe": "asakusa"
   },
   {
    "id": "hitachi-seaside",
@@ -2270,7 +2935,1199 @@
    "tampon": false,
    "conseil": "En juin : roses, fleurs d'été et kochias encore vertes ; les némophiles bleues fleurissent au printemps.",
    "resume": "Immense parc floral en bord de mer, grande roue et parc d'attractions.",
-   "photo": "Parc national de Hitachi Seaside"
+   "photo": "Parc national de Hitachi Seaside",
+   "saison": "Les célèbres némophiles bleues fleurissent fin avril–début mai, les kochias rouges en octobre : en juin, autres fleurs de saison (vérifier le calendrier du parc)."
+  },
+  {
+   "id": "kyoto-ryoanji",
+   "villeId": "kyoto",
+   "titre": "Ryoan-ji, le jardin de pierres",
+   "description": "Quinze pierres posées sur du gravier blanc ratissé : où que l'on s'assoie, l'une d'elles reste cachée. Un jeu d'observation qui intrigue les enfants, puis un étang et un jardin de mousse.",
+   "categorie": "TEMPLE",
+   "dureeH": 1,
+   "enfant": true,
+   "interieur": false,
+   "lat": 35.0345,
+   "lon": 135.7183,
+   "reservation": false,
+   "tampon": true,
+   "conseil": "À combiner avec Kinkaku-ji (20 min à pied).",
+   "resume": "Jardin zen de 15 pierres qu'on ne voit jamais toutes à la fois.",
+   "photo": "Ryōan-ji",
+   "groupe": "kyoto-nord-ouest"
+  },
+  {
+   "id": "kyoto-yasaka",
+   "villeId": "kyoto",
+   "titre": "Sanctuaire Yasaka",
+   "description": "Le sanctuaire du quartier de Gion, avec sa porte vermillon et son pavillon de danse couvert de lanternes qui s'allument au crépuscule. Il marque le départ des promenades vers Kiyomizu-dera.",
+   "categorie": "TEMPLE",
+   "dureeH": 0.75,
+   "enfant": true,
+   "interieur": false,
+   "lat": 35.0037,
+   "lon": 135.7786,
+   "reservation": false,
+   "tampon": true,
+   "conseil": "",
+   "resume": "Grand sanctuaire vermillon au bout de Gion, lanternes allumées le soir.",
+   "photo": "Yasaka-jinja",
+   "groupe": "kyoto-est"
+  },
+  {
+   "id": "kyoto-sanjusangendo",
+   "villeId": "kyoto",
+   "titre": "Sanjusangen-do",
+   "description": "Dans un hall de bois de 120 m de long, 1 001 statues dorées de Kannon alignées en rangs serrés, chacune avec un visage différent, gardées par des divinités impressionnantes.",
+   "categorie": "TEMPLE",
+   "dureeH": 1,
+   "enfant": true,
+   "interieur": true,
+   "lat": 34.9879,
+   "lon": 135.7718,
+   "reservation": false,
+   "tampon": true,
+   "conseil": "Chaussures à enlever ; photos interdites à l'intérieur.",
+   "resume": "1 001 statues dorées de la déesse Kannon alignées dans un hall de 120 m.",
+   "photo": "Sanjūsangen-dō",
+   "groupe": "kyoto-sud"
+  },
+  {
+   "id": "kyoto-pontocho",
+   "villeId": "kyoto",
+   "titre": "Ruelle de Pontocho",
+   "description": "Une ruelle si étroite qu'on peut presque toucher les deux côtés, éclairée de lanternes. En juin, les restaurants installent leurs terrasses sur pilotis au-dessus de la Kamogawa : dîner au frais au bord de l'eau.",
+   "categorie": "QUARTIER",
+   "dureeH": 1.5,
+   "enfant": true,
+   "interieur": false,
+   "lat": 35.0048,
+   "lon": 135.7709,
+   "reservation": false,
+   "tampon": false,
+   "conseil": "En juin, terrasses sur pilotis au-dessus de la rivière (kawayuka) : réserver pour dîner.",
+   "resume": "Étroite ruelle de restaurants le long de la Kamogawa.",
+   "photo": "Pontochō",
+   "groupe": "kyoto-est",
+   "saison": "Juin : terrasses kawayuka ouvertes au-dessus de la rivière (du 1er mai au 30 septembre)."
+  },
+  {
+   "id": "kyoto-palais",
+   "villeId": "kyoto",
+   "titre": "Palais impérial de Kyoto",
+   "description": "Les pavillons des empereurs, leurs portes et leurs jardins, au cœur d'un parc immense où les Kyotoïtes font du vélo et pique-niquent.",
+   "categorie": "MONUMENT",
+   "dureeH": 1.5,
+   "enfant": true,
+   "interieur": false,
+   "lat": 35.0254,
+   "lon": 135.7621,
+   "reservation": false,
+   "tampon": false,
+   "conseil": "Entrée libre ; fermé le lundi (vérifier).",
+   "resume": "Ancienne résidence des empereurs, au milieu d'un immense parc.",
+   "photo": "Palais impérial de Kyoto",
+   "groupe": "kyoto-centre"
+  },
+  {
+   "id": "kyoto-toji",
+   "villeId": "kyoto",
+   "titre": "To-ji et sa pagode",
+   "description": "Une pagode de cinq étages qui domine le sud de Kyoto depuis le XVIIe siècle, et des pavillons remplis de statues bouddhiques. Le 21 du mois, grand marché aux puces.",
+   "categorie": "TEMPLE",
+   "dureeH": 1,
+   "enfant": true,
+   "interieur": false,
+   "lat": 34.9805,
+   "lon": 135.7477,
+   "reservation": false,
+   "tampon": true,
+   "conseil": "",
+   "resume": "La plus haute pagode en bois du Japon (55 m), près de la gare.",
+   "photo": "Tō-ji",
+   "groupe": "kyoto-sud"
+  },
+  {
+   "id": "kyoto-tower",
+   "villeId": "kyoto",
+   "titre": "Kyoto Tower",
+   "description": "La tour blanche et rouge face à la gare : en quelques minutes on voit tout Kyoto, ses temples et les montagnes qui l'entourent.",
+   "categorie": "VUE",
+   "dureeH": 0.75,
+   "enfant": true,
+   "interieur": true,
+   "lat": 34.9875,
+   "lon": 135.7593,
+   "reservation": false,
+   "tampon": false,
+   "conseil": "Pratique un jour d'arrivée ou de départ.",
+   "resume": "Tour face à la gare, vue sur toute la ville et ses montagnes.",
+   "photo": "Kyoto Tower",
+   "groupe": "kyoto-sud"
+  },
+  {
+   "id": "kyoto-heian",
+   "villeId": "kyoto",
+   "titre": "Sanctuaire Heian",
+   "description": "Un des plus grands torii du Japon, puis un sanctuaire aux couleurs vives et, derrière, des jardins avec étang, pierres de gué et pont couvert.",
+   "categorie": "TEMPLE",
+   "dureeH": 1,
+   "enfant": true,
+   "interieur": false,
+   "lat": 35.016,
+   "lon": 135.7824,
+   "reservation": false,
+   "tampon": true,
+   "conseil": "",
+   "resume": "Grand torii orange et jardins avec pont couvert et étang.",
+   "photo": "Heian-jingū",
+   "groupe": "kyoto-nord-est"
+  },
+  {
+   "id": "kyoto-poterie",
+   "villeId": "kyoto",
+   "titre": "Atelier de poterie",
+   "description": "Un atelier près de Kiyomizu-dera pour façonner son propre bol ou sa tasse au tour ou à la main. Il est cuit puis envoyé à la maison : un souvenir fait de ses mains.",
+   "categorie": "EXPERIENCE",
+   "dureeH": 1.5,
+   "enfant": true,
+   "interieur": true,
+   "lat": 34.996,
+   "lon": 135.781,
+   "reservation": true,
+   "tampon": false,
+   "conseil": "Réserver ; l'objet cuit est expédié quelques semaines plus tard.",
+   "resume": "Façonner son bol en céramique de Kyoto (envoi après cuisson).",
+   "photo": "Kiyomizu-yaki",
+   "groupe": "kyoto-est"
+  },
+  {
+   "id": "kyoto-velo",
+   "villeId": "kyoto",
+   "titre": "Vélo le long de la Kamogawa",
+   "description": "Kyoto est plate et faite pour le vélo : on remonte les berges de la Kamogawa, on traverse le delta de Demachiyanagi sur des pierres en forme de tortue et on s'arrête où l'on veut.",
+   "categorie": "EXPERIENCE",
+   "dureeH": 2,
+   "enfant": true,
+   "interieur": false,
+   "lat": 35.028,
+   "lon": 135.772,
+   "reservation": false,
+   "tampon": false,
+   "conseil": "Location à la journée près de la gare ou des hôtels.",
+   "resume": "Balade à vélo sur les berges de la rivière, du centre vers le nord.",
+   "photo": "Kamo River",
+   "groupe": "kyoto-centre"
+  },
+  {
+   "id": "nara-kofukuji",
+   "villeId": "nara",
+   "titre": "Kofuku-ji",
+   "description": "La pagode à cinq étages, symbole de Nara, et un musée de statues bouddhiques remarquables, dont un Ashura aux trois visages.",
+   "categorie": "TEMPLE",
+   "dureeH": 1,
+   "enfant": true,
+   "interieur": false,
+   "lat": 34.683,
+   "lon": 135.8318,
+   "reservation": false,
+   "tampon": true,
+   "conseil": "",
+   "resume": "Pagode à cinq étages et trésors bouddhiques au cœur du parc.",
+   "photo": "Kōfuku-ji",
+   "groupe": "nara"
+  },
+  {
+   "id": "nara-naramachi",
+   "villeId": "nara",
+   "titre": "Naramachi",
+   "description": "Maisons de marchands en bois, petits musées, boutiques d'artisans et cafés : le Nara des habitants, au sud du parc, parfait après la visite des temples.",
+   "categorie": "QUARTIER",
+   "dureeH": 1.5,
+   "enfant": true,
+   "interieur": false,
+   "lat": 34.677,
+   "lon": 135.829,
+   "reservation": false,
+   "tampon": false,
+   "conseil": "",
+   "resume": "Vieux quartier marchand : maisons en bois, cafés et boutiques.",
+   "photo": "Naramachi",
+   "groupe": "nara"
+  },
+  {
+   "id": "nara-isuien",
+   "villeId": "nara",
+   "titre": "Jardin Isui-en",
+   "description": "Un jardin qui fait entrer le paysage : collines et toit du Todai-ji semblent faire partie du décor. Calme, peu fréquenté, avec une maison de thé.",
+   "categorie": "NATURE",
+   "dureeH": 1,
+   "enfant": false,
+   "interieur": false,
+   "lat": 34.6862,
+   "lon": 135.837,
+   "reservation": false,
+   "tampon": false,
+   "conseil": "",
+   "resume": "Jardin paysager qui « emprunte » la vue sur les toits du Todai-ji.",
+   "photo": "Isui-en",
+   "groupe": "nara"
+  },
+  {
+   "id": "osaka-tempozan",
+   "villeId": "osaka",
+   "titre": "Grande roue de Tempozan",
+   "description": "La grande roue de la baie d'Osaka : 15 minutes de tour, avec quelques nacelles au sol transparent pour les plus courageux.",
+   "categorie": "ATTRACTION",
+   "dureeH": 0.5,
+   "enfant": true,
+   "interieur": false,
+   "lat": 34.6567,
+   "lon": 135.4327,
+   "reservation": false,
+   "tampon": false,
+   "conseil": "Nacelles au sol transparent ; parfait après le Kaiyukan.",
+   "resume": "Une des plus grandes roues du Japon, à côté de l'aquarium.",
+   "photo": "Tempozan Ferris Wheel",
+   "groupe": "osaka-baie"
+  },
+  {
+   "id": "osaka-habitat",
+   "villeId": "osaka",
+   "titre": "Musée de l'habitat et de la vie d'Osaka",
+   "description": "Au 9e étage d'un immeuble, une rue entière d'Osaka à l'époque d'Edo reconstituée grandeur nature : on entre dans les boutiques et on peut s'y promener en kimono.",
+   "categorie": "MUSEE",
+   "dureeH": 1.5,
+   "enfant": true,
+   "interieur": true,
+   "lat": 34.7105,
+   "lon": 135.5112,
+   "reservation": false,
+   "tampon": false,
+   "conseil": "Kimono : arriver tôt, nombre limité.",
+   "resume": "Rue d'Osaka à l'époque d'Edo reconstituée, location de kimono.",
+   "photo": "Osaka Museum of Housing and Living",
+   "groupe": "kita"
+  },
+  {
+   "id": "osaka-shitennoji",
+   "villeId": "osaka",
+   "titre": "Shitenno-ji",
+   "description": "Fondé il y a plus de 1 400 ans, ce temple a été reconstruit à l'identique : pagode, grand pavillon et cloître rouge, très calme.",
+   "categorie": "TEMPLE",
+   "dureeH": 1,
+   "enfant": true,
+   "interieur": false,
+   "lat": 34.6536,
+   "lon": 135.5164,
+   "reservation": false,
+   "tampon": true,
+   "conseil": "",
+   "resume": "Un des plus anciens temples du Japon, fondé au VIe siècle.",
+   "photo": "Shitennō-ji",
+   "groupe": "tennoji"
+  },
+  {
+   "id": "osaka-tenjinbashi",
+   "villeId": "osaka",
+   "titre": "Tenjinbashisuji",
+   "description": "2,6 km de boutiques, restaurants et petits commerces sous un toit continu : la vie quotidienne d'Osaka, à parcourir les jours de pluie.",
+   "categorie": "SHOPPING",
+   "dureeH": 1.5,
+   "enfant": true,
+   "interieur": true,
+   "lat": 34.7,
+   "lon": 135.5114,
+   "reservation": false,
+   "tampon": false,
+   "conseil": "",
+   "resume": "La plus longue galerie commerçante couverte du Japon (2,6 km).",
+   "photo": "Tenjinbashisuji",
+   "groupe": "kita"
+  },
+  {
+   "id": "osaka-shinsaibashi",
+   "villeId": "osaka",
+   "titre": "Shinsaibashi-suji",
+   "description": "La grande rue commerçante couverte d'Osaka, avec grands magasins et enseignes, qui débouche sur le pont Ebisu et les néons de Dotonbori.",
+   "categorie": "SHOPPING",
+   "dureeH": 1.5,
+   "enfant": true,
+   "interieur": true,
+   "lat": 34.6738,
+   "lon": 135.5014,
+   "reservation": false,
+   "tampon": false,
+   "conseil": "",
+   "resume": "Grande galerie commerçante couverte qui mène à Dotonbori.",
+   "photo": "Shinsaibashi",
+   "groupe": "minami"
+  },
+  {
+   "id": "osaka-amerikamura",
+   "villeId": "osaka",
+   "titre": "Amerikamura",
+   "description": "Le quartier jeune d'Osaka : friperies, boutiques originales, murs peints et le petit parc triangulaire où l'on se retrouve.",
+   "categorie": "QUARTIER",
+   "dureeH": 1,
+   "enfant": true,
+   "interieur": false,
+   "lat": 34.672,
+   "lon": 135.498,
+   "reservation": false,
+   "tampon": false,
+   "conseil": "",
+   "resume": "Quartier jeune et coloré : friperies, street art, glaces.",
+   "photo": "Amerikamura",
+   "groupe": "minami"
+  },
+  {
+   "id": "osaka-denden",
+   "villeId": "osaka",
+   "titre": "Den Den Town",
+   "description": "La rue des jeux vidéo rétro, des figurines, des mangas et de l'électronique : l'Akihabara d'Osaka, en plus décontracté.",
+   "categorie": "SHOPPING",
+   "dureeH": 1.5,
+   "enfant": true,
+   "interieur": true,
+   "lat": 34.659,
+   "lon": 135.506,
+   "reservation": false,
+   "tampon": false,
+   "conseil": "",
+   "resume": "La rue des jeux vidéo, figurines et électronique d'Osaka.",
+   "photo": "Den Den Town",
+   "groupe": "minami"
+  },
+  {
+   "id": "osaka-abeno",
+   "villeId": "osaka",
+   "titre": "Abeno Harukas 300",
+   "description": "À 300 m de haut, un observatoire vitré à 360° sur toute la plaine d'Osaka, jusqu'aux montagnes et à la mer.",
+   "categorie": "VUE",
+   "dureeH": 1,
+   "enfant": true,
+   "interieur": true,
+   "lat": 34.6458,
+   "lon": 135.5139,
+   "reservation": false,
+   "tampon": false,
+   "conseil": "À combiner avec Shinsekai et Shitenno-ji.",
+   "resume": "Observatoire au sommet d'un des plus hauts gratte-ciel du Japon.",
+   "photo": "Abeno Harukas",
+   "groupe": "tennoji"
+  },
+  {
+   "id": "osaka-histoire",
+   "villeId": "osaka",
+   "titre": "Musée d'histoire d'Osaka",
+   "description": "De l'Antiquité à l'époque moderne en maquettes et reconstitutions, et depuis les étages, une vue spectaculaire sur le château.",
+   "categorie": "MUSEE",
+   "dureeH": 1.5,
+   "enfant": true,
+   "interieur": true,
+   "lat": 34.6823,
+   "lon": 135.5199,
+   "reservation": false,
+   "tampon": false,
+   "conseil": "Juste en face du château.",
+   "resume": "Palais antique reconstitué et vue plongeante sur le château.",
+   "photo": "Osaka Museum of History",
+   "groupe": "osaka-chateau"
+  },
+  {
+   "id": "arima-onsen",
+   "villeId": "arima",
+   "titre": "Bains d'Arima Onsen",
+   "description": "Un village thermal accroché à la montagne : eau couleur rouille (Kin no yu) ou limpide (Gin no yu), ruelles en pente, sources fumantes et spécialités sucrées.",
+   "categorie": "EXPERIENCE",
+   "dureeH": 3,
+   "enfant": true,
+   "interieur": true,
+   "lat": 34.7967,
+   "lon": 135.2475,
+   "reservation": false,
+   "tampon": false,
+   "conseil": "Bains publics simples à la journée ; tatouages souvent refusés.",
+   "resume": "Eaux dorées (Kin no yu) et argentées (Gin no yu), ruelles en pente.",
+   "photo": "Arima Onsen"
+  },
+  {
+   "id": "hiroshima-shukkeien",
+   "villeId": "hiroshima",
+   "titre": "Jardin Shukkei-en",
+   "description": "Un jardin qui reproduit des paysages en miniature autour d'un étang, avec ponts, îlots et maisons de thé, à quelques minutes du centre.",
+   "categorie": "NATURE",
+   "dureeH": 1,
+   "enfant": true,
+   "interieur": false,
+   "lat": 34.4004,
+   "lon": 132.4675,
+   "reservation": false,
+   "tampon": false,
+   "conseil": "",
+   "resume": "Jardin de promenade autour d'un étang, ponts et maisons de thé.",
+   "photo": "Shukkei-en",
+   "groupe": "hiroshima-centre"
+  },
+  {
+   "id": "hiroshima-mitaki",
+   "villeId": "hiroshima",
+   "titre": "Temple Mitaki-dera",
+   "description": "Un temple caché dans la forêt, avec trois cascades, des statues couvertes de mousse et une pagode rouge : calme et poétique.",
+   "categorie": "TEMPLE",
+   "dureeH": 1.5,
+   "enfant": true,
+   "interieur": false,
+   "lat": 34.412,
+   "lon": 132.428,
+   "reservation": false,
+   "tampon": true,
+   "conseil": "Escaliers en forêt : bonnes chaussures.",
+   "resume": "Temple dans la forêt, cascades et pagode, loin de la foule.",
+   "photo": "Mitaki-dera"
+  },
+  {
+   "id": "hiroshima-pokemon",
+   "villeId": "hiroshima",
+   "titre": "Pokémon Center Hiroshima",
+   "description": "La boutique Pokémon de Hiroshima, avec des peluches et objets propres à la ville.",
+   "categorie": "SHOPPING",
+   "dureeH": 0.5,
+   "enfant": true,
+   "interieur": true,
+   "lat": 34.395,
+   "lon": 132.458,
+   "reservation": false,
+   "tampon": false,
+   "conseil": "",
+   "resume": "Boutique Pokémon avec objets propres à Hiroshima.",
+   "photo": "Pokémon Center",
+   "groupe": "hiroshima-centre"
+  },
+  {
+   "id": "miyajima-momiji",
+   "villeId": "miyajima",
+   "titre": "Momiji manju sur la rue Omotesando",
+   "description": "La spécialité de Miyajima : de petits gâteaux en forme de feuille d'érable, fourrés aux haricots rouges, à la crème ou au chocolat, à manger tièdes (ou frits, version « age-momiji »).",
+   "categorie": "GASTRONOMIE",
+   "dureeH": 0.5,
+   "enfant": true,
+   "interieur": false,
+   "lat": 34.2985,
+   "lon": 132.3215,
+   "reservation": false,
+   "tampon": false,
+   "conseil": "Certaines boutiques montrent la fabrication.",
+   "resume": "Gâteaux en forme de feuille d'érable, fourrés aux haricots ou à la crème.",
+   "photo": "Momiji manjū",
+   "groupe": "miyajima"
+  },
+  {
+   "id": "okunoshima-lapins",
+   "villeId": "okunoshima",
+   "titre": "L'île aux lapins",
+   "description": "Une petite île de la mer intérieure où vivent des centaines de lapins sauvages, qui accourent dès qu'on sort un sachet de légumes. On en fait le tour à pied en une heure.",
+   "categorie": "NATURE",
+   "dureeH": 3,
+   "enfant": true,
+   "interieur": false,
+   "lat": 34.3086,
+   "lon": 132.9917,
+   "reservation": false,
+   "tampon": false,
+   "conseil": "Apporter des légumes ou granulés pour lapins (pas de pain) ; ne pas les porter.",
+   "resume": "Des centaines de lapins en liberté qui viennent à votre rencontre.",
+   "photo": "Ōkunoshima",
+   "saison": "En été, les lapins se cachent à l'ombre aux heures chaudes : venir le matin."
+  },
+  {
+   "id": "kawaguchiko-oshino",
+   "villeId": "kawaguchiko",
+   "titre": "Oshino Hakkai",
+   "description": "Huit étangs d'eau de fonte du Fuji, si claire qu'on voit le fond à plusieurs mètres, entourés de toits de chaume et de petits stands de spécialités.",
+   "categorie": "NATURE",
+   "dureeH": 1.5,
+   "enfant": true,
+   "interieur": false,
+   "lat": 35.46,
+   "lon": 138.833,
+   "reservation": false,
+   "tampon": false,
+   "conseil": "Très fréquenté en journée : venir tôt.",
+   "resume": "Huit étangs d'eau de source limpide dans un village au pied du Fuji.",
+   "photo": "Oshino Hakkai",
+   "groupe": "fuji-est"
+  },
+  {
+   "id": "kawaguchiko-panoramique",
+   "villeId": "kawaguchiko",
+   "titre": "Téléphérique panoramique Kachi Kachi",
+   "description": "Un téléphérique monte en 3 minutes sur le mont Tenjo : belvédère face au Fuji et au lac, et la légende du lapin et du tanuki qui a donné son nom à l'endroit.",
+   "categorie": "VUE",
+   "dureeH": 1,
+   "enfant": true,
+   "interieur": false,
+   "lat": 35.5,
+   "lon": 138.771,
+   "reservation": false,
+   "tampon": false,
+   "conseil": "",
+   "resume": "Montée de 3 minutes jusqu'à un belvédère face au Fuji et au lac.",
+   "photo": "Mount Tenjō",
+   "groupe": "fuji-lac",
+   "saison": "Juin : vue sur le Fuji incertaine (saison des pluies) ; monter tôt le matin."
+  },
+  {
+   "id": "kawaguchiko-yamanaka",
+   "villeId": "kawaguchiko",
+   "titre": "Lac Yamanaka",
+   "description": "Le plus grand et le plus haut des Cinq Lacs, avec ses bateaux en forme de cygne et ses vues dégagées sur le Fuji.",
+   "categorie": "NATURE",
+   "dureeH": 2,
+   "enfant": true,
+   "interieur": false,
+   "lat": 35.4167,
+   "lon": 138.87,
+   "reservation": false,
+   "tampon": false,
+   "conseil": "",
+   "resume": "Le plus grand des Cinq Lacs : bateau-cygne, balades et vue sur le Fuji.",
+   "photo": "Lac Yamanaka",
+   "groupe": "fuji-est",
+   "saison": "Juin : Fuji souvent caché ; la balade autour du lac reste agréable."
+  },
+  {
+   "id": "kawaguchiko-onsen",
+   "villeId": "kawaguchiko",
+   "titre": "Onsen avec vue sur le Fuji",
+   "description": "Se plonger dans un bain chaud en plein air avec le mont Fuji en face : beaucoup d'hôtels du lac Kawaguchi ouvrent leurs bains aux visiteurs à la journée.",
+   "categorie": "EXPERIENCE",
+   "dureeH": 2,
+   "enfant": true,
+   "interieur": true,
+   "lat": 35.51,
+   "lon": 138.768,
+   "reservation": false,
+   "tampon": false,
+   "conseil": "Choisir un bain « day use » ou un ryokan avec bain privatif.",
+   "resume": "Bain chaud en plein air face au mont Fuji, au bord du lac.",
+   "photo": "Fujikawaguchiko",
+   "groupe": "fuji-lac",
+   "saison": "Juin : Fuji souvent dans les nuages ; réserver un bain au lever du jour maximise les chances de le voir."
+  },
+  {
+   "id": "kawaguchiko-kitaguchi",
+   "villeId": "kawaguchiko",
+   "titre": "Sanctuaire Kitaguchi Hongu Fuji Sengen",
+   "description": "Une allée de cèdres géants mène à un sanctuaire en bois rouge dans la forêt : c'est de là que partaient autrefois les pèlerins pour gravir le Fuji.",
+   "categorie": "TEMPLE",
+   "dureeH": 1,
+   "enfant": true,
+   "interieur": false,
+   "lat": 35.4747,
+   "lon": 138.7983,
+   "reservation": false,
+   "tampon": true,
+   "conseil": "",
+   "resume": "Allée de cèdres géants et grand torii, point de départ historique de l'ascension.",
+   "photo": "Kitaguchi Hongū Fuji Sengen Jinja",
+   "groupe": "fuji-est"
+  },
+  {
+   "id": "tokyo-mairie",
+   "villeId": "tokyo",
+   "titre": "Observatoire gratuit de la mairie",
+   "description": "Au 45e étage de la mairie de Tokyo, un observatoire gratuit d'où l'on voit tout Shinjuku et, par temps clair, le mont Fuji. Idéal en fin de journée.",
+   "categorie": "VUE",
+   "dureeH": 1,
+   "enfant": true,
+   "interieur": true,
+   "lat": 35.6896,
+   "lon": 139.6922,
+   "reservation": false,
+   "tampon": false,
+   "conseil": "Gratuit ; vérifier quel observatoire est ouvert ce jour-là.",
+   "resume": "Vue à 202 m sur Tokyo (et le Fuji par temps clair), entrée libre.",
+   "photo": "Tokyo Metropolitan Government Building",
+   "groupe": "shinjuku"
+  },
+  {
+   "id": "tokyo-jardins-est",
+   "villeId": "tokyo",
+   "titre": "Jardins Est du palais impérial",
+   "description": "Les vestiges du château d'Edo : murailles de pierre géantes, base du donjon et jardins fleuris, en plein centre de Tokyo.",
+   "categorie": "NATURE",
+   "dureeH": 1.5,
+   "enfant": true,
+   "interieur": false,
+   "lat": 35.6852,
+   "lon": 139.7528,
+   "reservation": false,
+   "tampon": false,
+   "conseil": "Entrée libre ; fermés le lundi et le vendredi (vérifier).",
+   "resume": "Jardins ouverts au public sur l'ancienne enceinte du château d'Edo.",
+   "photo": "East Gardens of the Imperial Palace",
+   "groupe": "ginza"
+  },
+  {
+   "id": "tokyo-yanaka",
+   "villeId": "tokyo",
+   "titre": "Yanaka",
+   "description": "Un quartier épargné par les guerres : ruelles, temples de bois, cimetière ombragé, chats qui font la sieste et petites boutiques de la rue Yanaka Ginza.",
+   "categorie": "QUARTIER",
+   "dureeH": 2,
+   "enfant": true,
+   "interieur": false,
+   "lat": 35.7266,
+   "lon": 139.766,
+   "reservation": false,
+   "tampon": false,
+   "conseil": "",
+   "resume": "Le Tokyo d'autrefois : ruelles, petits temples, chats et rue Ginza.",
+   "photo": "Yanaka (Tokyo)",
+   "groupe": "ueno"
+  },
+  {
+   "id": "tokyo-ameyoko",
+   "villeId": "tokyo",
+   "titre": "Ameyoko",
+   "description": "Un marché bruyant et joyeux sous la voie ferrée, entre Ueno et Okachimachi : fruits en barquettes, poissons séchés, bonbons, baskets et vendeurs qui crient leurs prix.",
+   "categorie": "SHOPPING",
+   "dureeH": 1,
+   "enfant": true,
+   "interieur": false,
+   "lat": 35.7101,
+   "lon": 139.7745,
+   "reservation": false,
+   "tampon": false,
+   "conseil": "",
+   "resume": "Marché animé sous la voie ferrée d'Ueno : fruits, snacks, bonnes affaires.",
+   "photo": "Ameya-Yokochō",
+   "groupe": "ueno"
+  },
+  {
+   "id": "tokyo-kappabashi",
+   "villeId": "tokyo",
+   "titre": "Kappabashi, la rue de la cuisine",
+   "description": "La rue des professionnels de la cuisine : couteaux japonais, bols, lanternes et surtout les fameux faux plats en plastique, qu'on peut acheter (ou fabriquer en atelier).",
+   "categorie": "SHOPPING",
+   "dureeH": 1,
+   "enfant": true,
+   "interieur": true,
+   "lat": 35.713,
+   "lon": 139.788,
+   "reservation": false,
+   "tampon": false,
+   "conseil": "Fermé en partie le dimanche.",
+   "resume": "Couteaux, vaisselle et faux plats en plastique plus vrais que nature.",
+   "photo": "Kappabashi",
+   "groupe": "asakusa"
+  },
+  {
+   "id": "tokyo-hanayashiki",
+   "villeId": "tokyo",
+   "titre": "Hanayashiki",
+   "description": "Ouvert en 1853, le plus vieux parc d'attractions du Japon : petites montagnes russes qui frôlent les maisons, manèges rétro et maison hantée.",
+   "categorie": "ATTRACTION",
+   "dureeH": 2,
+   "enfant": true,
+   "interieur": false,
+   "lat": 35.7155,
+   "lon": 139.7946,
+   "reservation": false,
+   "tampon": false,
+   "conseil": "Plutôt pour les enfants jusqu'à 12 ans.",
+   "resume": "Le plus vieux parc d'attractions du Japon, petit et rétro.",
+   "photo": "Hanayashiki",
+   "groupe": "asakusa"
+  },
+  {
+   "id": "tokyo-imado",
+   "villeId": "tokyo",
+   "titre": "Sanctuaire Imado",
+   "description": "Un petit sanctuaire rempli de chats porte-bonheur, considéré comme un des lieux de naissance du maneki-neko. On y achète des omamori de chats.",
+   "categorie": "TEMPLE",
+   "dureeH": 0.5,
+   "enfant": true,
+   "interieur": false,
+   "lat": 35.7187,
+   "lon": 139.803,
+   "reservation": false,
+   "tampon": true,
+   "conseil": "",
+   "resume": "Sanctuaire des chats porte-bonheur (maneki-neko).",
+   "photo": "Imado Shrine",
+   "groupe": "asakusa"
+  },
+  {
+   "id": "tokyo-croisiere",
+   "villeId": "tokyo",
+   "titre": "Croisière sur la Sumida",
+   "description": "Descendre la Sumida en bateau-bus depuis Asakusa, sous une douzaine de ponts, jusqu'au jardin Hamarikyu ou à Odaiba (certains bateaux sont futuristes, dessinés par un mangaka).",
+   "categorie": "EXPERIENCE",
+   "dureeH": 1,
+   "enfant": true,
+   "interieur": false,
+   "lat": 35.7105,
+   "lon": 139.799,
+   "reservation": false,
+   "tampon": false,
+   "conseil": "Horaires et réservations sur le site des bateaux-bus de Tokyo.",
+   "resume": "Bateau-bus d'Asakusa vers Hamarikyu ou Odaiba.",
+   "photo": "Sumida River",
+   "groupe": "asakusa"
+  },
+  {
+   "id": "tokyo-asakusa-terrasse",
+   "villeId": "tokyo",
+   "titre": "Terrasse du centre d'information d'Asakusa",
+   "description": "Le centre d'information touristique d'Asakusa, en face de la porte Kaminarimon, a une terrasse gratuite au dernier étage : vue sur l'allée Nakamise et la Skytree.",
+   "categorie": "VUE",
+   "dureeH": 0.5,
+   "enfant": true,
+   "interieur": false,
+   "lat": 35.7109,
+   "lon": 139.7963,
+   "reservation": false,
+   "tampon": false,
+   "conseil": "Gratuit.",
+   "resume": "Terrasse gratuite au 8e étage, vue sur Nakamise et la Skytree.",
+   "photo": "Asakusa Culture Tourist Information Center",
+   "groupe": "asakusa"
+  },
+  {
+   "id": "tokyo-shimokitazawa",
+   "villeId": "tokyo",
+   "titre": "Shimokitazawa",
+   "description": "Le quartier préféré des jeunes Tokyoïtes : friperies, disquaires, cafés et petites salles de concert dans des ruelles sans grands immeubles.",
+   "categorie": "QUARTIER",
+   "dureeH": 2,
+   "enfant": true,
+   "interieur": false,
+   "lat": 35.6614,
+   "lon": 139.668,
+   "reservation": false,
+   "tampon": false,
+   "conseil": "",
+   "resume": "Quartier bohème : friperies, cafés, disquaires.",
+   "photo": "Shimokitazawa",
+   "groupe": "tokyo-local"
+  },
+  {
+   "id": "tokyo-koenji",
+   "villeId": "tokyo",
+   "titre": "Koenji",
+   "description": "Ambiance alternative et vintage : boutiques de seconde main, petites galeries et bars minuscules sous la voie ferrée.",
+   "categorie": "QUARTIER",
+   "dureeH": 1.5,
+   "enfant": true,
+   "interieur": false,
+   "lat": 35.7056,
+   "lon": 139.6496,
+   "reservation": false,
+   "tampon": false,
+   "conseil": "",
+   "resume": "Quartier alternatif : vintage, petites galeries, izakaya.",
+   "photo": "Kōenji",
+   "groupe": "tokyo-local"
+  },
+  {
+   "id": "tokyo-kagurazaka",
+   "villeId": "tokyo",
+   "titre": "Kagurazaka",
+   "description": "Ruelles pavées, anciennes maisons de geishas et pâtisseries françaises : un Tokyo intime et charmant.",
+   "categorie": "QUARTIER",
+   "dureeH": 1.5,
+   "enfant": true,
+   "interieur": false,
+   "lat": 35.7019,
+   "lon": 139.741,
+   "reservation": false,
+   "tampon": false,
+   "conseil": "",
+   "resume": "Ruelles pavées, ancien quartier des geishas et petite touche française.",
+   "photo": "Kagurazaka",
+   "groupe": "tokyo-local"
+  },
+  {
+   "id": "tokyo-nakameguro",
+   "villeId": "tokyo",
+   "titre": "Nakameguro et son canal",
+   "description": "Un canal bordé d'arbres, des boutiques de créateurs et des cafés : agréable pour une balade tranquille (spectaculaire au printemps, sous les cerisiers).",
+   "categorie": "QUARTIER",
+   "dureeH": 1.5,
+   "enfant": true,
+   "interieur": false,
+   "lat": 35.644,
+   "lon": 139.699,
+   "reservation": false,
+   "tampon": false,
+   "conseil": "",
+   "resume": "Canal bordé de cerisiers, boutiques et cafés.",
+   "photo": "Nakameguro",
+   "groupe": "tokyo-local",
+   "saison": "Les cerisiers du canal fleurissent fin mars : en juin, c'est une balade verte et tranquille."
+  },
+  {
+   "id": "tokyo-omotesando",
+   "villeId": "tokyo",
+   "titre": "Omotesando",
+   "description": "Les « Champs-Élysées » de Tokyo : une avenue de zelkovas bordée de bâtiments d'architectes célèbres, à deux pas de Harajuku.",
+   "categorie": "QUARTIER",
+   "dureeH": 1.5,
+   "enfant": true,
+   "interieur": false,
+   "lat": 35.6655,
+   "lon": 139.712,
+   "reservation": false,
+   "tampon": false,
+   "conseil": "Dans le prolongement de Harajuku.",
+   "resume": "Avenue arborée d'architecture moderne et de boutiques.",
+   "photo": "Omotesandō",
+   "groupe": "shibuya"
+  },
+  {
+   "id": "tokyo-roppongi",
+   "villeId": "tokyo",
+   "titre": "Roppongi Hills et Tokyo City View",
+   "description": "Au 52e étage de la tour Mori, une vue à 360° sur Tokyo avec la Tokyo Tower juste en face ; musée d'art contemporain au même endroit.",
+   "categorie": "VUE",
+   "dureeH": 1.5,
+   "enfant": true,
+   "interieur": true,
+   "lat": 35.6604,
+   "lon": 139.7292,
+   "reservation": false,
+   "tampon": false,
+   "conseil": "",
+   "resume": "Observatoire sur la tour Mori, vue sur la Tokyo Tower.",
+   "photo": "Roppongi Hills",
+   "groupe": "roppongi"
+  },
+  {
+   "id": "tokyo-tower",
+   "villeId": "tokyo",
+   "titre": "Tokyo Tower",
+   "description": "La tour rouge et blanche inspirée de la tour Eiffel : deux plateformes d'observation et un sol vitré pour regarder 145 m plus bas.",
+   "categorie": "VUE",
+   "dureeH": 1,
+   "enfant": true,
+   "interieur": true,
+   "lat": 35.6586,
+   "lon": 139.7454,
+   "reservation": false,
+   "tampon": false,
+   "conseil": "",
+   "resume": "La tour rouge et blanche emblématique (333 m).",
+   "photo": "Tour de Tokyo",
+   "groupe": "roppongi"
+  },
+  {
+   "id": "tokyo-kiddyland",
+   "villeId": "tokyo",
+   "titre": "Kiddy Land Harajuku",
+   "description": "Cinq étages de jouets et de personnages japonais : Sanrio, Snoopy, Pokémon, Rilakkuma, Ghibli… Le paradis des souvenirs à Harajuku.",
+   "categorie": "SHOPPING",
+   "dureeH": 1,
+   "enfant": true,
+   "interieur": true,
+   "lat": 35.669,
+   "lon": 139.7067,
+   "reservation": false,
+   "tampon": false,
+   "conseil": "",
+   "resume": "Cinq étages de jouets et de personnages (Sanrio, Snoopy, Pokémon…).",
+   "photo": "Kiddy Land",
+   "groupe": "shibuya"
+  },
+  {
+   "id": "tokyo-ginza",
+   "villeId": "tokyo",
+   "titre": "Ginza",
+   "description": "Le quartier chic de Tokyo : grands magasins, l'immense papeterie Itoya, et le week-end la rue principale devient piétonne.",
+   "categorie": "SHOPPING",
+   "dureeH": 2,
+   "enfant": true,
+   "interieur": false,
+   "lat": 35.6717,
+   "lon": 139.765,
+   "reservation": false,
+   "tampon": false,
+   "conseil": "Rue principale piétonne le samedi et le dimanche après-midi.",
+   "resume": "Grands magasins, Itoya (papeterie) et rues piétonnes le week-end.",
+   "photo": "Ginza",
+   "groupe": "ginza"
+  },
+  {
+   "id": "kamakura-hokokuji",
+   "villeId": "kamakura",
+   "titre": "Hokoku-ji et sa bambouseraie",
+   "description": "Un bosquet de 2 000 bambous où filtre la lumière, et un pavillon où l'on boit un bol de matcha face aux tiges vertes.",
+   "categorie": "TEMPLE",
+   "dureeH": 1,
+   "enfant": true,
+   "interieur": false,
+   "lat": 35.3196,
+   "lon": 139.5658,
+   "reservation": false,
+   "tampon": true,
+   "conseil": "Avant 10 h pour le calme.",
+   "resume": "Bosquet de 2 000 bambous et thé matcha au milieu des tiges.",
+   "photo": "Hōkoku-ji (Kamakura)",
+   "groupe": "kamakura-est"
+  },
+  {
+   "id": "kamakura-tsurugaoka",
+   "villeId": "kamakura",
+   "titre": "Tsurugaoka Hachimangu",
+   "description": "Le grand sanctuaire de Kamakura, en haut d'un escalier monumental, avec ses étangs aux lotus (en fleur en juillet) et ses petits sanctuaires sur des îlots.",
+   "categorie": "TEMPLE",
+   "dureeH": 1,
+   "enfant": true,
+   "interieur": false,
+   "lat": 35.3259,
+   "lon": 139.5564,
+   "reservation": false,
+   "tampon": true,
+   "conseil": "",
+   "resume": "Grand sanctuaire de Kamakura, étangs aux lotus et grand escalier.",
+   "photo": "Tsurugaoka Hachiman-gū",
+   "groupe": "kamakura-est"
+  },
+  {
+   "id": "kamakura-komachi",
+   "villeId": "kamakura",
+   "titre": "Rue Komachi",
+   "description": "La rue gourmande qui relie la gare au sanctuaire : crêpes, glaces au matcha, galettes de riz, beignets de shirasu (petits poissons blancs, spécialité locale).",
+   "categorie": "SHOPPING",
+   "dureeH": 1,
+   "enfant": true,
+   "interieur": false,
+   "lat": 35.3205,
+   "lon": 139.553,
+   "reservation": false,
+   "tampon": false,
+   "conseil": "",
+   "resume": "Rue gourmande entre la gare et le sanctuaire : snacks, souvenirs.",
+   "photo": "Komachi-dōri",
+   "groupe": "kamakura-est"
+  },
+  {
+   "id": "kamakura-meigetsuin",
+   "villeId": "kamakura",
+   "titre": "Meigetsu-in, le temple des hortensias",
+   "description": "Surnommé le temple des hortensias : en juin, les allées se couvrent de milliers de fleurs bleues, et la fenêtre ronde du pavillon encadre le jardin comme un tableau.",
+   "categorie": "TEMPLE",
+   "dureeH": 1,
+   "enfant": true,
+   "interieur": false,
+   "lat": 35.3376,
+   "lon": 139.5524,
+   "reservation": false,
+   "tampon": true,
+   "conseil": "Pic de floraison en juin : longue file, venir à l'ouverture.",
+   "resume": "Hortensias bleus par milliers en juin et fenêtre ronde célèbre.",
+   "photo": "Meigetsu-in",
+   "groupe": "kamakura-est",
+   "saison": "Juin, c'est la pleine saison des hortensias : le meilleur moment… et le plus fréquenté."
+  },
+  {
+   "id": "kamakura-enoden",
+   "villeId": "kamakura",
+   "titre": "Train côtier Enoden",
+   "description": "Un petit train vert et crème qui serpente entre les maisons et longe la mer jusqu'à Enoshima ; l'arrêt Kamakura-Kokomae est célèbre pour sa vue sur l'océan.",
+   "categorie": "EXPERIENCE",
+   "dureeH": 1,
+   "enfant": true,
+   "interieur": false,
+   "lat": 35.309,
+   "lon": 139.53,
+   "reservation": false,
+   "tampon": false,
+   "conseil": "Passe à la journée Noriorikun pratique.",
+   "resume": "Petit train rétro qui longe la mer jusqu'à Enoshima.",
+   "photo": "Enoshima Electric Railway",
+   "groupe": "kamakura-ouest"
+  },
+  {
+   "id": "nagoya-toyota-memorial",
+   "villeId": "nagoya",
+   "titre": "Musée commémoratif Toyota",
+   "description": "Dans l'ancienne filature de Toyota, des machines en marche, des métiers à tisser aux robots qui assemblent des voitures. Très vivant, avec démonstrations.",
+   "categorie": "MUSEE",
+   "dureeH": 2,
+   "enfant": true,
+   "interieur": true,
+   "lat": 35.1834,
+   "lon": 136.878,
+   "reservation": false,
+   "tampon": false,
+   "conseil": "Démonstrations de machines : génial pour les curieux.",
+   "resume": "Des métiers à tisser aux robots : l'industrie dans l'ancienne usine.",
+   "photo": "Toyota Commemorative Museum of Industry and Technology",
+   "groupe": "nagoya-centre"
+  },
+  {
+   "id": "nagoya-mirai",
+   "villeId": "nagoya",
+   "titre": "Mirai Tower et Oasis 21",
+   "description": "La tour de Nagoya, rénovée, avec son observatoire au-dessus du parc Hisaya-odori, et en face Oasis 21, un « vaisseau spatial » de verre couvert d'eau où l'on se promène.",
+   "categorie": "VUE",
+   "dureeH": 1,
+   "enfant": true,
+   "interieur": false,
+   "lat": 35.1723,
+   "lon": 136.9085,
+   "reservation": false,
+   "tampon": false,
+   "conseil": "Oasis 21 est plus joli à la nuit tombée.",
+   "resume": "Tour d'observation et « vaisseau » de verre sur l'eau au centre de Sakae.",
+   "photo": "Oasis 21",
+   "groupe": "nagoya-centre"
+  },
+  {
+   "id": "nagoya-shirotori",
+   "villeId": "nagoya",
+   "titre": "Jardin Shirotori",
+   "description": "Un jardin qui représente le paysage de la région, de la montagne à la mer, avec cascade, étang aux carpes et maison de thé où l'on peut boire un matcha.",
+   "categorie": "NATURE",
+   "dureeH": 1,
+   "enfant": true,
+   "interieur": false,
+   "lat": 35.129,
+   "lon": 136.902,
+   "reservation": false,
+   "tampon": false,
+   "conseil": "À côté d'Atsuta Jingu.",
+   "resume": "Jardin japonais avec cascade, étang et maison de thé.",
+   "photo": "Shirotori Garden",
+   "groupe": "nagoya-sud"
+  },
+  {
+   "id": "nagoya-tsuruma",
+   "villeId": "nagoya",
+   "titre": "Parc Tsuruma",
+   "description": "Le plus ancien parc de Nagoya, avec un étang, des fontaines, une salle de concert et beaucoup de tortues qui prennent le soleil.",
+   "categorie": "NATURE",
+   "dureeH": 1,
+   "enfant": true,
+   "interieur": false,
+   "lat": 35.157,
+   "lon": 136.918,
+   "reservation": false,
+   "tampon": false,
+   "conseil": "",
+   "resume": "Grand parc avec étang aux tortues et fontaines.",
+   "photo": "Tsuruma Park",
+   "groupe": "nagoya-centre"
+  },
+  {
+   "id": "nagoya-auto",
+   "villeId": "nagoya",
+   "titre": "Musée automobile Toyota",
+   "description": "Plus de 100 voitures de toutes les époques et de tous les pays, des premières automobiles aux modèles modernes, à quelques minutes du parc Ghibli.",
+   "categorie": "MUSEE",
+   "dureeH": 2,
+   "enfant": true,
+   "interieur": true,
+   "lat": 35.183,
+   "lon": 137.085,
+   "reservation": false,
+   "tampon": false,
+   "conseil": "À côté du parc Ghibli (même ligne Linimo).",
+   "resume": "Voitures du monde entier, de 1880 à aujourd'hui, à Nagakute.",
+   "photo": "Toyota Automobile Museum",
+   "groupe": "nagakute"
+  },
+  {
+   "id": "nakasendo-rando",
+   "villeId": "nakasendo",
+   "titre": "Randonnée Magome – Tsumago",
+   "description": "Une randonnée de 8 km sur l'ancienne route qui reliait Kyoto à Edo, à travers forêt et cascades, entre deux villages de maisons en bois parfaitement conservés.",
+   "categorie": "NATURE",
+   "dureeH": 5,
+   "enfant": true,
+   "interieur": false,
+   "lat": 35.5262,
+   "lon": 137.5664,
+   "reservation": false,
+   "tampon": true,
+   "conseil": "Sens Magome → Tsumago plus facile (plus de descente) ; service de bagages entre les deux offices de tourisme.",
+   "resume": "8 km sur l'ancienne route du Nakasendo, entre deux villages en bois.",
+   "photo": "Tsumago-juku",
+   "saison": "Juin : sentier humide et glissant après la pluie ; bonnes chaussures et K-way."
+  },
+  {
+   "id": "omiya-railway",
+   "villeId": "omiya",
+   "titre": "Musée du chemin de fer",
+   "description": "Le grand musée des trains de l'Est du Japon : vraies locomotives et Shinkansen, simulateurs de conduite, plateau tournant et une des plus grandes maquettes ferroviaires du pays.",
+   "categorie": "MUSEE",
+   "dureeH": 3,
+   "enfant": true,
+   "interieur": true,
+   "lat": 35.9214,
+   "lon": 139.6175,
+   "reservation": false,
+   "tampon": false,
+   "conseil": "Simulateurs très demandés : tirage au sort sur place le matin.",
+   "resume": "Plus de 30 trains réels, simulateurs et grande maquette.",
+   "photo": "Railway Museum (Saitama)",
+   "groupe": "omiya"
+  },
+  {
+   "id": "omiya-bonsai",
+   "villeId": "omiya",
+   "titre": "Musée d'art du bonsaï",
+   "description": "Des arbres en pot parfois plus que centenaires, dans un musée et dans le village voisin où des pépiniéristes travaillent depuis 100 ans.",
+   "categorie": "MUSEE",
+   "dureeH": 1,
+   "enfant": false,
+   "interieur": true,
+   "lat": 35.93,
+   "lon": 139.631,
+   "reservation": false,
+   "tampon": false,
+   "conseil": "",
+   "resume": "Bonsaïs centenaires et village du bonsaï voisin.",
+   "photo": "Omiya Bonsai Art Museum",
+   "groupe": "omiya"
+  },
+  {
+   "id": "omiya-hikawa",
+   "villeId": "omiya",
+   "titre": "Sanctuaire Hikawa d'Omiya",
+   "description": "Le sanctuaire qui a donné son nom à Saitama, au bout d'une allée de 2 km bordée de zelkovas, avec un étang et un pont rouge.",
+   "categorie": "TEMPLE",
+   "dureeH": 1,
+   "enfant": true,
+   "interieur": false,
+   "lat": 35.9163,
+   "lon": 139.63,
+   "reservation": false,
+   "tampon": true,
+   "conseil": "",
+   "resume": "Grand sanctuaire au bout d'une allée de 2 km bordée d'arbres.",
+   "photo": "Hikawa Shrine",
+   "groupe": "omiya"
+  },
+  {
+   "id": "kinosaki-bains",
+   "villeId": "kinosaki",
+   "titre": "Tournée des 7 bains de Kinosaki",
+   "description": "Le village thermal le plus charmant du Japon : on loge en ryokan, on enfile un yukata et des sandales en bois, et on va de bain public en bain public le long d'un canal bordé de saules.",
+   "categorie": "EXPERIENCE",
+   "dureeH": 3,
+   "enfant": true,
+   "interieur": true,
+   "lat": 35.6261,
+   "lon": 134.8114,
+   "reservation": false,
+   "tampon": true,
+   "conseil": "Pass gratuit pour les clients des ryokan ; bains séparés hommes / femmes.",
+   "resume": "En yukata et geta, d'un bain public à l'autre le long du canal.",
+   "photo": "Kinosaki Onsen"
   }
  ],
  "routes": [
@@ -2398,6 +4255,16 @@
    "a": "kawaguchiko",
    "b": "nagoya",
    "texte": "Shinkansen jusqu'à Mishima puis bus (~3 h)."
+  },
+  {
+   "a": "kinosaki",
+   "b": "kyoto",
+   "texte": "Limited Express Kinosaki (~2 h 25), JR Pass."
+  },
+  {
+   "a": "kinosaki",
+   "b": "osaka",
+   "texte": "Limited Express Konotori (~2 h 45), JR Pass."
   }
  ],
  "aeroports": {
@@ -2892,6 +4759,50 @@
    "lat": 35.1275,
    "lon": 136.908,
    "conseil": "Files d'attente : venir tôt.",
+   "activiteId": ""
+  },
+  {
+   "id": "l-tokyo-kagetsudo",
+   "villeId": "tokyo",
+   "nom": "Asakusa Kagetsudo",
+   "categorie": "SPECIALITES",
+   "description": "Melon pan géant et croustillant, à manger tiède, près du Senso-ji.",
+   "lat": 35.7136,
+   "lon": 139.7955,
+   "conseil": "",
+   "activiteId": ""
+  },
+  {
+   "id": "l-nagoya-hitsumabushi",
+   "villeId": "nagoya",
+   "nom": "Hitsumabushi à Sakae",
+   "categorie": "SPECIALITES",
+   "description": "Anguille grillée sur riz, à manger nature, avec condiments puis en bouillon.",
+   "lat": 35.17,
+   "lon": 136.908,
+   "conseil": "",
+   "activiteId": ""
+  },
+  {
+   "id": "l-osaka-kushikatsu",
+   "villeId": "osaka",
+   "nom": "Kushikatsu Daruma (Shinsekai)",
+   "categorie": "SPECIALITES",
+   "description": "Brochettes panées et frites ; on ne trempe qu'une seule fois dans la sauce !",
+   "lat": 34.652,
+   "lon": 135.506,
+   "conseil": "",
+   "activiteId": ""
+  },
+  {
+   "id": "l-nara-kakinoha",
+   "villeId": "nara",
+   "nom": "Kakinoha-zushi",
+   "categorie": "SPECIALITES",
+   "description": "Sushis pressés enveloppés dans une feuille de kaki, la spécialité de Nara.",
+   "lat": 34.6837,
+   "lon": 135.829,
+   "conseil": "",
    "activiteId": ""
   }
  ],
@@ -4337,6 +6248,44 @@
     "dirR": "Nagano",
     "dirRj": "長野"
    }
+  ],
+  "kyoto>kinosaki": [
+   {
+    "m": "train",
+    "l": "Limited Express Kinosaki",
+    "lj": "特急きのさき",
+    "d": "Kyoto",
+    "dj": "京都",
+    "a": "Kinosaki-Onsen",
+    "aj": "城崎温泉",
+    "t": 145,
+    "jr": "oui",
+    "p": 5000,
+    "note": "",
+    "dir": "Kinosaki-Onsen",
+    "dirj": "城崎温泉",
+    "dirR": "Kyoto",
+    "dirRj": "京都"
+   }
+  ],
+  "osaka>kinosaki": [
+   {
+    "m": "train",
+    "l": "Limited Express Konotori",
+    "lj": "特急こうのとり",
+    "d": "Osaka",
+    "dj": "大阪",
+    "a": "Kinosaki-Onsen",
+    "aj": "城崎温泉",
+    "t": 165,
+    "jr": "oui",
+    "p": 5500,
+    "note": "",
+    "dir": "Kinosaki-Onsen",
+    "dirj": "城崎温泉",
+    "dirR": "Shin-Osaka",
+    "dirRj": "新大阪"
+   }
   ]
  },
  "evenements": [
@@ -4677,6 +6626,36 @@
    17.6,
    85,
    11
+  ],
+  "kinosaki": [
+   26.0,
+   18.3,
+   79,
+   12
+  ],
+  "arima": [
+   25.5,
+   18.0,
+   76,
+   12
+  ],
+  "okunoshima": [
+   27.0,
+   19.8,
+   75,
+   11
+  ],
+  "nakasendo": [
+   25.2,
+   15.6,
+   79,
+   14
+  ],
+  "omiya": [
+   27.0,
+   18.8,
+   76,
+   12
   ]
  },
  "urgences": [
@@ -4836,6 +6815,20 @@
    "titre": "Fumer dans la rue",
    "erreur": false,
    "texte": "Il est interdit de fumer en marchant dans beaucoup de quartiers de Tokyo, Kyoto ou Osaka ; on fume uniquement dans les espaces fumeurs signalés (喫煙所)."
+  },
+  {
+   "id": "shinkansen",
+   "emoji": "🚄",
+   "titre": "Prendre le Shinkansen",
+   "erreur": false,
+   "texte": "Bagages : jusqu'à 160 cm (hauteur + largeur + profondeur), rien de spécial à faire ; de 160 à 250 cm sur les lignes Tokaido, Sanyo et Kyushu, il faut réserver une place « avec espace pour bagage surdimensionné » (sinon supplément à bord) ; au-delà de 250 cm, interdit. Le plus simple : faire voyager les grosses valises en Hands-Free (takkyūbin).\nBillets : en ligne (SmartEX, appli en anglais), aux distributeurs (menu en anglais) ou au guichet JR (みどりの窓口) pour le JR Pass et les cas compliqués. Places : réservées (conseillé, surtout le week-end et pour être côte à côte), non réservées (voitures 1-3 en général, premier arrivé), Green Car (1re classe).\nÀ bord : faire la queue aux marques au sol du quai (numéro de voiture affiché), parler bas, téléphone en silencieux, demander avant d'incliner son siège, ne pas laisser les bagages dans l'allée. Manger son ekiben (boîte-repas de gare) à bord est normal.\nAstuce Fuji : entre Tokyo et Nagoya, le mont Fuji est à droite en allant vers Kyoto / Osaka (sièges E), à gauche dans l'autre sens — s'il n'est pas caché par les nuages de juin."
+  },
+  {
+   "id": "onsen-famille",
+   "emoji": "♨️",
+   "titre": "L'onsen en famille : mode d'emploi",
+   "erreur": true,
+   "texte": "Les étapes : se déshabiller au vestiaire (casier ou panier), entrer avec la petite serviette seulement, se laver entièrement assis sur un tabouret à la douche (savon, shampoing, rincer), puis entrer doucement dans le bain. La serviette ne va jamais dans l'eau : on la pose sur la tête ou au bord. Les cheveux longs sont attachés. Pas de photos dans les bains.\nBains séparés : 男 (hommes, rideau souvent bleu) et 女 (femmes, rideau souvent rouge). Une fille de 11 ans va dans le bain des femmes avec sa mère ; le papa va seul côté hommes. Pour se baigner tous les trois, réserver un bain privatif (貸切風呂 kashikiri-buro) dans un ryokan ou un onsen qui en propose.\nTypes : bains publics de quartier (sento), grands complexes à la journée, ryokan avec bains (souvent les plus beaux, en plein air), bains privatifs à l'heure. Boire de l'eau, ne pas rester trop longtemps dans l'eau très chaude, et finir en yukata."
   }
  ],
  "escalators": {
@@ -4863,7 +6856,12 @@
    "shirakawago": "gauche",
    "takayama": "gauche",
    "nagano": "gauche",
-   "matsumoto": "gauche"
+   "matsumoto": "gauche",
+   "kinosaki": "droite",
+   "arima": "droite",
+   "okunoshima": "gauche",
+   "nakasendo": "gauche",
+   "omiya": "gauche"
   },
   "textes": {
    "gauche": "on se tient à gauche, la droite est laissée à ceux qui marchent (coutume du Kanto et de la plupart des régions)",
@@ -5134,6 +7132,30 @@
    "kawagoe-vieille-ville": [
     "site",
     "Goshuin au sanctuaire Hikawa et au temple Kita-in ; tampon à l'office de tourisme de la gare de Kawagoe."
+   ],
+   "kyoto-sanjusangendo": [
+    "goshuin",
+    "Goshuin au bureau à la sortie du grand hall."
+   ],
+   "kyoto-heian": [
+    "goshuin",
+    "Goshuin au bureau des amulettes, à droite du pavillon principal."
+   ],
+   "kamakura-tsurugaoka": [
+    "goshuin",
+    "Goshuin au bureau à côté du pavillon principal, en haut du grand escalier."
+   ],
+   "kamakura-meigetsuin": [
+    "goshuin",
+    "Goshuin au bureau près de l'entrée ; en juin, la file des hortensias peut être longue."
+   ],
+   "nakasendo-rando": [
+    "site",
+    "Tampons aux offices de tourisme de Magome et de Tsumago (certificat de randonnée)."
+   ],
+   "kinosaki-bains": [
+    "site",
+    "Un tampon dans chacun des 7 bains publics : carte de tampons à demander au premier bain ou au ryokan."
    ]
   },
   "gares_villes": {
@@ -5232,8 +7254,180 @@
    "hitachi": [
     "Gare de Katsuta (勝田駅)",
     "Cherchez une table avec un tampon et un encreur (panneau スタンプ / 駅スタンプ), en général juste à l'extérieur des portiques principaux ou près du guichet JR (みどりの窓口 Midori no madoguchi). Sinon, demandez au guichet."
+   ],
+   "kinosaki": [
+    "Gare JR de Kinosaki-Onsen (城崎温泉駅)",
+    "Tampon à la gare, puis un tampon dans chacun des 7 bains publics (carte de tampons gratuite à demander)."
+   ],
+   "arima": [
+    "Gare d'Arima-Onsen (有馬温泉駅, Kobe Dentetsu)",
+    "Tampon à la gare et à l'office de tourisme d'Arima, près des bains Kin no yu."
+   ],
+   "okunoshima": [
+    "Gare JR de Tadanoumi (忠海駅) et port de Tadanoumi",
+    "Tampon à la gare de Tadanoumi et au centre d'accueil de l'île (Kyukamura Okunoshima)."
+   ],
+   "nakasendo": [
+    "Gares JR de Nakatsugawa (中津川駅) et de Nagiso (南木曽駅)",
+    "Tampons aux offices de tourisme de Magome et de Tsumago : on peut faire tamponner un certificat de randonnée."
+   ],
+   "omiya": [
+    "Gare JR d'Omiya (大宮駅)",
+    "Tampon à la gare d'Omiya et au musée du chemin de fer (plusieurs tampons de trains à collectionner)."
    ]
   },
   "lien": "https://stamp.funakiya.com/"
+ },
+ "souvenirs": {
+  "objets": [
+   {
+    "nom": "Sac pliable Shupatto",
+    "texte": "Sac de courses qui se replie en un geste.",
+    "ou": "Loft, Hands, Don Quijote"
+   },
+   {
+    "nom": "Couteaux japonais",
+    "texte": "Pour les cuisiniers : lames forgées, gravure du nom possible. En bagage en soute uniquement.",
+    "ou": "Kappabashi (Tokyo), Seki, boutiques spécialisées"
+   },
+   {
+    "nom": "Cosmétiques et soins",
+    "texte": "Crèmes solaires légères, masques, soins pour la peau.",
+    "ou": "Matsumoto Kiyoshi, Loft, Don Quijote"
+   },
+   {
+    "nom": "Papeterie",
+    "texte": "Stylos, masking tape (washi tape), carnets : le paradis des écoliers.",
+    "ou": "Loft, Hands, Itoya (Ginza)"
+   },
+   {
+    "nom": "Céramique",
+    "texte": "Bols, tasses et assiettes artisanales.",
+    "ou": "Boutiques de Kyoto (Kiyomizu), marchés d'artisanat, Kappabashi"
+   },
+   {
+    "nom": "Produits Ghibli, Nintendo, Pokémon",
+    "texte": "Peluches et objets exclusifs.",
+    "ou": "Character Street (gare de Tokyo), Donguri Kyowakoku, Nintendo Tokyo, Pokémon Center"
+   },
+   {
+    "nom": "Omamori",
+    "texte": "Petites amulettes porte-bonheur des temples et sanctuaires (santé, études, voyage).",
+    "ou": "Temples et sanctuaires"
+   },
+   {
+    "nom": "Snacks au matcha",
+    "texte": "KitKat et gâteaux au thé vert, faciles à offrir.",
+    "ou": "Boutiques de Kyoto et Uji, sous-sols des grands magasins (depachika), Don Quijote"
+   },
+   {
+    "nom": "Baskets Onitsuka Tiger",
+    "texte": "Modèles parfois introuvables en France.",
+    "ou": "Boutiques Onitsuka Tiger"
+   },
+   {
+    "nom": "Vêtements techniques Uniqlo",
+    "texte": "Heattech (chaud) et AIRism (frais), souvent moins chers qu'en France.",
+    "ou": "Uniqlo"
+   },
+   {
+    "nom": "Montres japonaises",
+    "texte": "Seiko, Citizen, Casio : modèles réservés au marché japonais.",
+    "ou": "Bic Camera, Yodobashi, boutiques de marque"
+   },
+   {
+    "nom": "Lunettes en une heure",
+    "texte": "Montures et verres prêts en moins d'une heure, à prix doux.",
+    "ou": "JINS, Owndays"
+   },
+   {
+    "nom": "Coupe-ongles japonais",
+    "texte": "Petit, précis et très durable.",
+    "ou": "Pharmacies, Hands"
+   },
+   {
+    "nom": "Serviettes d'Imabari",
+    "texte": "Serviettes en coton de très grande qualité.",
+    "ou": "Grands magasins, boutiques de serviettes"
+   },
+   {
+    "nom": "Boîte isotherme",
+    "texte": "Bento et boissons qui restent chauds ou froids.",
+    "ou": "Loft, Don Quijote"
+   },
+   {
+    "nom": "Furoshiki",
+    "texte": "Tissu à nouer pour emballer cadeaux et objets, réutilisable.",
+    "ou": "Boutiques de souvenirs, grands magasins"
+   },
+   {
+    "nom": "Baguettes",
+    "texte": "Paires décorées, avec gravure du prénom dans certaines boutiques.",
+    "ou": "Boutiques de souvenirs, Kappabashi"
+   },
+   {
+    "nom": "Tenugui",
+    "texte": "Fin tissu en coton imprimé : foulard, torchon ou décoration.",
+    "ou": "Boutiques de souvenirs, Hands"
+   },
+   {
+    "nom": "Parapluie compact",
+    "texte": "Ultra-léger, bien pratique en juin.",
+    "ou": "Loft, Hands, konbini"
+   },
+   {
+    "nom": "Accessoires de bento",
+    "texte": "Boîtes, pics, moules à riz rigolos.",
+    "ou": "Daiso, 3COINS, Loft"
+   }
+  ],
+  "magasins": [
+   {
+    "nom": "Parco",
+    "texte": "Mode, anime et pop culture, boutiques de personnages et collaborations.",
+    "quartiers": "Shibuya, Ikebukuro"
+   },
+   {
+    "nom": "Loft",
+    "texte": "Papeterie, cadeaux, objets de maison et cosmétiques.",
+    "quartiers": "Shibuya, Ginza, et dans la plupart des villes"
+   },
+   {
+    "nom": "Hands (ex-Tokyu Hands)",
+    "texte": "Accessoires de voyage, bricolage, gadgets pratiques.",
+    "quartiers": "Shinjuku, Shibuya, Osaka (Shinsaibashi)"
+   },
+   {
+    "nom": "Matsumoto Kiyoshi",
+    "texte": "Pharmacie et cosmétiques, souvent en détaxe.",
+    "quartiers": "Partout (Shibuya, Shinjuku, Dotonbori…)"
+   },
+   {
+    "nom": "Don Quijote (« Donki »)",
+    "texte": "Tout pour pas cher : snacks, cosmétiques, souvenirs ; ouvert tard le soir.",
+    "quartiers": "Shinjuku, Shibuya, Dotonbori…"
+   },
+   {
+    "nom": "Bic Camera / Yodobashi",
+    "texte": "Électronique, appareils photo, jeux, montres ; détaxe.",
+    "quartiers": "Yurakucho, Shinjuku, Akihabara, Umeda (Osaka)"
+   },
+   {
+    "nom": "Shibuya 109",
+    "texte": "Mode jeune et tendances.",
+    "quartiers": "Shibuya"
+   },
+   {
+    "nom": "Book Off",
+    "texte": "Livres, mangas, CD et jeux d'occasion à petits prix.",
+    "quartiers": "Koenji, Akihabara, et partout"
+   }
+  ],
+  "astuces": [
+   "Détaxe (tax-free, 免税) : à partir de 5 000 yens d'achats dans un même magasin le même jour, sur présentation du passeport. Les règles changent : vérifier sur place (remboursement possible à l'aéroport).",
+   "Éditions limitées (personnages, saisons, régions) : les acheter tout de suite, elles ne seront peut-être plus là au retour.",
+   "Garder de la place dans les valises… ou faire envoyer une valise de souvenirs à l'aéroport (Hands-Free).",
+   "Couteaux et liquides en soute uniquement."
+  ]
  }
 }

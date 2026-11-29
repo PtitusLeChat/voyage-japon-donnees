@@ -701,6 +701,7 @@ for _a in acts:
         _a["guide"] = {k:v for k,v in G.GUIDES[_a["id"]].items() if k!="dureeH"}
         if "dureeH" in G.GUIDES[_a["id"]]: _a["dureeH"] = G.GUIDES[_a["id"]]["dureeH"]
     if _a["id"] in G.SAISON: _a["saison"] = G.SAISON[_a["id"]]
+    if _a["id"] in G.ACCES_ACT: _a["acces"] = {"duree":G.ACCES_ACT[_a["id"]][0],"texte":G.ACCES_ACT[_a["id"]][1]}
 import photos as PH
 _vn={v["id"]:v["nom"] for v in villes}
 for _a in acts:
@@ -715,6 +716,7 @@ assert set(PH.COMMONS) <= _ida and PH.COMMONS_DABORD <= set(PH.COMMONS), (set(PH
 for v in villes:
     v["commons"] = PH.COMMONS_VILLES.get(v["id"]) or (v["nom"].split(" (")[0] + " Japan")
 assert set(G.LOGER) <= ids
+assert set(G.ACCES_ACT) <= _ida, set(G.ACCES_ACT) - _ida
 assert set(G.SAISON) <= _ida, set(G.SAISON) - _ida
 assert all(a["id"] in ACCROCHES for a in acts if a["id"] in {x[0] for x in G.NA})
 
@@ -722,9 +724,12 @@ assert all(a["id"] in ACCROCHES for a in acts if a["id"] in {x[0] for x in G.NA}
 # Version, date de vérification et journal des changements (affiché dans l'appli : « Informations mises à jour »)
 # À chaque publication : incrémenter VERSION, mettre VERIFIE à la date du jour, ajouter une entrée à CHANGEMENTS.
 # ---------------------------------------------------------------------------
-VERSION = 23
+VERSION = 24
 VERIFIE = "2026-11-29"
 CHANGEMENTS = [
+ {"version":24,"date":"2026-11-29","textes":[
+   "Planning : accès aux sites éloignés du centre affiché dans les horaires (parc Ghibli, Universal Studios, Disney, musée Ghibli, Kurama…).",
+ ]},
  {"version":23,"date":"2026-11-29","textes":[
    "Villes ajoutées à la main regroupées avec la ville officielle du même nom (ex. « Naoshima-damu » → Naoshima).",
    "Photos : nouvelle source (Openverse) pour les lieux sans photo sur Wikipédia ni Commons.",

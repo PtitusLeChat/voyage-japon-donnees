@@ -1,7 +1,14 @@
 {
- "version": 23,
+ "version": 24,
  "verifie": "2026-11-29",
  "changements": [
+  {
+   "version": 24,
+   "date": "2026-11-29",
+   "textes": [
+    "Planning : accès aux sites éloignés du centre affiché dans les horaires (parc Ghibli, Universal Studios, Disney, musée Ghibli, Kurama…)."
+   ]
+  },
   {
    "version": 23,
    "date": "2026-11-29",
@@ -633,6 +640,10 @@
    "resume": "Un des plus grands aquariums du monde, avec un requin-baleine.",
    "photo": "Kaiyukan",
    "groupe": "osaka-baie",
+   "acces": {
+    "duree": 0.4,
+    "texte": "Métro Chuo jusqu'à Osakako, puis 5 min à pied."
+   },
    "photoEn": "Osaka Aquarium Kaiyukan",
    "commons": "Osaka Aquarium Kaiyukan"
   },
@@ -658,6 +669,10 @@
    },
    "resume": "Parc d'attractions avec Super Nintendo World.",
    "photo": "Universal Studios Japan",
+   "acces": {
+    "duree": 0.5,
+    "texte": "JR Osaka Loop Line jusqu'à Nishikujo, puis JR Yumesaki Line jusqu'à Universal City (~15 min)."
+   },
    "photoEn": "Universal Studios Japan",
    "commons": "Universal Studios Japan Osaka"
   },
@@ -737,6 +752,10 @@
    "conseil": "À 30 min du centre ; certains ateliers se réservent.",
    "resume": "Créer et décorer son propre pot de nouilles.",
    "photo": "Musée des nouilles instantanées Momofuku Andō",
+   "acces": {
+    "duree": 0.5,
+    "texte": "Hankyu Takarazuka Line depuis Umeda jusqu'à Ikeda (~25 min), puis 5 min à pied."
+   },
    "photoEn": "Momofuku Ando Instant Ramen Museum",
    "commons": "Momofuku Ando Instant Ramen Museum Osaka"
   },
@@ -865,6 +884,10 @@
     ],
     "enfant": "Avec une enfant de 11 ans : viser le carrefour Yotsutsuji (vue + pause), puis décider ensemble de continuer vers le sommet (environ 45 min de plus aller-retour)."
    },
+   "acces": {
+    "duree": 0.25,
+    "texte": "JR Nara Line depuis la gare de Kyoto jusqu'à Inari (~5 min), l'entrée est en face."
+   },
    "photoEn": "Fushimi Inari-taisha",
    "commons": "Fushimi Inari-taisha Kyoto"
   },
@@ -885,6 +908,10 @@
    "resume": "Pavillon recouvert de feuille d'or au bord d'un étang.",
    "photo": "Kinkaku-ji",
    "groupe": "kyoto-nord-ouest",
+   "acces": {
+    "duree": 0.6,
+    "texte": "Bus 101 ou 205 depuis la gare de Kyoto (~40 min), ou métro jusqu'à Kitaoji puis taxi."
+   },
    "photoEn": "Kinkaku-ji",
    "commons": "Kinkaku-ji Kyoto"
   },
@@ -905,6 +932,10 @@
    "resume": "Forêt de bambous, pont Togetsukyo et temple Tenryu-ji.",
    "photo": "Arashiyama",
    "groupe": "arashiyama",
+   "acces": {
+    "duree": 0.5,
+    "texte": "JR Sagano Line depuis la gare de Kyoto jusqu'à Saga-Arashiyama (~15 min)."
+   },
    "photoEn": "Arashiyama",
    "commons": "Arashiyama Kyoto"
   },
@@ -1066,6 +1097,10 @@
    "resume": "Shinkansen, locomotives à vapeur et simulateurs.",
    "photo": "Musée ferroviaire de Kyoto",
    "groupe": "kyoto-sud",
+   "acces": {
+    "duree": 0.25,
+    "texte": "15 min à pied depuis la gare de Kyoto, ou bus 86/88."
+   },
    "photoEn": "Kyoto Railway Museum",
    "commons": "Kyoto Railway Museum"
   },
@@ -1106,6 +1141,10 @@
    "resume": "Décors de films d'époque, spectacles de ninjas et samouraïs.",
    "photo": "Toei Kyoto Studio Park",
    "groupe": "arashiyama",
+   "acces": {
+    "duree": 0.4,
+    "texte": "JR Sagano Line jusqu'à Uzumasa (~10 min), puis 5 min à pied."
+   },
    "photoEn": "Toei Kyoto Studio Park",
    "commons": "Toei Kyoto Studio Park"
   },
@@ -1758,6 +1797,10 @@
    "photo": "Pagode Chūreitō",
    "groupe": "fuji-est",
    "saison": "Juin = saison des pluies (tsuyu) : le Fuji est souvent caché par les nuages. Regarder la météo et les webcams la veille, et garder une solution de repli.",
+   "acces": {
+    "duree": 0.3,
+    "texte": "Fujikyu Line jusqu'à Shimoyoshida, puis 400 marches."
+   },
    "photoEn": "Chūreitō",
    "commons": "Chūreitō Kawaguchiko"
   },
@@ -1798,6 +1841,10 @@
    "conseil": "Vérifier les tailles minimales des attractions.",
    "resume": "Parc aux montagnes russes records.",
    "photo": "Fuji-Q Highland",
+   "acces": {
+    "duree": 0.15,
+    "texte": "Fujikyu Line jusqu'à Fujikyu-Highland (une gare depuis Kawaguchiko)."
+   },
    "photoEn": "Fuji-Q Highland",
    "commons": "Fuji-Q Highland Kawaguchiko"
   },
@@ -2079,6 +2126,10 @@
    "resume": "Musée immersif où l'on marche pieds nus dans l'eau et la lumière.",
    "photo": "teamLab Planets",
    "groupe": "baie",
+   "acces": {
+    "duree": 0.5,
+    "texte": "Métro Yurakucho ou Yurikamome jusqu'à Shin-Toyosu, puis 1 min à pied."
+   },
    "photoEn": "teamLab Planets",
    "commons": "teamLab Planets Tokyo"
   },
@@ -2131,6 +2182,10 @@
    },
    "resume": "L'univers de Miyazaki, court-métrage exclusif.",
    "photo": "Musée Ghibli",
+   "acces": {
+    "duree": 0.75,
+    "texte": "JR Chuo Line depuis Shinjuku jusqu'à Mitaka (~20 min), puis bus jaune du musée (~5 min) ou 15 min à pied le long du canal."
+   },
    "photoEn": "Ghibli Museum",
    "commons": "Ghibli Museum Tokyo"
   },
@@ -2150,6 +2205,10 @@
    "conseil": "Billets datés à réserver.",
    "resume": "Décors et costumes des films (Warner Bros. Studio Tour Tokyo).",
    "photo": "Warner Bros. Studio Tour Tokyo",
+   "acces": {
+    "duree": 0.75,
+    "texte": "Seibu Ikebukuro Line depuis Ikebukuro jusqu'à Toshimaen (~15 min), puis 2 min à pied."
+   },
    "photoEn": "Warner Bros. Studio Tour Tokyo – The Making of Harry Potter",
    "commons": "Warner Bros. Studio Tour Tokyo – The Making of Harry Potter"
   },
@@ -2175,6 +2234,10 @@
    },
    "resume": "Parc Disney unique au monde, très apprécié des familles.",
    "photo": "Tokyo DisneySea",
+   "acces": {
+    "duree": 0.85,
+    "texte": "JR Keiyo Line jusqu'à Maihama, puis Disney Resort Line jusqu'à Tokyo DisneySea Station."
+   },
    "photoEn": "Tokyo DisneySea",
    "commons": "Tokyo DisneySea"
   },
@@ -2200,6 +2263,10 @@
    },
    "resume": "Le parc Disney classique.",
    "photo": "Tokyo Disneyland",
+   "acces": {
+    "duree": 0.75,
+    "texte": "JR Keiyo Line depuis Tokyo jusqu'à Maihama (~15 min, mais quai très loin dans la gare de Tokyo : compter 10 min de marche)."
+   },
    "photoEn": "Tokyo Disneyland",
    "commons": "Tokyo Disneyland"
   },
@@ -2319,6 +2386,10 @@
    "resume": "Île artificielle : Gundam géant, front de mer, centres de loisirs.",
    "photo": "Odaiba",
    "groupe": "baie",
+   "acces": {
+    "duree": 0.5,
+    "texte": "Yurikamome depuis Shimbashi (vue sur le Rainbow Bridge) jusqu'à Odaiba-kaihinkoen."
+   },
    "photoEn": "Odaiba",
    "commons": "Odaiba Tokyo"
   },
@@ -2339,6 +2410,10 @@
    "resume": "Musée des sciences et des robots.",
    "photo": "Miraikan",
    "groupe": "baie",
+   "acces": {
+    "duree": 0.5,
+    "texte": "Yurikamome depuis Shimbashi jusqu'à Telecom Center (~20 min)."
+   },
    "photoEn": "Miraikan",
    "commons": "Miraikan Tokyo"
   },
@@ -2720,6 +2795,10 @@
     ],
     "enfant": "Le parc n'a presque pas de manèges : c'est une visite de décors. À 11 ans, l'enfant ne peut plus jouer dans la ville des enfants (moins de 13 ans : à vérifier) mais adorera la maison de Satsuki et Mei."
    },
+   "acces": {
+    "duree": 0.75,
+    "texte": "Gare de Nagoya → métro Higashiyama jusqu'à Fujigaoka (~25 min), puis Linimo jusqu'à Ai-Chikyuhaku-Kinen-Koen (~13 min) ; entrée à quelques minutes à pied."
+   },
    "photoEn": "Ghibli Park",
    "commons": "Ghibli Park Nagakute"
   },
@@ -2739,6 +2818,10 @@
    "conseil": "Idéal par temps de pluie.",
    "resume": "Musée des trains : Shinkansen, train à sustentation magnétique, simulateurs.",
    "photo": "SCMaglev and Railway Park",
+   "acces": {
+    "duree": 0.5,
+    "texte": "Gare de Nagoya → Aonami Line jusqu'à Kinjo-futo (~25 min)."
+   },
    "photoEn": "SCMaglev and Railway Park",
    "commons": "SCMaglev and Railway Park Nagoya"
   },
@@ -2758,6 +2841,10 @@
    "conseil": "Plutôt pour les moins de 12 ans.",
    "resume": "Parc Lego : attractions et Miniland du Japon en briques.",
    "photo": "Legoland Japan",
+   "acces": {
+    "duree": 0.5,
+    "texte": "Gare de Nagoya → Aonami Line jusqu'à Kinjo-futo (~25 min)."
+   },
    "photoEn": "Legoland Japan Resort",
    "commons": "Legoland Japan Resort Nagoya"
   },
@@ -3425,6 +3512,10 @@
    "resume": "1 200 petites statues rieuses couvertes de mousse, au fond d'Arashiyama.",
    "photo": "Otagi Nenbutsu-ji",
    "groupe": "arashiyama",
+   "acces": {
+    "duree": 0.75,
+    "texte": "JR jusqu'à Saga-Arashiyama, puis bus Kyoto 62/72 jusqu'à Otagi-dera-mae."
+   },
    "photoEn": "Otagi Nenbutsu-ji",
    "commons": "Otagi Nenbutsu-ji Kyoto"
   },
@@ -3504,6 +3595,10 @@
    "resume": "Village de montagne : jardin de mousse et petites statues souriantes.",
    "photo": "Sanzen-in",
    "saison": "Juin : hortensias au Sanzen-in et fraîcheur de la montagne.",
+   "acces": {
+    "duree": 1.0,
+    "texte": "Bus Kyoto 17 depuis la gare de Kyoto (~1 h), arrêt Ohara."
+   },
    "photoEn": "Sanzen-in",
    "commons": "Sanzen-in Ohara moss garden"
   },
@@ -3564,6 +3659,10 @@
    "resume": "Randonnée en forêt entre deux villages de montagne, et repas au-dessus de la rivière.",
    "photo": "Kibune-jinja",
    "saison": "Juin : saison des kawadoko, repas sur des plateformes au-dessus de la rivière à Kibune (en général de mai à septembre) ; réserver, et prévoir un budget repas élevé.",
+   "acces": {
+    "duree": 0.75,
+    "texte": "Keihan jusqu'à Demachiyanagi, puis train Eizan jusqu'à Kibuneguchi ou Kurama (~30 min)."
+   },
    "photoEn": "Kifune Shrine",
    "commons": "Kifune shrine lanterns stairs",
    "commonsDabord": true
@@ -3604,6 +3703,10 @@
    "conseil": "Métro Tozai jusqu'à Daigo.",
    "resume": "Immense temple dans la montagne : pagode du Xe siècle et jardins.",
    "photo": "Daigo-ji",
+   "acces": {
+    "duree": 0.5,
+    "texte": "Métro Tozai jusqu'à Daigo, puis 15 min à pied."
+   },
    "photoEn": "Daigo-ji",
    "commons": "Daigo-ji Kyoto"
   },
@@ -3623,6 +3726,10 @@
    "conseil": "Bus puis montée : prévoir de bonnes chaussures.",
    "resume": "Temple accroché à la montagne avec une vue large sur Kyoto.",
    "photo": "Yoshimine-dera",
+   "acces": {
+    "duree": 1.0,
+    "texte": "Hankyu jusqu'à Higashi-Muko, puis bus 66 jusqu'à Yoshimine-dera (montée à pied)."
+   },
    "photoEn": "Yoshimine-dera",
    "commons": "Yoshimine-dera Kyoto"
   },
@@ -3703,6 +3810,10 @@
    "resume": "Une des plus grandes roues du Japon, à côté de l'aquarium.",
    "photo": "Tempozan Ferris Wheel",
    "groupe": "osaka-baie",
+   "acces": {
+    "duree": 0.4,
+    "texte": "Métro Chuo jusqu'à Osakako, puis 5 min à pied."
+   },
    "photoEn": "Tempozan Ferris Wheel",
    "commons": "Tempozan Ferris Wheel Osaka"
   },
@@ -3922,6 +4033,10 @@
    "conseil": "Escaliers en forêt : bonnes chaussures.",
    "resume": "Temple dans la forêt, cascades et pagode, loin de la foule.",
    "photo": "Mitaki-dera",
+   "acces": {
+    "duree": 0.4,
+    "texte": "JR Kabe Line jusqu'à Mitaki (~10 min), puis 15 min de montée."
+   },
    "photoEn": "Mitaki-dera",
    "commons": "Mitaki-dera Hiroshima"
   },
@@ -4647,6 +4762,10 @@
    "resume": "Voitures du monde entier, de 1880 à aujourd'hui, à Nagakute.",
    "photo": "Toyota Automobile Museum",
    "groupe": "nagakute",
+   "acces": {
+    "duree": 0.75,
+    "texte": "Métro Higashiyama jusqu'à Fujigaoka, puis Linimo jusqu'à Geidai-dori (~5 min à pied)."
+   },
    "photoEn": "Toyota Automobile Museum",
    "commons": "Toyota Automobile Museum Nagoya"
   },

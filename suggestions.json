@@ -1,7 +1,14 @@
 {
- "version": 26,
+ "version": 27,
  "verifie": "2026-11-29",
  "changements": [
+  {
+   "version": 27,
+   "date": "2026-11-29",
+   "textes": [
+    "Fêtes et spectacles : heure de début et durée indiquées ; une fête ajoutée aux envies est placée le bon jour, à la bonne heure, dans le planning."
+   ]
+  },
   {
    "version": 26,
    "date": "2026-11-29",
@@ -7159,7 +7166,9 @@
    "type": "fete",
    "texte": "Rite très ancien pour une bonne récolte : danses, chants et repiquage du riz en costumes traditionnels dans la rizière sacrée du sanctuaire. Spectaculaire et gratuit.",
    "sur": true,
-   "adresse": "住吉大社 大阪市住吉区住吉2-9-89"
+   "adresse": "住吉大社 大阪市住吉区住吉2-9-89",
+   "heure": "13:00",
+   "duree": 2.0
   },
   {
    "id": "yasaka-15juin",
@@ -7171,7 +7180,9 @@
    "type": "fete",
    "texte": "Danses de cour de l'époque Heian présentées vers 10 h sur la scène du sanctuaire, au cœur de Gion.",
    "sur": true,
-   "adresse": "八坂神社 京都市東山区祇園町北側625"
+   "adresse": "八坂神社 京都市東山区祇園町北側625",
+   "heure": "10:00",
+   "duree": 1.5
   },
   {
    "id": "takekiri",
@@ -7183,7 +7194,9 @@
    "type": "fete",
    "texte": "Rituel de plus de 1 000 ans : des moines en tenue de guerriers tranchent de gros bambous figurant des serpents, deux équipes s'affrontent en vitesse. À combiner avec Kibune (dîner au-dessus de la rivière).",
    "sur": true,
-   "adresse": "鞍馬寺 京都市左京区鞍馬本町1074"
+   "adresse": "鞍馬寺 京都市左京区鞍馬本町1074",
+   "heure": "14:00",
+   "duree": 1.5
   },
   {
    "id": "saikusa",
@@ -7195,7 +7208,9 @@
    "type": "fete",
    "texte": "Procession de prêtresses portant des lys sauvages et de jeunes filles en costume ancien, autour d'un petit sanctuaire proche de la gare de Nara. Date fixe chaque année, à vérifier.",
    "sur": true,
-   "adresse": "率川神社 奈良市本子守町18"
+   "adresse": "率川神社 奈良市本子守町18",
+   "heure": "10:30",
+   "duree": 1.5
   },
   {
    "id": "yakata",
@@ -7207,7 +7222,9 @@
    "type": "fete",
    "texte": "Fête de quartier animée avec des centaines de stands de nourriture et de jeux autour du sanctuaire, en soirée. Date fixe chaque année.",
    "sur": true,
-   "adresse": "長壁神社 姫路市立町"
+   "adresse": "長壁神社 姫路市立町",
+   "heure": "18:00",
+   "duree": 2.0
   },
   {
    "id": "sanno",
@@ -7231,7 +7248,9 @@
    "type": "fete",
    "texte": "Le plus lourd mikoshi de Tokyo (4 tonnes) porté de nuit, éclairé de lanternes, avec des stands de rue. Habituellement le 2e week-end de juin : dates 2027 à confirmer.",
    "sur": false,
-   "adresse": "鳥越神社 東京都台東区鳥越2-4-1"
+   "adresse": "鳥越神社 東京都台東区鳥越2-4-1",
+   "heure": "18:00",
+   "duree": 2.0
   },
   {
    "id": "hakone-ajisai",
@@ -7243,7 +7262,9 @@
    "type": "saison",
    "texte": "Le petit train de montagne serpente entre des milliers d'hortensias éclairés le soir. Train spécial de nuit avec places réservées : réserver dès l'ouverture. Dates 2027 à confirmer (2026 : à partir du 13 juin).",
    "sur": false,
-   "adresse": "箱根湯本駅"
+   "adresse": "箱根湯本駅",
+   "heure": "19:00",
+   "duree": 1.5
   },
   {
    "id": "kamakura-ajisai",
@@ -7291,7 +7312,9 @@
    "type": "saison",
    "texte": "Les lucioles dansent au-dessus des ruisseaux à la tombée de la nuit (vers 20 h, soirées chaudes et sans vent). Kibune et le canal du chemin des philosophes sont les plus faciles d'accès.",
    "sur": false,
-   "adresse": ""
+   "adresse": "",
+   "heure": "19:45",
+   "duree": 1.0
   },
   {
    "id": "iris-tokyo",
@@ -7315,7 +7338,9 @@
    "type": "spectacle",
    "texte": "Tradition de 1 300 ans : de nuit, des pêcheurs en costume guident des cormorans à la lueur de feux, vus depuis des bateaux. Réservation conseillée.",
    "sur": true,
-   "adresse": "長良川鵜飼 岐阜市湊町"
+   "adresse": "長良川鵜飼 岐阜市湊町",
+   "heure": "18:30",
+   "duree": 2.5
   },
   {
    "id": "kawadoko",
@@ -7327,7 +7352,9 @@
    "type": "saison",
    "texte": "Les restaurants installent des plateformes au-dessus de la rivière : on mange au frais, les pieds presque dans l'eau. Réserver.",
    "sur": true,
-   "adresse": ""
+   "adresse": "",
+   "heure": "18:30",
+   "duree": 2.0
   },
   {
    "id": "pas-de-sumo",

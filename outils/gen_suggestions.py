@@ -347,6 +347,14 @@ EVENEMENTS = [
    "Les grands tournois ont lieu en mai (Tokyo) et en juillet (Nagoya) : pendant votre séjour, privilégiez une visite de séance d'entraînement (asa-geiko) ou une expérience sumo.",True),
 ]
 for e in EVENEMENTS: assert e["ville"] in ids, e["id"]
+# Heure de début (heure du Japon) et durée à prévoir, reprises par le planning quand l'événement est ajouté aux envies
+EVT_HORAIRES = {
+ "sumiyoshi-otaue":("13:00",2.0), "yasaka-15juin":("10:00",1.5), "takekiri":("14:00",1.5), "saikusa":("10:30",1.5),
+ "yakata":("18:00",2.0), "torigoe":("18:00",2.0), "hakone-ajisai":("19:00",1.5), "hotaru":("19:45",1.0),
+ "ukai-nagara":("18:30",2.5), "kawadoko":("18:30",2.0),
+}
+for e in EVENEMENTS:
+    if e["id"] in EVT_HORAIRES: e["heure"], e["duree"] = EVT_HORAIRES[e["id"]]
 
 
 # ---------------------------------------------------------------------------
@@ -724,9 +732,12 @@ assert all(a["id"] in ACCROCHES for a in acts if a["id"] in {x[0] for x in G.NA}
 # Version, date de vérification et journal des changements (affiché dans l'appli : « Informations mises à jour »)
 # À chaque publication : incrémenter VERSION, mettre VERIFIE à la date du jour, ajouter une entrée à CHANGEMENTS.
 # ---------------------------------------------------------------------------
-VERSION = 26
+VERSION = 27
 VERIFIE = "2026-11-29"
 CHANGEMENTS = [
+ {"version":27,"date":"2026-11-29","textes":[
+   "Fêtes et spectacles : heure de début et durée indiquées ; une fête ajoutée aux envies est placée le bon jour, à la bonne heure, dans le planning.",
+ ]},
  {"version":26,"date":"2026-11-29","textes":[
    "Souvenirs & achats réunis avec Manger & sortir, avec les adresses des grands magasins (Tokyo, Osaka, Kyoto, Nagoya) à ouvrir dans Google Maps.",
  ]},

@@ -699,6 +699,7 @@ for _a in acts:
         _a["guide"] = {k:v for k,v in G.GUIDES[_a["id"]].items() if k!="dureeH"}
         if "dureeH" in G.GUIDES[_a["id"]]: _a["dureeH"] = G.GUIDES[_a["id"]]["dureeH"]
     if _a["id"] in G.SAISON: _a["saison"] = G.SAISON[_a["id"]]
+assert set(G.LOGER) <= ids
 assert set(G.SAISON) <= _ida, set(G.SAISON) - _ida
 assert all(a["id"] in ACCROCHES for a in acts if a["id"] in {x[0] for x in G.NA})
 
@@ -706,9 +707,14 @@ assert all(a["id"] in ACCROCHES for a in acts if a["id"] in {x[0] for x in G.NA}
 # Version, date de vérification et journal des changements (affiché dans l'appli : « Informations mises à jour »)
 # À chaque publication : incrémenter VERSION, mettre VERIFIE à la date du jour, ajouter une entrée à CHANGEMENTS.
 # ---------------------------------------------------------------------------
-VERSION = 20
+VERSION = 21
 VERIFIE = "2026-11-29"
 CHANGEMENTS = [
+ {"version":21,"date":"2026-11-29","textes":[
+   "Kyoto loin des foules : 11 nouvelles envies (Otagi Nenbutsu-ji, Ohara, Kurama et Kibune avec ses repas au-dessus de la rivière en juin, Daigo-ji…).",
+   "Hôtels : quartiers conseillés pour loger en famille à Tokyo, Kyoto, Osaka, Hiroshima et Nagoya.",
+   "Guide de Fushimi Inari complété (repères sur place, descente).",
+ ]},
  {"version":20,"date":"2026-11-29","textes":[
    "69 nouvelles envies (Kyoto, Nara, Osaka, Tokyo, Kamakura, Nagoya, Fuji…) dont des onsen : Arima, Kinosaki et un bain face au Fuji ; trois lieux de plus à Naoshima.",
    "Nouvelles destinations : Kinosaki Onsen, Arima Onsen, l'île aux lapins d'Okunoshima, Magome–Tsumago et Omiya (musée du train).",
@@ -754,4 +760,4 @@ CHANGEMENTS = [
 ]
 import os, sys
 SORTIE = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
-json.dump({"version":VERSION,"verifie":VERIFIE,"changements":CHANGEMENTS,"villes":villes,"activites":acts,"routes":routes,"aeroports":AEROPORTS,"lieux":lieux,"escales":ESCALES,"arrivees":ARRIVEES,"troncons":TRONCONS,"evenements":EVENEMENTS,"climat_juin":CLIMAT_JUIN,"urgences":URGENCES,"coutumes":COUTUMES,"escalators":{"villes":ESCALATORS,"textes":ESCALATORS_TEXTES,"general":ESCALATORS_GENERAL},"heures_pointe":HEURES_POINTE,"plans":PLANS,"bagages":BAGAGES,"tampons":TAMPONS,"souvenirs":G.SOUVENIRS},open(os.path.join(SORTIE,"suggestions.json"),"w"),ensure_ascii=False,indent=1)
+json.dump({"version":VERSION,"verifie":VERIFIE,"changements":CHANGEMENTS,"villes":villes,"activites":acts,"routes":routes,"aeroports":AEROPORTS,"lieux":lieux,"escales":ESCALES,"arrivees":ARRIVEES,"troncons":TRONCONS,"evenements":EVENEMENTS,"climat_juin":CLIMAT_JUIN,"urgences":URGENCES,"coutumes":COUTUMES,"escalators":{"villes":ESCALATORS,"textes":ESCALATORS_TEXTES,"general":ESCALATORS_GENERAL},"heures_pointe":HEURES_POINTE,"plans":PLANS,"bagages":BAGAGES,"tampons":TAMPONS,"souvenirs":G.SOUVENIRS,"loger":G.LOGER},open(os.path.join(SORTIE,"suggestions.json"),"w"),ensure_ascii=False,indent=1)

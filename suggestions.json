@@ -1,7 +1,16 @@
 {
- "version": 20,
+ "version": 21,
  "verifie": "2026-11-29",
  "changements": [
+  {
+   "version": 21,
+   "date": "2026-11-29",
+   "textes": [
+    "Kyoto loin des foules : 11 nouvelles envies (Otagi Nenbutsu-ji, Ohara, Kurama et Kibune avec ses repas au-dessus de la rivière en juin, Daigo-ji…).",
+    "Hôtels : quartiers conseillés pour loger en famille à Tokyo, Kyoto, Osaka, Hiroshima et Nagoya.",
+    "Guide de Fushimi Inari complété (repères sur place, descente)."
+   ]
+  },
   {
    "version": 20,
    "date": "2026-11-29",
@@ -788,7 +797,9 @@
      "Venir avant 8 h ou en fin d'après-midi : les tunnels de torii sont alors presque vides.",
      "Rester sur les chemins et ne pas bloquer les passages étroits pour une photo.",
      "Ne pas manger en marchant ; pauses dans les salons de thé du parcours.",
-     "En juin, prévoir de l'eau et un anti-moustique : la montée est humide."
+     "En juin, prévoir de l'eau et un anti-moustique : la montée est humide.",
+     "Sur place, des plans indiquent à chaque carrefour le temps jusqu'au sommet : s'y fier plutôt qu'aux cartes illustrées trouvées en ligne, souvent inexactes.",
+     "Descente : revenir par le même chemin ou par les sentiers moins fréquentés depuis Yotsutsuji."
     ],
     "enfant": "Avec une enfant de 11 ans : viser le carrefour Yotsutsuji (vue + pause), puis décider ensemble de continuer vers le sommet (environ 45 min de plus aller-retour)."
    }
@@ -3118,6 +3129,201 @@
    "resume": "Balade à vélo sur les berges de la rivière, du centre vers le nord.",
    "photo": "Kamo River",
    "groupe": "kyoto-centre"
+  },
+  {
+   "id": "kyoto-otagi",
+   "villeId": "kyoto",
+   "titre": "Otagi Nenbutsu-ji",
+   "description": "Plus de 1 200 statues de disciples sculptées par des visiteurs, chacune avec sa grimace, son sourire ou son instrument de musique, couvertes de mousse : on cherche sa préférée. Un des temples les plus joyeux du Japon.",
+   "categorie": "TEMPLE",
+   "dureeH": 1,
+   "enfant": true,
+   "interieur": false,
+   "lat": 35.0278,
+   "lon": 135.664,
+   "reservation": false,
+   "tampon": true,
+   "conseil": "Bus depuis Arashiyama ; à combiner avec Adashino.",
+   "resume": "1 200 petites statues rieuses couvertes de mousse, au fond d'Arashiyama.",
+   "photo": "Otagi Nenbutsu-ji",
+   "groupe": "arashiyama"
+  },
+  {
+   "id": "kyoto-adashino",
+   "villeId": "kyoto",
+   "titre": "Adashino Nenbutsu-ji",
+   "description": "Des milliers de petites statues de pierre alignées en mémoire des défunts, puis un court chemin dans une bambouseraie presque déserte, au bout d'Arashiyama.",
+   "categorie": "TEMPLE",
+   "dureeH": 0.75,
+   "enfant": true,
+   "interieur": false,
+   "lat": 35.0262,
+   "lon": 135.6693,
+   "reservation": false,
+   "tampon": true,
+   "conseil": "Calme, avec sa propre petite bambouseraie.",
+   "resume": "Champ de 8 000 statues de pierre et petit sentier de bambous.",
+   "photo": "Adashino Nenbutsu-ji",
+   "groupe": "arashiyama"
+  },
+  {
+   "id": "kyoto-kamigamo",
+   "villeId": "kyoto",
+   "titre": "Sanctuaire Kamigamo",
+   "description": "Un sanctuaire très ancien au nord de Kyoto, avec ses deux cônes de sable blanc devant le pavillon et ses ruisseaux traversés de petits ponts.",
+   "categorie": "TEMPLE",
+   "dureeH": 1,
+   "enfant": true,
+   "interieur": false,
+   "lat": 35.0601,
+   "lon": 135.7525,
+   "reservation": false,
+   "tampon": true,
+   "conseil": "",
+   "resume": "Un des plus anciens sanctuaires de Kyoto, cônes de sable sacrés et ruisseau.",
+   "photo": "Kamigamo-jinja"
+  },
+  {
+   "id": "kyoto-shorenin",
+   "villeId": "kyoto",
+   "titre": "Shoren-in",
+   "description": "Un temple lié à la famille impériale, aux salles ouvertes sur des jardins de mousse et un étang, avec des camphriers géants à l'entrée. Le calme à deux pas de Gion.",
+   "categorie": "TEMPLE",
+   "dureeH": 1,
+   "enfant": false,
+   "interieur": false,
+   "lat": 35.008,
+   "lon": 135.783,
+   "reservation": false,
+   "tampon": true,
+   "conseil": "On s'assoit sur le plancher face au jardin, thé possible.",
+   "resume": "Temple paisible aux jardins de mousse, près de Gion mais presque sans foule.",
+   "photo": "Shōren-in",
+   "groupe": "kyoto-est"
+  },
+  {
+   "id": "kyoto-ohara",
+   "villeId": "kyoto",
+   "titre": "Ohara et le Sanzen-in",
+   "description": "Un village dans les montagnes au nord de Kyoto : le Sanzen-in et son jardin de mousse où dorment de petites statues de Jizo, puis d'autres temples tranquilles et des pickles du village.",
+   "categorie": "TEMPLE",
+   "dureeH": 4,
+   "enfant": true,
+   "interieur": false,
+   "lat": 35.1197,
+   "lon": 135.8343,
+   "reservation": false,
+   "tampon": true,
+   "conseil": "Bus Kyoto Bus depuis la gare de Kyoto (~1 h) ; plus frais qu'en ville.",
+   "resume": "Village de montagne : jardin de mousse et petites statues souriantes.",
+   "photo": "Sanzen-in",
+   "saison": "Juin : hortensias au Sanzen-in et fraîcheur de la montagne."
+  },
+  {
+   "id": "kyoto-murinan",
+   "villeId": "kyoto",
+   "titre": "Jardin Murin-an",
+   "description": "Un jardin de villa où l'eau d'un ruisseau serpente sur la pelouse et où les collines de Higashiyama semblent faire partie du décor. Thé possible dans le pavillon.",
+   "categorie": "NATURE",
+   "dureeH": 0.75,
+   "enfant": false,
+   "interieur": false,
+   "lat": 35.011,
+   "lon": 135.7885,
+   "reservation": false,
+   "tampon": false,
+   "conseil": "",
+   "resume": "Petit jardin avec ruisseau et vue empruntée sur les collines, près du sanctuaire Heian.",
+   "photo": "Murin-an",
+   "groupe": "kyoto-nord-est"
+  },
+  {
+   "id": "kyoto-ninnaji",
+   "villeId": "kyoto",
+   "titre": "Ninna-ji",
+   "description": "Ancienne résidence d'empereurs devenus moines : grande porte de bois, pagode à cinq étages et palais aux couloirs ouverts sur des jardins de sable et d'étang.",
+   "categorie": "TEMPLE",
+   "dureeH": 1,
+   "enfant": true,
+   "interieur": false,
+   "lat": 35.031,
+   "lon": 135.7135,
+   "reservation": false,
+   "tampon": true,
+   "conseil": "À 10 min à pied de Ryoan-ji.",
+   "resume": "Ancien temple impérial : grande porte, pagode et palais aux jardins.",
+   "photo": "Ninna-ji",
+   "groupe": "kyoto-nord-ouest"
+  },
+  {
+   "id": "kyoto-kurama-kibune",
+   "villeId": "kyoto",
+   "titre": "Kurama et Kibune",
+   "description": "Un petit train monte dans la forêt jusqu'à Kurama ; un sentier à travers les cèdres et les racines mène au temple puis redescend vers Kibune, son sanctuaire aux lanternes rouges et ses restaurants au-dessus de la rivière, bien au frais en été.",
+   "categorie": "NATURE",
+   "dureeH": 5,
+   "enfant": true,
+   "interieur": false,
+   "lat": 35.121,
+   "lon": 135.763,
+   "reservation": false,
+   "tampon": true,
+   "conseil": "Train Eizan depuis Demachiyanagi (~30 min). En juin : kawadoko, repas sur des plateformes au-dessus de la rivière (à réserver).",
+   "resume": "Randonnée en forêt entre deux villages de montagne, et repas au-dessus de la rivière.",
+   "photo": "Kibune-jinja",
+   "saison": "Juin : saison des kawadoko, repas sur des plateformes au-dessus de la rivière à Kibune (en général de mai à septembre) ; réserver, et prévoir un budget repas élevé."
+  },
+  {
+   "id": "kyoto-kenninji",
+   "villeId": "kyoto",
+   "titre": "Kennin-ji",
+   "description": "Le plus ancien temple zen de Kyoto, en plein Gion : deux dragons immenses peints au plafond du hall, des paravents célèbres et des jardins de sable apaisants.",
+   "categorie": "TEMPLE",
+   "dureeH": 1,
+   "enfant": true,
+   "interieur": true,
+   "lat": 35.0005,
+   "lon": 135.7735,
+   "reservation": false,
+   "tampon": true,
+   "conseil": "Au cœur de Gion, souvent calme.",
+   "resume": "Le plus ancien temple zen de Kyoto, deux dragons géants peints au plafond.",
+   "photo": "Kennin-ji",
+   "groupe": "kyoto-est"
+  },
+  {
+   "id": "kyoto-daigoji",
+   "villeId": "kyoto",
+   "titre": "Daigo-ji",
+   "description": "Un temple qui s'étend sur toute une montagne au sud-est de Kyoto : la plus ancienne construction de la ville, une pagode de 951, et le jardin Sanbo-in.",
+   "categorie": "TEMPLE",
+   "dureeH": 2,
+   "enfant": true,
+   "interieur": false,
+   "lat": 34.9511,
+   "lon": 135.8197,
+   "reservation": false,
+   "tampon": true,
+   "conseil": "Métro Tozai jusqu'à Daigo.",
+   "resume": "Immense temple dans la montagne : pagode du Xe siècle et jardins.",
+   "photo": "Daigo-ji"
+  },
+  {
+   "id": "kyoto-yoshimine",
+   "villeId": "kyoto",
+   "titre": "Yoshimine-dera",
+   "description": "Un temple étagé sur les pentes de l'ouest de Kyoto, avec un pin taillé à l'horizontale long de plusieurs dizaines de mètres et une vue panoramique sur la ville.",
+   "categorie": "TEMPLE",
+   "dureeH": 1.5,
+   "enfant": false,
+   "interieur": false,
+   "lat": 34.939,
+   "lon": 135.6505,
+   "reservation": false,
+   "tampon": true,
+   "conseil": "Bus puis montée : prévoir de bonnes chaussures.",
+   "resume": "Temple accroché à la montagne avec une vue large sur Kyoto.",
+   "photo": "Yoshimine-dera"
   },
   {
    "id": "nara-kofukuji",
@@ -7184,6 +7390,22 @@
     "site",
     "Goshuin au sanctuaire Hikawa et au temple Kita-in ; tampon à l'office de tourisme de la gare de Kawagoe."
    ],
+   "kyoto-otagi": [
+    "goshuin",
+    "Goshuin au bureau près de l'entrée."
+   ],
+   "kyoto-ohara": [
+    "goshuin",
+    "Goshuin au Sanzen-in (bureau sur le parcours) et dans les autres temples d'Ohara."
+   ],
+   "kyoto-kurama-kibune": [
+    "goshuin",
+    "Goshuin au temple de Kurama et au sanctuaire Kibune (bureau près du pavillon principal) ; tampons dans les gares Eizan."
+   ],
+   "kyoto-daigoji": [
+    "goshuin",
+    "Plusieurs goshuin (Sanbo-in, temple du bas, Kami-Daigo) : bureaux sur le parcours."
+   ],
    "kyoto-sanjusangendo": [
     "goshuin",
     "Goshuin au bureau à la sortie du grand hall."
@@ -7479,6 +7701,98 @@
    "Éditions limitées (personnages, saisons, régions) : les acheter tout de suite, elles ne seront peut-être plus là au retour.",
    "Garder de la place dans les valises… ou faire envoyer une valise de souvenirs à l'aéroport (Hands-Free).",
    "Couteaux et liquides en soute uniquement."
+  ]
+ },
+ "loger": {
+  "tokyo": [
+   {
+    "nom": "Gare de Tokyo / Ginza",
+    "pour": "Idéal pour les Shinkansen et l'arrivée de Haneda, rues larges et calmes le soir.",
+    "attention": "Hôtels plus chers ; peu animé le dimanche soir dans le quartier d'affaires."
+   },
+   {
+    "nom": "Ueno",
+    "pour": "Bon rapport qualité-prix, parc et musées, accès direct à Narita (Skyliner) et aux Shinkansen.",
+    "attention": "Quelques rues de bars autour de la gare."
+   },
+   {
+    "nom": "Asakusa",
+    "pour": "Ambiance traditionnelle, Senso-ji à pied, ryokan familiaux.",
+    "attention": "Un peu excentré à l'ouest (Shibuya, Shinjuku ~35-40 min)."
+   },
+   {
+    "nom": "Shinjuku",
+    "pour": "Énorme gare, tout à proximité, départs vers le Fuji et Hakone.",
+    "attention": "Très fréquenté ; éviter Kabukicho, préférer le côté sud ou ouest de la gare."
+   },
+   {
+    "nom": "Shibuya",
+    "pour": "Vivant, proche de Harajuku et des boutiques.",
+    "attention": "Bruyant et dense le soir ; chambres petites."
+   },
+   {
+    "nom": "Yanaka / Nakameguro / Kagurazaka",
+    "pour": "Quartiers calmes et charmants pour vivre comme les habitants.",
+    "attention": "Moins d'hôtels, correspondances plus nombreuses."
+   }
+  ],
+  "kyoto": [
+   {
+    "nom": "Autour de la gare de Kyoto",
+    "pour": "Pratique avec les valises, Shinkansen, bus et Haruka pour Kansai.",
+    "attention": "Moins de charme le soir."
+   },
+   {
+    "nom": "Shijo / Kawaramachi",
+    "pour": "Centre animé, Nishiki et Gion à pied, nombreux restaurants.",
+    "attention": "Bus souvent bondés aux heures de pointe."
+   },
+   {
+    "nom": "Gion / Higashiyama",
+    "pour": "Ruelles traditionnelles, Kiyomizu et Yasaka à pied tôt le matin.",
+    "attention": "Plus cher ; loin des gares (taxi pour les valises)."
+   }
+  ],
+  "osaka": [
+   {
+    "nom": "Namba / Shinsaibashi",
+    "pour": "Dotonbori et la vie nocturne à pied, train direct pour Kansai et Nara.",
+    "attention": "Animé tard le soir."
+   },
+   {
+    "nom": "Umeda",
+    "pour": "Grande gare, trains vers Kyoto, Kobe et USJ, grands magasins.",
+    "attention": "Gare immense, difficile à s'y retrouver au début."
+   },
+   {
+    "nom": "Shin-Osaka",
+    "pour": "Shinkansen sur place : utile pour une seule nuit ou un départ tôt.",
+    "attention": "Peu d'intérêt le soir."
+   }
+  ],
+  "hiroshima": [
+   {
+    "nom": "Autour de la gare",
+    "pour": "Shinkansen et train pour Miyajima.",
+    "attention": "Le parc de la Paix est à 15-20 min en tram."
+   },
+   {
+    "nom": "Hondori / parc de la Paix",
+    "pour": "Centre piéton, okonomiyaki et mémorial à pied.",
+    "attention": "Valises : tram ou taxi depuis la gare."
+   }
+  ],
+  "nagoya": [
+   {
+    "nom": "Gare de Nagoya",
+    "pour": "Shinkansen, métro pour le parc Ghibli, train pour le Nakasendo.",
+    "attention": "Quartier d'affaires."
+   },
+   {
+    "nom": "Sakae",
+    "pour": "Centre animé, Oasis 21, restaurants.",
+    "attention": "Métro depuis la gare (~5 min)."
+   }
   ]
  }
 }

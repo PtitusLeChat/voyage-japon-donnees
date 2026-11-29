@@ -706,11 +706,11 @@ assert all(a["id"] in ACCROCHES for a in acts if a["id"] in {x[0] for x in G.NA}
 # Version, date de vérification et journal des changements (affiché dans l'appli : « Informations mises à jour »)
 # À chaque publication : incrémenter VERSION, mettre VERIFIE à la date du jour, ajouter une entrée à CHANGEMENTS.
 # ---------------------------------------------------------------------------
-VERSION = 19
+VERSION = 20
 VERIFIE = "2026-11-29"
 CHANGEMENTS = [
- {"version":19,"date":"2026-11-29","textes":[
-   "66 nouvelles envies (Kyoto, Nara, Osaka, Tokyo, Kamakura, Nagoya, Fuji…) dont des onsen : Arima, Kinosaki et un bain face au Fuji.",
+ {"version":20,"date":"2026-11-29","textes":[
+   "69 nouvelles envies (Kyoto, Nara, Osaka, Tokyo, Kamakura, Nagoya, Fuji…) dont des onsen : Arima, Kinosaki et un bain face au Fuji ; trois lieux de plus à Naoshima.",
    "Nouvelles destinations : Kinosaki Onsen, Arima Onsen, l'île aux lapins d'Okunoshima, Magome–Tsumago et Omiya (musée du train).",
    "Guides de visite pas à pas : Fushimi Inari, Nara en une journée, Asakusa, Harajuku, Kamakura et le parc Ghibli.",
    "Journées à thème : les visites proches sont regroupées le même jour.",

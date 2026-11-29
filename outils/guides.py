@@ -108,12 +108,19 @@ NA = [
 ("omiya-railway","omiya","Musée du chemin de fer","Plus de 30 trains réels, simulateurs et grande maquette.","MUSEE",3,True,True,35.9214,139.6175,False,False,"Simulateurs très demandés : tirage au sort sur place le matin."),
 ("omiya-bonsai","omiya","Musée d'art du bonsaï","Bonsaïs centenaires et village du bonsaï voisin.","MUSEE",1,False,True,35.9300,139.6310,False,False,""),
 ("omiya-hikawa","omiya","Sanctuaire Hikawa d'Omiya","Grand sanctuaire au bout d'une allée de 2 km bordée d'arbres.","TEMPLE",1,True,False,35.9163,139.6300,False,True,""),
+# Naoshima (compléments)
+("naoshima-ando","naoshima","Musée Ando","Petite maison traditionnelle qui cache un intérieur en béton signé Tadao Ando.","MUSEE",0.75,False,True,34.4590,133.9960,False,False,"À combiner avec l'Art House Project de Honmura."),
+("naoshima-jardin","naoshima","Sculptures en plein air de Benesse","Œuvres posées sur la plage et dans les jardins, face à la mer intérieure.","MUSEE",1.5,True,False,34.4440,133.9930,False,False,"Gratuit en extérieur ; bus ou vélo depuis le port."),
+("naoshima-haisha","naoshima","Haisha (Art House Project)","Ancien cabinet de dentiste transformé en collage géant par Shinro Ohtake.","MUSEE",0.5,True,True,34.4605,133.9965,False,False,"Billet Art House Project (plusieurs maisons)."),
 # Kinosaki
 ("kinosaki-bains","kinosaki","Tournée des 7 bains de Kinosaki","En yukata et geta, d'un bain public à l'autre le long du canal.","EXPERIENCE",3,True,True,35.6261,134.8114,False,True,"Pass gratuit pour les clients des ryokan ; bains séparés hommes / femmes."),
 ]
 
 # Descriptions détaillées (fiche) + terme de recherche de la photo (Wikipédia)
 ACCROCHES_NV = {
+ "naoshima-ando":("Une maison de bois centenaire de Honmura, et derrière la façade, un espace circulaire en béton éclairé par le ciel : l'architecte Tadao Ando résumé en une pièce.","Ando Museum"),
+ "naoshima-jardin":("Des sculptures colorées (dont celles de Niki de Saint Phalle) posées sur le sable et dans l'herbe autour de Benesse House : un musée sans murs, au bord de l'eau.","Benesse Art Site Naoshima"),
+ "naoshima-haisha":("Une ancienne maison de dentiste recouverte de tôles, d'affiches et d'objets récupérés, avec une statue de la Liberté à l'intérieur : surprenant et joyeux.","Art House Project"),
  "kyoto-ryoanji":("Quinze pierres posées sur du gravier blanc ratissé : où que l'on s'assoie, l'une d'elles reste cachée. Un jeu d'observation qui intrigue les enfants, puis un étang et un jardin de mousse.","Ryōan-ji"),
  "kyoto-yasaka":("Le sanctuaire du quartier de Gion, avec sa porte vermillon et son pavillon de danse couvert de lanternes qui s'allument au crépuscule. Il marque le départ des promenades vers Kiyomizu-dera.","Yasaka-jinja"),
  "kyoto-sanjusangendo":("Dans un hall de bois de 120 m de long, 1 001 statues dorées de Kannon alignées en rangs serrés, chacune avec un visage différent, gardées par des divinités impressionnantes.","Sanjūsangen-dō"),

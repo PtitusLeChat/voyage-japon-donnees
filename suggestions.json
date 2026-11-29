@@ -1,12 +1,12 @@
 {
- "version": 19,
+ "version": 20,
  "verifie": "2026-11-29",
  "changements": [
   {
-   "version": 19,
+   "version": 20,
    "date": "2026-11-29",
    "textes": [
-    "66 nouvelles envies (Kyoto, Nara, Osaka, Tokyo, Kamakura, Nagoya, Fuji…) dont des onsen : Arima, Kinosaki et un bain face au Fuji.",
+    "69 nouvelles envies (Kyoto, Nara, Osaka, Tokyo, Kamakura, Nagoya, Fuji…) dont des onsen : Arima, Kinosaki et un bain face au Fuji ; trois lieux de plus à Naoshima.",
     "Nouvelles destinations : Kinosaki Onsen, Arima Onsen, l'île aux lapins d'Okunoshima, Magome–Tsumago et Omiya (musée du train).",
     "Guides de visite pas à pas : Fushimi Inari, Nara en une journée, Asakusa, Harajuku, Kamakura et le parc Ghibli.",
     "Journées à thème : les visites proches sont regroupées le même jour.",
@@ -4111,6 +4111,57 @@
    "resume": "Grand sanctuaire au bout d'une allée de 2 km bordée d'arbres.",
    "photo": "Hikawa Shrine",
    "groupe": "omiya"
+  },
+  {
+   "id": "naoshima-ando",
+   "villeId": "naoshima",
+   "titre": "Musée Ando",
+   "description": "Une maison de bois centenaire de Honmura, et derrière la façade, un espace circulaire en béton éclairé par le ciel : l'architecte Tadao Ando résumé en une pièce.",
+   "categorie": "MUSEE",
+   "dureeH": 0.75,
+   "enfant": false,
+   "interieur": true,
+   "lat": 34.459,
+   "lon": 133.996,
+   "reservation": false,
+   "tampon": false,
+   "conseil": "À combiner avec l'Art House Project de Honmura.",
+   "resume": "Petite maison traditionnelle qui cache un intérieur en béton signé Tadao Ando.",
+   "photo": "Ando Museum"
+  },
+  {
+   "id": "naoshima-jardin",
+   "villeId": "naoshima",
+   "titre": "Sculptures en plein air de Benesse",
+   "description": "Des sculptures colorées (dont celles de Niki de Saint Phalle) posées sur le sable et dans l'herbe autour de Benesse House : un musée sans murs, au bord de l'eau.",
+   "categorie": "MUSEE",
+   "dureeH": 1.5,
+   "enfant": true,
+   "interieur": false,
+   "lat": 34.444,
+   "lon": 133.993,
+   "reservation": false,
+   "tampon": false,
+   "conseil": "Gratuit en extérieur ; bus ou vélo depuis le port.",
+   "resume": "Œuvres posées sur la plage et dans les jardins, face à la mer intérieure.",
+   "photo": "Benesse Art Site Naoshima"
+  },
+  {
+   "id": "naoshima-haisha",
+   "villeId": "naoshima",
+   "titre": "Haisha (Art House Project)",
+   "description": "Une ancienne maison de dentiste recouverte de tôles, d'affiches et d'objets récupérés, avec une statue de la Liberté à l'intérieur : surprenant et joyeux.",
+   "categorie": "MUSEE",
+   "dureeH": 0.5,
+   "enfant": true,
+   "interieur": true,
+   "lat": 34.4605,
+   "lon": 133.9965,
+   "reservation": false,
+   "tampon": false,
+   "conseil": "Billet Art House Project (plusieurs maisons).",
+   "resume": "Ancien cabinet de dentiste transformé en collage géant par Shinro Ohtake.",
+   "photo": "Art House Project"
   },
   {
    "id": "kinosaki-bains",

@@ -737,7 +737,7 @@ assert all(a["id"] in ACCROCHES for a in acts if a["id"] in {x[0] for x in G.NA}
 # À chaque publication : incrémenter VERSION, mettre VERIFIE à la date du jour, ajouter une entrée à CHANGEMENTS.
 # ---------------------------------------------------------------------------
 VERSION = 28
-VERIFIE = "2026-11-29"
+VERIFIE = "2026-12-01"
 CHANGEMENTS = [
  {"version":28,"date":"2026-11-29","textes":[
    "Horaires d'ouverture et jours de fermeture d'une centaine de lieux (ex. marché Nishiki : 9 h 30 – 17 h 30, éviter le mercredi) : le planning en tient compte.",

@@ -738,9 +738,14 @@ assert all(a["id"] in ACCROCHES for a in acts if a["id"] in {x[0] for x in G.NA}
 # Version, date de vérification et journal des changements (affiché dans l'appli : « Informations mises à jour »)
 # À chaque publication : incrémenter VERSION, mettre VERIFIE à la date du jour, ajouter une entrée à CHANGEMENTS.
 # ---------------------------------------------------------------------------
-VERSION = 29
+VERSION = 30
 VERIFIE = "2026-12-04"
 CHANGEMENTS = [
+ {"version":30,"date":"2026-12-04","textes":[
+   "Saiho-ji (temple des mousses) : visiteurs de 13 ans et plus seulement ; procédure de réservation en ligne détaillée.",
+   "Villa de Katsura : 12 ans et plus, passeport demandé à l'entrée.",
+   "Marché de Toyosu : visite libre et gratuite sans tirage au sort (galerie vitrée dès 5 h) ; rappel de tirage au sort retiré.",
+ ]},
  {"version":29,"date":"2026-12-04","textes":[
    "Détaxe : nouveau système depuis le 1er novembre 2026 (prix TTC en magasin, remboursement après contrôle à la douane de l'aéroport) — voir Souvenirs & achats.",
    "Us et coutumes : métro (stations à numéro), combien ça coûte, prix HT/TTC, restaurant mode d'emploi, horaires, électricité, téléphone, kanji utiles, santé, sécurité, bons plans gratuits ; taxi et espèces complétés.",

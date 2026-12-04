@@ -1,7 +1,16 @@
 {
- "version": 29,
+ "version": 30,
  "verifie": "2026-12-04",
  "changements": [
+  {
+   "version": 30,
+   "date": "2026-12-04",
+   "textes": [
+    "Saiho-ji (temple des mousses) : visiteurs de 13 ans et plus seulement ; procédure de réservation en ligne détaillée.",
+    "Villa de Katsura : 12 ans et plus, passeport demandé à l'entrée.",
+    "Marché de Toyosu : visite libre et gratuite sans tirage au sort (galerie vitrée dès 5 h) ; rappel de tirage au sort retiré."
+   ]
+  },
   {
    "version": 29,
    "date": "2026-12-04",
@@ -5823,13 +5832,7 @@
    "lon": 139.7838,
    "reservation": false,
    "tampon": false,
-   "conseil": "Gratuit. Enchères vers 5 h 30 – 6 h 30 : les galeries vitrées sont libres ; la plateforme au plus près se gagne par tirage au sort en ligne le mois précédent. Fermé le dimanche, les jours fériés et certains mercredis. Bloquer l'heure (🔒) dans le planning.",
-   "resa": {
-    "type": "JOURS",
-    "jours": 45,
-    "heure": "00:00",
-    "note": "Tirage au sort pour la plateforme au plus près : candidater en ligne début du mois précédent (facultatif : les galeries vitrées sont libres)."
-   },
+   "conseil": "Gratuit, sans réservation : la galerie vitrée de l'étage (bâtiment de la marée, dès 5 h) permet de voir les enchères (≈ 5 h 30 – 6 h 30) sans y participer ; seule la plateforme du rez-de-chaussée, plus proche, se gagne par tirage au sort. Le reste du marché (galeries, restaurants de sushis, toit-jardin) se visite jusqu'à 17 h. Fermé le dimanche, les jours fériés et la plupart des mercredis. Bloquer l'heure (🔒) si vous voulez voir les enchères.",
    "resume": "Le grand marché aux poissons de Tokyo : enchères du thon tôt le matin, vues d'en haut, puis sushis au marché.",
    "photo": "Toyosu Market",
    "horaires": {
@@ -5909,7 +5912,7 @@
    "lon": 135.6838,
    "reservation": true,
    "tampon": true,
-   "conseil": "Réservation obligatoire (en ligne ou par carte postale) ; ≈ 4 000 ¥ par personne ; copie de sutra avant la promenade. Vérifier l'âge minimum accepté pour les enfants.",
+   "conseil": "⚠ Visiteurs de 13 ans et plus seulement (hors « journées des enfants » occasionnelles). Réservation obligatoire sur intosaihoji.com : ouverte 2 mois avant, jusqu'à la veille 23 h 59 (heure du Japon), compte à créer, paiement par carte bancaire uniquement ; ≈ 4 000 ¥ + 165 ¥ de frais par personne ; copie de sutra avant la promenade ; la réservation doit apparaître dans « My Page ».",
    "resa": {
     "type": "JOURS",
     "jours": 60,
@@ -5940,7 +5943,7 @@
    "lon": 135.7095,
    "reservation": true,
    "tampon": false,
-   "conseil": "Réservation conseillée sur le site de l'Agence de la Maison impériale (places aussi le jour même) ; payant ; vérifier l'âge minimum.",
+   "conseil": "⚠ Visiteurs de 12 ans et plus seulement, passeport demandé à l'entrée (la date de naissance y figure). Réservation sur le site de l'Agence de la Maison impériale (places aussi le jour même) ; 1 000 ¥ (gratuit de 12 à 17 ans).",
    "resa": {
     "type": "JOURS",
     "jours": 90,

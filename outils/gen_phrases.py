@@ -82,5 +82,5 @@ for _t,_f,_j,_r in PHRASES_NV:
 out=[{"theme":t,"phrases":[{"fr":a,"ja":b,"romaji":c} for a,b,c in l]} for t,l in P.items()]
 import os, sys
 SORTIE = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
-json.dump({"version":2,"themes":out},open(os.path.join(SORTIE,'phrases.json'),'w'),ensure_ascii=False,indent=1)
+json.dump({"version":3,"themes":out},open(os.path.join(SORTIE,'phrases.json'),'w'),ensure_ascii=False,indent=1)
 print(sum(len(l) for l in P.values()))

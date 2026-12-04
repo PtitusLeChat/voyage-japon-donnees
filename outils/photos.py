@@ -6,6 +6,7 @@ passe en premier (COMMONS_DABORD) pour obtenir une photo du lieu précis.
 Les photos sont téléchargées par l'appli (licences libres, auteur et licence affichés sous la photo)."""
 
 PHOTO_EN = {
+ "tokyo-tocho":"Tokyo Metropolitan Government Building","tokyo-hikarie":"Shibuya Hikarie","tokyo-yebisu":"Yebisu Garden Place","tokyo-palais-visite":"Tokyo Imperial Palace","tokyo-toyosu-thon":"Toyosu Market","tokyo-musee-sumo":"Ryōgoku Kokugikan","osaka-minoh":"Minō Park","kyoto-saihoji":"Saihō-ji (Kyoto)","kyoto-katsura":"Katsura Imperial Villa",
  "osaka-dotonbori":"Dōtonbori","osaka-chateau":"Osaka Castle","osaka-kaiyukan":"Osaka Aquarium Kaiyukan","osaka-usj":"Universal Studios Japan",
  "osaka-shinsekai":"Shinsekai","osaka-kuromon":"Kuromon Market","osaka-umeda-sky":"Umeda Sky Building","osaka-cupnoodles":"Momofuku Ando Instant Ramen Museum",
  "osaka-sumiyoshi":"Sumiyoshi-taisha","kyoto-fushimi":"Fushimi Inari-taisha","kyoto-kinkakuji":"Kinkaku-ji","kyoto-arashiyama":"Arashiyama",

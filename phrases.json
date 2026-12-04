@@ -1,5 +1,5 @@
 {
- "version": 2,
+ "version": 3,
  "themes": [
   {
    "theme": "Essentiels",
@@ -53,6 +53,11 @@
      "fr": "Au revoir",
      "ja": "さようなら",
      "romaji": "sayōnara"
+    },
+    {
+     "fr": "Bonsoir",
+     "ja": "こんばんは",
+     "romaji": "konbanwa"
     }
    ]
   },
@@ -418,6 +423,71 @@
      "fr": "Chaud / froid",
      "ja": "ホット / アイス",
      "romaji": "hotto / aisu"
+    }
+   ]
+  },
+  {
+   "theme": "Panneaux",
+   "phrases": [
+    {
+     "fr": "Entrée",
+     "ja": "入口",
+     "romaji": "iriguchi"
+    },
+    {
+     "fr": "Sortie",
+     "ja": "出口",
+     "romaji": "deguchi"
+    },
+    {
+     "fr": "Hommes",
+     "ja": "男",
+     "romaji": "otoko"
+    },
+    {
+     "fr": "Femmes",
+     "ja": "女",
+     "romaji": "onna"
+    },
+    {
+     "fr": "Toilettes",
+     "ja": "お手洗い / トイレ",
+     "romaji": "o-tearai / toire"
+    },
+    {
+     "fr": "Sortie de secours",
+     "ja": "非常口",
+     "romaji": "hijōguchi"
+    },
+    {
+     "fr": "Non-fumeur",
+     "ja": "禁煙",
+     "romaji": "kin'en"
+    },
+    {
+     "fr": "Taxi libre",
+     "ja": "空車",
+     "romaji": "kūsha"
+    },
+    {
+     "fr": "Taxi occupé",
+     "ja": "賃走",
+     "romaji": "chinsō"
+    },
+    {
+     "fr": "Prix TTC / hors taxe",
+     "ja": "税込 / 税抜",
+     "romaji": "zeikomi / zeinuki"
+    },
+    {
+     "fr": "Détaxe",
+     "ja": "免税",
+     "romaji": "menzei"
+    },
+    {
+     "fr": "Ticket repas (distributeur)",
+     "ja": "食券",
+     "romaji": "shokken"
     }
    ]
   }

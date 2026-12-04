@@ -34,7 +34,7 @@ A = [
 ("osaka-usj","osaka","Universal Studios Japan","Parc d'attractions avec Super Nintendo World.","ATTRACTION",9,True,False,34.6654,135.4323,True,False,"Super Nintendo World : prévoir un billet daté et un accès à horaire."),
 ("osaka-shinsekai","osaka","Shinsekai et tour Tsutenkaku","Quartier rétro des années 1920, ambiance populaire.","QUARTIER",2,True,False,34.6525,135.5063,False,False,""),
 ("osaka-kuromon","osaka","Marché Kuromon","Marché couvert : fruits de mer et en-cas à goûter sur place.","GASTRONOMIE",1.5,True,True,34.6655,135.5068,False,False,"Venir le matin, beaucoup d'étals ferment tôt."),
-("osaka-umeda-sky","osaka","Umeda Sky Building","Observatoire en plein air entre deux tours.","VUE",1.5,True,True,34.7053,135.4906,False,False,"Magnifique au coucher du soleil."),
+("osaka-umeda-sky","osaka","Umeda Sky Building","Observatoire en plein air entre deux tours.","VUE",1.5,True,True,34.7053,135.4906,False,False,"Magnifique au coucher du soleil. Montée gratuite jusqu'au 35e (escalator vitré) ; observatoire payant au-dessus."),
 ("osaka-cupnoodles","osaka","Musée Cup Noodles (Ikeda)","Créer et décorer son propre pot de nouilles.","MUSEE",2,True,True,34.8197,135.4269,True,False,"À 30 min du centre ; certains ateliers se réservent."),
 ("osaka-sumiyoshi","osaka","Sanctuaire Sumiyoshi Taisha","Un des plus anciens sanctuaires, pont rouge en arc.","TEMPLE",1.5,True,False,34.6124,135.4930,False,True,""),
 ("kyoto-fushimi","kyoto","Fushimi Inari","Des milliers de torii orange sur la montagne.","TEMPLE",2.5,True,False,34.9671,135.7727,False,True,"Arriver tôt le matin pour éviter la foule."),
@@ -427,6 +427,8 @@ COUTUMES = [
   "Il est interdit de fumer en marchant dans beaucoup de quartiers de Tokyo, Kyoto ou Osaka ; on fume uniquement dans les espaces fumeurs signalés (喫煙所)."},
 ]
 COUTUMES += G.COUTUMES_NV
+for _c in COUTUMES:
+    if _c["id"] in G.COUTUMES_MAJ: _c["texte"] = G.COUTUMES_MAJ[_c["id"]]
 
 # Côté où l'on se tient sur les escalators : gauche / droite / immobile (les deux côtés) / variable
 ESCALATORS_TEXTES = {
@@ -736,9 +738,15 @@ assert all(a["id"] in ACCROCHES for a in acts if a["id"] in {x[0] for x in G.NA}
 # Version, date de vérification et journal des changements (affiché dans l'appli : « Informations mises à jour »)
 # À chaque publication : incrémenter VERSION, mettre VERIFIE à la date du jour, ajouter une entrée à CHANGEMENTS.
 # ---------------------------------------------------------------------------
-VERSION = 28
-VERIFIE = "2026-12-01"
+VERSION = 29
+VERIFIE = "2026-12-04"
 CHANGEMENTS = [
+ {"version":29,"date":"2026-12-04","textes":[
+   "Détaxe : nouveau système depuis le 1er novembre 2026 (prix TTC en magasin, remboursement après contrôle à la douane de l'aéroport) — voir Souvenirs & achats.",
+   "Us et coutumes : métro (stations à numéro), combien ça coûte, prix HT/TTC, restaurant mode d'emploi, horaires, électricité, téléphone, kanji utiles, santé, sécurité, bons plans gratuits ; taxi et espèces complétés.",
+   "Nouvelles envies : observatoires gratuits de Tokyo (mairie, Hikarie, Yebisu), visite du palais impérial, enchères du thon de Toyosu, musée du sumo, parc de Minoh, Saiho-ji (temple des mousses), villa de Katsura.",
+   "Urgences : médecins francophones (ambassade) et guide des hôpitaux (JNTO). Traducteur : panneaux et kanji utiles.",
+ ]},
  {"version":28,"date":"2026-11-29","textes":[
    "Horaires d'ouverture et jours de fermeture d'une centaine de lieux (ex. marché Nishiki : 9 h 30 – 17 h 30, éviter le mercredi) : le planning en tient compte.",
  ]},
@@ -811,4 +819,4 @@ CHANGEMENTS = [
 ]
 import os, sys
 SORTIE = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
-json.dump({"version":VERSION,"verifie":VERIFIE,"changements":CHANGEMENTS,"villes":villes,"activites":acts,"routes":routes,"aeroports":AEROPORTS,"lieux":lieux,"escales":ESCALES,"arrivees":ARRIVEES,"troncons":TRONCONS,"evenements":EVENEMENTS,"climat_juin":CLIMAT_JUIN,"urgences":URGENCES,"coutumes":COUTUMES,"escalators":{"villes":ESCALATORS,"textes":ESCALATORS_TEXTES,"general":ESCALATORS_GENERAL},"heures_pointe":HEURES_POINTE,"plans":PLANS,"bagages":BAGAGES,"tampons":TAMPONS,"souvenirs":G.SOUVENIRS,"loger":G.LOGER},open(os.path.join(SORTIE,"suggestions.json"),"w"),ensure_ascii=False,indent=1)
+json.dump({"version":VERSION,"verifie":VERIFIE,"changements":CHANGEMENTS,"villes":villes,"activites":acts,"routes":routes,"aeroports":AEROPORTS,"lieux":lieux,"escales":ESCALES,"arrivees":ARRIVEES,"troncons":TRONCONS,"evenements":EVENEMENTS,"climat_juin":CLIMAT_JUIN,"urgences":URGENCES+G.URGENCES_NV,"coutumes":COUTUMES,"escalators":{"villes":ESCALATORS,"textes":ESCALATORS_TEXTES,"general":ESCALATORS_GENERAL},"heures_pointe":HEURES_POINTE,"plans":PLANS,"bagages":BAGAGES,"tampons":TAMPONS,"souvenirs":G.SOUVENIRS,"loger":G.LOGER},open(os.path.join(SORTIE,"suggestions.json"),"w"),ensure_ascii=False,indent=1)

@@ -596,3 +596,102 @@ HORAIRES = {
  "kanazawa-kenrokuen":("07:00","18:00",[],""), "kanazawa-21":("10:00","18:00",[1],""), "kanazawa-omicho":("09:00","17:00",[3],"Une partie des étals ferme le mercredi."),
  "omiya-railway":("10:00","17:00",[2],""), "omiya-bonsai":("09:00","16:30",[4],""), "hitachi-seaside":("09:30","17:00",[2],""),
 }
+
+# ---------------------------------------------------------------------------
+# Guide de voyage papier de la famille (04/12/2026) : faits vérifiés et réécrits
+# ---------------------------------------------------------------------------
+NA += [
+("tokyo-tocho","tokyo","Observatoires de la mairie de Tokyo (gratuit)","Vue gratuite à 202 m depuis le 45e étage de la mairie (Tocho), puis, à la nuit tombée, spectacle de lumières projeté sur la façade.","VUE",1,True,True,35.6896,139.6917,False,False,"Gratuit, sans réservation. Fermetures partielles pour travaux possibles : vérifier le site avant. Mapping vidéo « Tokyo Night & Light » gratuit chaque soir."),
+("tokyo-hikarie","tokyo","Shibuya Hikarie, vue gratuite (11e)","Hall vitré au 11e étage avec vue sur le carrefour et les gares de Shibuya.","VUE",0.5,True,True,35.6590,139.7036,False,False,"Gratuit ; alternative à Shibuya Sky (payant)."),
+("tokyo-yebisu","tokyo","Yebisu Garden Place, vue gratuite (38e-39e)","Vue gratuite sur Tokyo depuis le haut de la tour, ouverte tard le soir.","VUE",0.75,True,True,35.6422,139.7135,False,False,"Gratuit ; belle vue de nuit."),
+("tokyo-palais-visite","tokyo","Visite guidée du palais impérial (gratuite)","Visite officielle d'environ 1 h 15 dans l'enceinte intérieure du palais (Kyuden vu de l'extérieur, pont Nijubashi).","MONUMENT",1.5,True,False,35.6810,139.7570,True,False,"Gratuite, du mardi au samedi à 10 h et 13 h 30 : inscription en ligne (site de l'Agence de la Maison impériale) ou le jour même à la porte Kikyo-mon ; passeport demandé. Commentaires en japonais, appli audio en français."),
+("tokyo-toyosu-thon","tokyo","Enchères du thon au marché de Toyosu","Le grand marché aux poissons de Tokyo : enchères du thon tôt le matin, vues d'en haut, puis sushis au marché.","EXPERIENCE",1.5,True,True,35.6453,139.7838,False,False,"Gratuit. Enchères vers 5 h 30 – 6 h 30 : les galeries vitrées sont libres ; la plateforme au plus près se gagne par tirage au sort en ligne le mois précédent. Fermé le dimanche, les jours fériés et certains mercredis. Bloquer l'heure (🔒) dans le planning."),
+("tokyo-musee-sumo","tokyo","Musée du sumo (Ryogoku)","Petit musée gratuit dans l'arène du sumo : portraits des grands champions, ceintures, objets de tournoi.","MUSEE",0.75,True,True,35.6969,139.7932,False,False,"Gratuit ; fermé le week-end et les jours fériés (en juin, pas de tournoi)."),
+("osaka-minoh","osaka","Parc de Minoh et sa cascade","Sentier en forêt (≈ 3 km) jusqu'à une cascade de 33 m, avec les feuilles d'érable frites, spécialité du coin.","NATURE",3,True,False,34.8536,135.4722,False,False,"Gratuit. Train Hankyu jusqu'à Minoh (≈ 30 min d'Umeda). Le temple Katsuo-ji (daruma) est à proximité, en bus ou taxi."),
+("kyoto-saihoji","kyoto","Saiho-ji, le temple des mousses (Kokedera)","Jardin couvert de plus de 120 variétés de mousses, magnifique sous la pluie de juin.","TEMPLE",2,True,False,34.9917,135.6838,True,True,"Réservation obligatoire (en ligne ou par carte postale) ; ≈ 4 000 ¥ par personne ; copie de sutra avant la promenade. Vérifier l'âge minimum accepté pour les enfants."),
+("kyoto-katsura","kyoto","Villa impériale de Katsura","Chef-d'œuvre des jardins japonais, visite guidée en petit groupe.","MONUMENT",1.5,True,False,34.9838,135.7095,True,False,"Réservation conseillée sur le site de l'Agence de la Maison impériale (places aussi le jour même) ; payant ; vérifier l'âge minimum."),
+]
+HORAIRES.update({
+ "tokyo-tocho":("09:30","22:00",[],"Observatoire sud jusqu'à 22 h, nord jusqu'à 17 h 30 ; fermetures partielles possibles."),
+ "tokyo-hikarie":("10:00","21:00",[],""), "tokyo-yebisu":("11:00","23:00",[],""),
+ "tokyo-palais-visite":("10:00","15:00",[1,7],"Départs à 10 h et 13 h 30, du mardi au samedi."),
+ "tokyo-toyosu-thon":("05:00","15:00",[7],"Enchères vers 5 h 30 – 6 h 30 ; fermé aussi certains mercredis et jours fériés."),
+ "tokyo-musee-sumo":("10:00","16:30",[6,7],""), "osaka-minoh":("08:00","18:00",[],""),
+ "kyoto-saihoji":("10:00","16:00",[],"Créneaux fixés à la réservation."),
+ "kyoto-katsura":("09:00","16:00",[1],"Visites à heures fixes."),
+})
+RESA_NV.update({
+ "kyoto-saihoji":{"type":"JOURS","jours":60,"heure":"00:00","note":"Réservation obligatoire, en ligne ou par carte postale, environ 2 mois avant ; places limitées."},
+ "kyoto-katsura":{"type":"JOURS","jours":90,"heure":"00:00","note":"Site de l'Agence de la Maison impériale (sankan.kunaicho.go.jp) ; ouverture environ 3 mois avant (à vérifier)."},
+ "tokyo-palais-visite":{"type":"JOURS","jours":30,"heure":"00:00","note":"Inscription en ligne environ 1 mois avant, sinon le jour même à la porte Kikyo-mon (arriver tôt)."},
+ "tokyo-toyosu-thon":{"type":"JOURS","jours":45,"heure":"00:00","note":"Tirage au sort pour la plateforme au plus près : candidater en ligne début du mois précédent (facultatif : les galeries vitrées sont libres)."},
+ "tokyo-skytree":{"type":"JOURS","jours":30,"heure":"00:00","note":"Billets datés en ligne conseillés : moins d'attente qu'au guichet."},
+})
+
+# Textes mis à jour de « Us et coutumes » existants
+COUTUMES_MAJ = {
+ "taxi": "Taxi libre : panneau 空車 (kūsha) allumé, souvent en rouge ; occupé : 賃走 (chinsō), souvent en vert — l'inverse de ce qu'on imagine. On en trouve devant les gares, on peut en héler un dans la rue ou demander à la réception de l'hôtel d'en appeler un ; les applis GO et Uber fonctionnent dans les grandes villes. Utile après le dernier métro (vers minuit). La porte arrière gauche s'ouvre et se ferme toute seule : ne la touchez pas. Peu de chauffeurs parlent anglais : montrez l'adresse en japonais (bouton « Montrer en grand » de la fiche hôtel ou d'une envie). Pas de pourboire.",
+ "especes": "Le liquide reste roi dans les petits restaurants, temples, stands, marchés, campagne et casiers. Visa et Mastercard passent presque partout dans les chaînes et grands magasins ; American Express est plus souvent refusée, et il arrive qu'un terminal refuse une carte étrangère. Gardez toujours quelques milliers de yens sur vous. Les distributeurs des 7-Eleven et de la Poste japonaise (Japan Post) acceptent les cartes étrangères.",
+}
+COUTUMES_NV += [
+ {"id":"metro","emoji":"🚇","titre":"Métro : stations à lettre et numéro","erreur":False,"texte":
+  "Chaque station a une lettre (la ligne) et un numéro : Shibuya sur la ligne Ginza = G01. Pratique pour se repérer sans lire le japonais : on suit les numéros sur le plan (Sur place › Plans) et sur les panneaux. Billets à l'unité, pass 1 à 3 jours (Tokyo Subway Ticket 24/48/72 h) ou carte IC rechargeable (Suica, ICOCA, PASMO) au guichet ou aux distributeurs."},
+ {"id":"prix","emoji":"💴","titre":"Combien ça coûte ?","erreur":False,"texte":
+  "Ordres de grandeur : bentō de konbini 400 – 500 ¥ ; plateau-repas (teishoku) dès ≈ 800 ¥ ; restaurant classique 1 500 – 3 000 ¥ par personne ; déjeuner dans un bel établissement 4 000 – 5 000 ¥ ; repas kaiseki dès ≈ 10 000 ¥. Musées 300 – 1 500 ¥ ; la plupart des sanctuaires et petits temples sont gratuits (les grands sont payants). Shinkansen Tokyo – Kyoto ≈ 14 000 ¥ l'aller (sauf JR Pass). Astuces : les menus du midi coûtent moins cher que le soir ; les rayons traiteur des supermarchés baissent leurs prix en fin de journée."},
+ {"id":"taxe","emoji":"🧾","titre":"Prix affichés : HT ou TTC ?","erreur":True,"texte":
+  "La taxe à la consommation est de 10 % (8 % sur la nourriture à emporter). Beaucoup de prix sont affichés en gros hors taxe (税抜 zeinuki) avec le prix TTC (税込 zeikomi) en petit, souvent entre parenthèses : c'est ce dernier qu'on paie."},
+ {"id":"restaurant","emoji":"🍜","titre":"Au restaurant : mode d'emploi","erreur":False,"texte":
+  "Beaucoup de petits restaurants (ramen, gyūdon, soba) font commander à un distributeur de tickets à l'entrée (食券 shokken) : on choisit l'image, on paie, on donne le ticket. Vitrines de plats en plastique et menus en photos : on peut montrer du doigt en disant « kore o onegaishimasu ». Portions : 大 dai (grande), 並 nami (normale), 小 shō (petite). L'eau ou le thé sont servis gratuitement. On paie à la caisse en sortant, pas à table ; pas de pourboire. En izakaya, une petite entrée imposée (お通し otōshi, ≈ 300 – 600 ¥) est souvent comptée. Les cuisines ferment tôt : dernière commande (last order) souvent dès 20 h 30 – 21 h ; on dîne vers 18 – 20 h. Bon marché : konbini, ekiben (boîtes-repas des gares, à manger dans le train), stands des fêtes (yatai)."},
+ {"id":"horaires","emoji":"🕘","titre":"Horaires habituels","erreur":False,"texte":
+  "Magasins : 10 h – 20 h environ (pharmacies et grands magasins jusqu'à 21 h). Musées : 9 h 30 ou 10 h – 17 h, souvent fermés le lundi. Temples : fermeture vers 16 h – 17 h, la dernière entrée est plus tôt. Konbini : 24 h/24. Banques : 9 h – 15 h en semaine. Bains publics : souvent le matin tôt puis de l'après-midi à minuit."},
+ {"id":"electricite","emoji":"🔌","titre":"Électricité : adaptateur","erreur":True,"texte":
+  "Courant de 100 V et prises à deux broches plates (type A) : il faut un adaptateur pour les prises françaises. Les chargeurs de téléphone et d'ordinateur acceptent 100 – 240 V (c'est écrit dessus) ; un sèche-cheveux ou un fer français risque de mal fonctionner."},
+ {"id":"telephone","emoji":"📞","titre":"Téléphone et internet","erreur":False,"texte":
+  "Les numéros japonais ont 10 chiffres ; les portables commencent par 070, 080 ou 090. Depuis la France : +81 puis le numéro sans le 0. Depuis le Japon vers la France : +33 sur un portable (010 33 depuis un fixe), sans le 0. Internet : eSIM ou carte SIM de données (vérifier que le téléphone est compatible), ou boîtier wifi de poche loué (≈ 300 – 900 ¥ par jour) ; le partage de connexion suffit pour la famille."},
+ {"id":"kanji","emoji":"🈂️","titre":"Les kanji qui sauvent","erreur":False,"texte":
+  "入口 iriguchi : entrée · 出口 deguchi : sortie · 男 otoko : hommes · 女 onna : femmes · お手洗い o-tearai : toilettes · 非常口 hijōguchi : sortie de secours · 禁煙 kin'en : non-fumeur · 空車 kūsha : taxi libre · 税込 zeikomi : TTC. La liste complète est dans le traducteur (Phrases › Panneaux)."},
+ {"id":"sante","emoji":"🩺","titre":"Santé : où se soigner","erreur":False,"texte":
+  "Petits maux : les drugstores (ドラッグストア) vendent beaucoup de médicaments sans ordonnance. Consultation : cliniques privées (クリニック kurinikku) ou hôpital. L'ambassade de France publie une liste de médecins francophones ou anglophones, et l'office du tourisme (JNTO) un guide des hôpitaux qui accueillent les étrangers (liens dans Urgences). Les soins sont payants et chers : assurance voyage indispensable (souvent incluse avec les cartes bancaires haut de gamme : vérifier les plafonds) ; gardez factures et reçus."},
+ {"id":"securite","emoji":"👮","titre":"Sécurité et objets perdus","erreur":False,"texte":
+  "Le Japon est très sûr. Objet perdu : demandez au bureau des objets trouvés de la gare (忘れ物 wasuremono, « Lost & Found ») ou au petit poste de police du quartier (交番 kōban) : on retrouve très souvent ce qu'on a oublié. Prudence le soir à Kabukicho (Shinjuku) et Roppongi : rabatteurs, bars aux additions gonflées, boissons droguées pour voler la carte bancaire — ne suivez pas les racoleurs."},
+ {"id":"gratuit","emoji":"🆓","titre":"Bons plans gratuits","erreur":False,"texte":
+  "La plupart des sanctuaires et petits temples sont gratuits. À Tokyo : observatoires de la mairie (Tocho, 202 m) et son spectacle de lumières le soir, Shibuya Hikarie (11e), Yebisu Garden Place (38e-39e), visite guidée du palais impérial, enchères du thon de Toyosu, musée du sumo de Ryogoku, jardins Est du palais. À Osaka : montée libre jusqu'au 35e de l'Umeda Sky Building (observatoire payant au-dessus), parc et cascade de Minoh. Tous sont proposés dans les Envies. Le Sky Lobby d'Azabudai Hills n'est plus gratuit : réservé aux clients du café."},
+]
+
+URGENCES_NV = [
+ {"titre":"Médecins francophones (ambassade)","numero":"","texte":"Liste de médecins et hôpitaux parlant français ou anglais, tenue par l'ambassade de France.","site":"https://jp.ambafrance.org/Liste-de-notoriete-medicale"},
+ {"titre":"Hôpitaux pour étrangers (JNTO)","numero":"","texte":"Guide officiel : trouver un établissement qui accueille les voyageurs, phrases utiles, frais.","site":"https://www.jnto.go.jp/emergency/eng/mi_guide.html"},
+ {"titre":"Objets perdus","numero":"","texte":"Bureau des objets trouvés de la gare ou de la compagnie (Lost & Found), ou poste de police de quartier (kōban)."},
+]
+
+SOUVENIRS["astuces"] = [
+ "Détaxe (tax-free, 免税) : depuis le 1er novembre 2026, on paie le prix TTC en magasin (à partir de 5 000 ¥ d'achats dans un même magasin le même jour, passeport présenté), puis on fait contrôler les achats à la douane de l'aéroport au départ, avant l'enregistrement des bagages : la taxe (10 %) est remboursée ensuite. Prévoir du temps à l'aéroport et garder les achats accessibles.",
+] + [a for a in SOUVENIRS["astuces"] if not a.startswith("Détaxe")]
+
+PHRASES_NV += [
+ ("Essentiels","Bonsoir","こんばんは","konbanwa"),
+ ("Essentiels","Au revoir","さようなら","sayōnara"),
+ ("Panneaux","Entrée","入口","iriguchi"),
+ ("Panneaux","Sortie","出口","deguchi"),
+ ("Panneaux","Hommes","男","otoko"),
+ ("Panneaux","Femmes","女","onna"),
+ ("Panneaux","Toilettes","お手洗い / トイレ","o-tearai / toire"),
+ ("Panneaux","Sortie de secours","非常口","hijōguchi"),
+ ("Panneaux","Non-fumeur","禁煙","kin'en"),
+ ("Panneaux","Taxi libre","空車","kūsha"),
+ ("Panneaux","Taxi occupé","賃走","chinsō"),
+ ("Panneaux","Prix TTC / hors taxe","税込 / 税抜","zeikomi / zeinuki"),
+ ("Panneaux","Détaxe","免税","menzei"),
+ ("Panneaux","Ticket repas (distributeur)","食券","shokken"),
+]
+ACCROCHES_NV.update({
+ "tokyo-tocho":("Deux observatoires gratuits à 202 m au-dessus de Shinjuku, le mont Fuji au loin par temps clair, et un spectacle de lumières sur la façade le soir.","Tokyo Metropolitan Government Building"),
+ "tokyo-hikarie":("Un grand hall vitré en hauteur, gratuit, pour voir le carrefour de Shibuya et les trains se croiser.","Shibuya Hikarie"),
+ "tokyo-yebisu":("Le sommet d'une tour d'Ebisu ouvert à tous : vue gratuite sur Tokyo jusque tard le soir.","Yebisu Garden Place"),
+ "tokyo-palais-visite":("Entrer dans l'enceinte du palais de l'empereur avec la visite officielle gratuite, jusqu'au célèbre double pont.","Tokyo Imperial Palace"),
+ "tokyo-toyosu-thon":("Des centaines de thons alignés et les criées des acheteurs à l'aube, puis le meilleur petit-déjeuner sushi de Tokyo.","Toyosu Market"),
+ "tokyo-musee-sumo":("Les portraits de tous les grands champions de sumo, dans l'arène même des tournois.","Ryōgoku Kokugikan"),
+ "osaka-minoh":("Une balade fraîche en forêt jusqu'à une grande cascade, à 30 minutes d'Osaka, avec des feuilles d'érable frites à grignoter.","Minō Park"),
+ "kyoto-saihoji":("Un tapis de mousse aux mille verts sous les arbres : le jardin le plus apaisant de Kyoto, encore plus beau sous la pluie.","Saihō-ji (Kyoto)"),
+ "kyoto-katsura":("Pavillons de thé, étang et pas japonais : le modèle de tous les jardins japonais, en visite guidée.","Katsura Imperial Villa"),
+})
